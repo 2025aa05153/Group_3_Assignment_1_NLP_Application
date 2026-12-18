@@ -1,0 +1,101 @@
+{
+ "system": "C_agent",
+ "question": "How many phases are there in the life cycle?",
+ "decision": "clarify",
+ "answer": "Are you asking about the number of phases in the ISCP (Incident Response Life Cycle Model, Software Vulnerability Management Life Cycle, or another life cycle model)?",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 6.21,
+ "tool_calls": 3,
+ "retrieved": [
+  [
+   "D04-c0023",
+   0.032
+  ],
+  [
+   "D07-c0024",
+   0.03
+  ],
+  [
+   "D04-c0019",
+   0.03
+  ],
+  [
+   "D04-c0022",
+   0.03
+  ],
+  [
+   "D09-c0405",
+   0.03
+  ],
+  [
+   "D01-c0047",
+   0.03
+  ]
+ ],
+ "trace": {
+  "question": "How many phases are there in the life cycle?",
+  "plan": [
+   "clarify: ambiguous referent; options derived from retrieved documents"
+  ],
+  "iterations": [],
+  "subquestions": [],
+  "stop_reason": "clarification_needed",
+  "query_class": "ambiguous",
+  "router_features": {
+   "llm_class": "factual",
+   "llm_reason": "single fact from one document",
+   "named_docs": [],
+   "meta_words": false,
+   "max_cos": 0.666,
+   "series_spread": 3,
+   "n_words": 9,
+   "final_class": "ambiguous"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "How many phases are there in the life cycle?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D09-c0407",
+     "D04-c0019",
+     "D09-c0406",
+     "D09-c0408",
+     "D07-c0024",
+     "D01-c0047",
+     "D04-c0023",
+     "D09-c0405"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "How many phases are there in the life cycle?",
+     "k": 6,
+     "docs": null
+    },
+    "output": [
+     "D04-c0023",
+     "D07-c0024",
+     "D04-c0019",
+     "D04-c0022",
+     "D09-c0405",
+     "D01-c0047"
+    ]
+   }
+  ],
+  "n_tool_calls": 3,
+  "n_llm_calls": 2
+ },
+ "qid": "A1",
+ "qtype": "ambiguous",
+ "correct": 1,
+ "why": "expected clarify, got clarify"
+}

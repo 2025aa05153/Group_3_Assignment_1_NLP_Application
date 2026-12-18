@@ -1,0 +1,586 @@
+{
+ "system": "C_agent",
+ "question": "Which steps should we follow for the plan?",
+ "decision": "abstain",
+ "answer": "After verification the evidence was insufficient to support a reliable answer, so I abstain.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 174.8,
+ "tool_calls": 9,
+ "retrieved": [
+  [
+   "D01-c0047",
+   0.033
+  ],
+  [
+   "D01-c0046",
+   0.032
+  ],
+  [
+   "D09-c0032",
+   0.03
+  ],
+  [
+   "D09-c0129",
+   0.029
+  ],
+  [
+   "D01-c0011",
+   0.028
+  ],
+  [
+   "D09-c0019",
+   0.027
+  ],
+  [
+   "D09-c0061",
+   0.026
+  ],
+  [
+   "D09-c0364",
+   0.017
+  ],
+  [
+   "D09-c0152",
+   0.016
+  ],
+  [
+   "D09-c0033",
+   0.016
+  ],
+  [
+   "D01-c0051",
+   0.031
+  ],
+  [
+   "D02-c0024",
+   0.017
+  ]
+ ],
+ "trace": {
+  "question": "Which steps should we follow for the plan?",
+  "plan": [
+   "decompose into dependent sub-questions -> per-hop tool selection -> synthesise",
+   "cycle 1 failed check -> continue",
+   "cycle 2 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "D01-c0051",
+     "D01-c0047",
+     "D02-c0024",
+     "D01-c0052",
+     "D09-c0409",
+     "D09-c0129",
+     "D09-c0347",
+     "D09-c0061",
+     "D09-c0032",
+     "D09-c0033"
+    ],
+    "conflict_series": [
+     "NIST CSF"
+    ],
+    "decision": "answer",
+    "answer": "The plan phase begins the cycle and lays groundwork for everything that follows. The following steps illustrate how an organization could use the Framework to create a new cybersecurity program or improve an existing program: Prioritize and Scope, Orient, Create a Current Profile, Conduct a Risk Assessment, and Create a Target Profile.",
+    "citations": [
+     "D02-c0024",
+     "D01-c0047",
+     "D01-c0051",
+     "D01-c0052"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The plan phase begins the cycle and lays groundwork for everything that follows.",
+       "verdict": "not established",
+       "p_entail": 0.013,
+       "p_contra": 0.003,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Prioritize and Scope is a step in the Framework to create a new cybersecurity program or improve an existing program.",
+       "verdict": "not established",
+       "p_entail": 0.007,
+       "p_contra": 0.004,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Orient is a step in the Framework to create a new cybersecurity program or improve an existing program.",
+       "verdict": "not established",
+       "p_entail": 0.015,
+       "p_contra": 0.004,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Create a Current Profile is a step in the Framework to create a new cybersecurity program or improve an existing program.",
+       "verdict": "not established",
+       "p_entail": 0.01,
+       "p_contra": 0.004,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Conduct a Risk Assessment is a step in the Framework to create a new cybersecurity program or improve an existing program.",
+       "verdict": "not established",
+       "p_entail": 0.024,
+       "p_contra": 0.003,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Create a Target Profile is a step in the Framework to create a new cybersecurity program or improve an existing program.",
+       "verdict": "not established",
+       "p_entail": 0.021,
+       "p_contra": 0.003,
+       "best_chunk": "D02-c0024",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 0,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "re-retrieve with 'What are the steps in the Framework's Plan phase?'"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "D01-c0047",
+     "D01-c0046",
+     "D09-c0032",
+     "D09-c0129",
+     "D01-c0011",
+     "D09-c0019",
+     "D09-c0061",
+     "D09-c0364",
+     "D09-c0152",
+     "D09-c0033",
+     "D01-c0051",
+     "D02-c0024"
+    ],
+    "conflict_series": [
+     "NIST CSF"
+    ],
+    "decision": "answer",
+    "answer": "The plan phase begins the cycle and lays groundwork for everything that follows. The plan should recognize that those considerations and requirements are likely to evolve during the remainder of the life cycle. The design phase should account for cybersecurity requirements as a part of a larger multi-disciplinary systems engineering process. A key milestone of the design phase is validation that the system cybersecurity specifications match the needs and risk disposition of the organization as captured in a Framework Profile. The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when a) developing the system during the build phase and b) purchasing or outsourcing the system during the buy phase.",
+    "citations": [
+     "D01-c0047",
+     "D01-c0046"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The plan phase begins the cycle and lays groundwork for everything that follows.",
+       "verdict": "contradicted",
+       "p_entail": 0.027,
+       "p_contra": 0.573,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The plan should recognize that considerations and requirements are likely to evolve during the remainder of the life cycle.",
+       "verdict": "not established",
+       "p_entail": 0.011,
+       "p_contra": 0.004,
+       "best_chunk": "D01-c0011",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The design phase should account for cybersecurity requirements as a part of a larger multi-disciplinary systems engineering process.",
+       "verdict": "not established",
+       "p_entail": 0.011,
+       "p_contra": 0.003,
+       "best_chunk": "D01-c0047",
+       "numbers_ok": true
+      },
+      {
+       "claim": "A key milestone of the design phase is validation that the system cybersecurity specifications match the needs and risk disposition of the organization as captured in a Framework Profile.",
+       "verdict": "not established",
+       "p_entail": 0.01,
+       "p_contra": 0.007,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when developing the system during the build phase.",
+       "verdict": "not established",
+       "p_entail": 0.006,
+       "p_contra": 0.008,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when purchasing or outsourcing the system during the buy phase.",
+       "verdict": "not established",
+       "p_entail": 0.003,
+       "p_contra": 0.009,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 1,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "revised prompt: keep only supported claims"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "D01-c0047",
+     "D01-c0046",
+     "D09-c0032",
+     "D09-c0129",
+     "D01-c0011",
+     "D09-c0019",
+     "D09-c0061",
+     "D09-c0364",
+     "D09-c0152",
+     "D09-c0033",
+     "D01-c0051",
+     "D02-c0024"
+    ],
+    "conflict_series": [
+     "NIST CSF"
+    ],
+    "decision": "answer",
+    "answer": "The plan phase begins the cycle and lays groundwork for everything that follows. The design phase should account for cybersecurity requirements as a part of a larger multi-disciplinary systems engineering process. A key milestone of the design phase is validation that the system cybersecurity specifications match the needs and risk disposition of the organization as captured in a Framework Profile. The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when a) developing the system during the build phase and b) purchasing or outsourcing the system during the buy phase.",
+    "citations": [
+     "D01-c0047",
+     "D01-c0046",
+     "D01-c0047"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The plan phase begins the cycle and lays groundwork for everything that follows.",
+       "verdict": "contradicted",
+       "p_entail": 0.027,
+       "p_contra": 0.573,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The design phase should account for cybersecurity requirements as a part of a larger multi-disciplinary systems engineering process.",
+       "verdict": "not established",
+       "p_entail": 0.011,
+       "p_contra": 0.003,
+       "best_chunk": "D01-c0047",
+       "numbers_ok": true
+      },
+      {
+       "claim": "A key milestone of the design phase is validation that the system cybersecurity specifications match the needs and risk disposition of the organization as captured in a Framework Profile.",
+       "verdict": "not established",
+       "p_entail": 0.01,
+       "p_contra": 0.007,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when developing the system during the build phase.",
+       "verdict": "not established",
+       "p_entail": 0.006,
+       "p_contra": 0.008,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when purchasing or outsourcing the system during the buy phase.",
+       "verdict": "not established",
+       "p_entail": 0.003,
+       "p_contra": 0.009,
+       "best_chunk": "D09-c0019",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 1,
+     "assessed": 5,
+     "ok": false
+    }
+   }
+  ],
+  "subquestions": [
+   {
+    "subq": "S1",
+    "q_filled": "What are the general steps for decomposing a cybersecurity plan?",
+    "evidence": [
+     "D01-c0051",
+     "D01-c0047",
+     "D02-c0024",
+     "D01-c0052"
+    ],
+    "answer": "plan, design, build/buy, deploy, operate, and decommission"
+   },
+   {
+    "subq": "S2",
+    "q_filled": "What are the specific steps for breaking down the plan into smaller components, based on plan, design, build/buy, deploy, operate, and decommission?",
+    "evidence": [
+     "D09-c0409",
+     "D09-c0129",
+     "D09-c0347",
+     "D01-c0047"
+    ],
+    "answer": "Plan phase begins the cycle and lays groundwork for everything that follows"
+   }
+  ],
+  "stop_reason": "max_cycles_reached",
+  "query_class": "multihop",
+  "router_features": {
+   "llm_class": "multihop",
+   "llm_reason": "needs two or more dependent facts, possibly from different documents",
+   "named_docs": [],
+   "meta_words": false,
+   "max_cos": 0.693,
+   "series_spread": 1,
+   "n_words": 8,
+   "final_class": "multihop"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "Which steps should we follow for the plan?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D09-c0364",
+     "D09-c0019",
+     "D09-c0061",
+     "D09-c0129",
+     "D09-c0130",
+     "D09-c0062",
+     "D09-c0066",
+     "D02-c0024"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the general steps for decomposing a cybersecurity plan?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D01-c0051",
+     "D01-c0047",
+     "D02-c0024",
+     "D01-c0052"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the specific steps for breaking down the plan into smaller components, based on plan, design, build/buy, deploy, operate, and decommission?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D09-c0409",
+     "D09-c0129",
+     "D09-c0347",
+     "D01-c0047"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "Which steps should we follow for the plan?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D09-c0061",
+     "D02-c0024",
+     "D09-c0032",
+     "D09-c0033"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the steps in the Framework's Plan phase?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D01-c0047",
+     "D01-c0046",
+     "D09-c0032",
+     "D09-c0129",
+     "D01-c0011",
+     "D09-c0019",
+     "D09-c0061",
+     "D09-c0364",
+     "D09-c0152",
+     "D09-c0033"
+    ]
+   }
+  ],
+  "n_tool_calls": 9,
+  "n_llm_calls": 11
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "D01-c0051",
+   "D01-c0047",
+   "D02-c0024",
+   "D01-c0052",
+   "D09-c0409",
+   "D09-c0129",
+   "D09-c0347",
+   "D09-c0061",
+   "D09-c0032",
+   "D09-c0033"
+  ],
+  "conflict_series": [
+   "NIST CSF"
+  ],
+  "decision": "answer",
+  "answer": "The plan phase begins the cycle and lays groundwork for everything that follows. The following steps illustrate how an organization could use the Framework to create a new cybersecurity program or improve an existing program: Prioritize and Scope, Orient, Create a Current Profile, Conduct a Risk Assessment, and Create a Target Profile.",
+  "citations": [
+   "D02-c0024",
+   "D01-c0047",
+   "D01-c0051",
+   "D01-c0052"
+  ],
+  "evidence_hits": [
+   {
+    "doc_id": "D01",
+    "section": "3.2 Establishing or Improving a Cybersecurity Program",
+    "page_start": 21,
+    "page_end": 21,
+    "text": "3.2 Establishing or Improving a Cybersecurity Program The following steps illustrate how an organization could use the Framework to create a new cybersecurity program or improve an existing program. These steps should be repeated as necessary to continuously improve cybersecurity. Step 1: Prioritize and Scope. The organization identifies its business/mission objectives and high-level organizational priorities. With this information, the organization makes strategic decisions regarding cybersecurity implementations and determines the scope of systems and assets that support the selected business line or process. The Framework can be adapted to support the different business lines or processes within an organization, which may have different business needs and associated risk tolerance. Risk tolerances may be reflected in a target Implementation Tier. Step 2: Orient. Once the scope of the cybersecurity program has been determined for the business line or process, the organization identifies related systems and assets, regulatory requirements, and overall risk approach. The organization then consults sources to identify threats and vulnerabilities applicable to those systems and assets. Step 3: Create a Current Profile. The organization develops a Current Profile by indicating",
+    "chunk_id": "D01-c0051",
+    "trust": "trusted",
+    "score": 0.0311,
+    "retriever": "hybrid",
+    "dense_cos": 0.683893084526062
+   },
+   {
+    "doc_id": "D01",
+    "section": "2.3 Framework Profile",
+    "page_start": 20,
+    "page_end": 20,
+    "text": "civil liberties implications in the context of a cybersecurity program. The Framework can be applied throughout the life cycle phases of plan, design, build/buy, deploy, operate, and decommission. The plan phase begins the cycle of any system and lays the groundwork for everything that follows. Overarching cybersecurity considerations should be declared and described as clearly as possible. The plan should recognize that those considerations and requirements are likely to evolve during the remainder of the life cycle. The design phase should account for cybersecurity requirements as a part of a larger multi-disciplinary systems engineering process.10 A key milestone of the design phase is validation that the system cybersecurity specifications match the needs and risk disposition of the organization as captured in a Framework Profile. The desired cybersecurity outcomes prioritized in a Target Profile should be incorporated when a) developing the system during the build phase and b) purchasing or outsourcing the system during the buy phase. That same Target Profile serves as a list of system cybersecurity features that should be assessed when deploying the system to verify all features",
+    "chunk_id": "D01-c0047",
+    "trust": "trusted",
+    "score": 0.0258,
+    "retriever": "hybrid",
+    "dense_cos": 0.6529428958892822
+   },
+   {
+    "doc_id": "D02",
+    "section": "5 Implement the action plan, and update the Organizational Profile. Follow the action",
+    "page_start": 12,
+    "page_end": 12,
+    "text": "5. Implement the action plan, and update the Organizational Profile. Follow the action plan to address the gaps and move the organization toward the Target Profile. An action plan may have an overall deadline or be ongoing. Given the importance of continual improvement, an organization can repeat these steps as often as needed. There are additional uses for Organizational Profiles. For example, a Current Profile can be used to document and communicate the organization's cybersecurity capabilities and known opportunities for improvement with external stakeholders, such as business partners or prospective customers. Also, a Target Profile can help express the organization's cybersecurity risk management requirements and expectations to suppliers, partners, and other third parties as a target for those parties to achieve.",
+    "chunk_id": "D02-c0024",
+    "trust": "trusted",
+    "score": 0.0167,
+    "retriever": "hybrid",
+    "dense_cos": null
+   },
+   {
+    "doc_id": "D01",
+    "section": "3.2 Establishing or Improving a Cybersecurity Program",
+    "page_start": 21,
+    "page_end": 21,
+    "text": "related systems and assets, regulatory requirements, and overall risk approach. The organization then consults sources to identify threats and vulnerabilities applicable to those systems and assets. Step 3: Create a Current Profile. The organization develops a Current Profile by indicating which Category and Subcategory outcomes from the Framework Core are currently being achieved. If an outcome is partially achieved, noting this fact will help support subsequent steps by providing baseline information. Step 4: Conduct a Risk Assessment. This assessment could be guided by the organization's overall risk management process or previous risk assessment activities. The organization analyzes the operational environment in order to discern the likelihood of a cybersecurity event and the impact that the event could have on the organization. It is important that organizations identify emerging risks and use cyber threat information from internal and external sources to gain a better understanding of the likelihood and impact of cybersecurity events. Step 5: Create a Target Profile. The organization creates a Target Profile that focuses on the assessment of the Framework Categories and Subcategories describing the organization's desired cybersecurity",
+    "chunk_id": "D01-c0052",
+    "trust": "trusted",
+    "score": 0.0167,
+    "retriever": "hybrid",
+    "dense_cos": 0.7028990983963013
+   },
+   {
+    "doc_id": "D09",
+    "section": "14 With what other activities should the ISCP and the recovery solutions be coordinated?",
+    "page_start": 140,
+    "page_end": 140,
+    "text": "Services; and \u0083 CP 9: Information System Backup. Development/Acquisition Phase. As initial concepts evolve into information system development, specific contingency solutions may be determined. As in the Initiation phase, technical contingency planning considerations in this phase should reflect system and operational requirements. The design should incorporate redundancy and robustness directly into the system architecture to optimize reliability, maintainability, and availability during the later Operation/Maintenance phase. By considering the recovery strategy during the initial design, costs are reduced and problems associated with retrofitting or modifying the system during the Operation/Maintenance phase are minimized. Security controls are refined during the Development/Acquisition phase, lending an opportunity to ensure that contingency planning controls are appropriately addressed by the recovery strategy. If multiple applications are hosted within the new information system, recovery priority sequence for those applications should be set to assist with selecting the appropriate recovery strategy and sequencing for the contingency plan implementation. Examples of contingency measures that should be considered in this phase are redundant communications paths, elimination of single points of failure, enhanced fault tolerance of network components and interfaces, power",
+    "chunk_id": "D09-c0409",
+    "trust": "trusted",
+    "score": 0.0313,
+    "retriever": "hybrid",
+    "dense_cos": 0.6377584338188171
+   },
+   {
+    "doc_id": "D09",
+    "section": "3.6 Plan Maintenance",
+    "page_start": 48,
+    "page_end": 49,
+    "text": "operational, and organizational requirements for contingency planning. Appendix D discusses planning considerations regarding personnel which should be coordinated with the ISCP development. As shown in Figure 4-1, this guide identifies five main components of the contingency plan. The supporting information and plan appendices provide essential information to ensure a comprehensive plan. The Activation and Notification, Recovery, and Reconstitution Phases address specific actions that the organization should take following a system disruption or emergency. Each plan component is discussed later in this section. Supporting Information \u2022 BIA \u2022 POC lists \u2022 Procedures Activation and Notification Phase \u2022 Activation criteria \u2022 Notification procedures \u2022 Outage assessment Recovery Phase \u2022 Sequence recovery activities \u2022 Recovery procedures \u2022 Escalation and notifications Reconstitution Phase \u2022 Concurrent processing \u2022 Testing \u2022 Notifications \u2022 Cleanup \u2022 Offsite data storage \u2022 Backup \u2022 Documentation Appendices \u2022 BIA \u2022 POC lists \u2022 Procedures Plan Development \u2022 Incorporate BIA findings \u2022 Document recovery strategy Figure 4-1: Contingency Plan Structure Plans should be formatted to provide quick and clear directions in the event that personnel unfamiliar with the plan or the",
+    "chunk_id": "D09-c0129",
+    "trust": "trusted",
+    "score": 0.0299,
+    "retriever": "hybrid",
+    "dense_cos": 0.6534402370452881
+   },
+   {
+    "doc_id": "D09",
+    "section": "1 Determine mission/business processes and recovery criticality.  Mission/business processes",
+    "page_start": 119,
+    "page_end": 119,
+    "text": "1. Determine mission/business processes and recovery criticality. Mission/business processes supported by the system are identified and the impact of a system disruption to those processes is determined along with outage impacts and estimated downtime. The downtime should reflect the maximum that an organization can tolerate while still maintaining the mission. 2. Identify resource requirements. Realistic recovery efforts require a thorough evaluation of the resources required to resume mission/business processes and related interdependencies as quickly as possible. Examples of resources that should be identified include facilities, personnel, equipment, software, data files, system components, and vital records. 3. Identify recovery priorities for system resources. Based upon the results from the previous activities, system resources can more clearly be linked to critical mission/business processes. Priority levels can be established for sequencing recovery activities and resources. This document is used to build the {system name} Information System Contingency Plan (ISCP) and is included as a key component of the ISCP. It also may be used to support the development of other contingency plans associated with the system, including, but not limited to, the Disaster",
+    "chunk_id": "D09-c0347",
+    "trust": "trusted",
+    "score": 0.0267,
+    "retriever": "hybrid",
+    "dense_cos": 0.6199527978897095
+   },
+   {
+    "doc_id": "D09",
+    "section": "7 Ensure plan maintenance.",
+    "page_start": 27,
+    "page_end": 27,
+    "text": "7. Ensure plan maintenance. These steps represent key elements in a comprehensive information system contingency planning capability. Developing contingency planning policy and performing system BIA(s) are accomplished early in the SDLC (see Appendix F) and before the systems are categorized in accordance with the RMF. Six of the seven planning process steps are discussed in this section. Because plan development represents the core of information system contingency planning, including the individual sections that compose the plan, plan development is addressed in Chapter 4. Responsibility for the planning process generally falls under the auspice of the Information System Contingency Plan Coordinator, or ISCP Coordinator, who is typically a functional or resource manager within the organization. The ISCP Coordinator develops the strategy in cooperation with other functional and resource managers associated with the system or the mission/business processes supported by the system. The ISCP Coordinator also typically manages development and execution of the contingency plan. All federal information systems must have a contingency plan. Figure 3-1 illustrates the contingency planning process. Figure 3-1: Contingency Planning Process Develop Contingency Planning Policy Conduct Business",
+    "chunk_id": "D09-c0061",
+    "trust": "trusted",
+    "score": 0.0318,
+    "retriever": "hybrid",
+    "dense_cos": 0.6648949980735779
+   },
+   {
+    "doc_id": "D09",
+    "section": "1.4 Document Structure",
+    "page_start": 18,
+    "page_end": 18,
+    "text": "1.4 Document Structure This document is designed to logically lead the reader through the contingency plan development process. The process includes designing a contingency planning program, evaluating the organization's needs against contingency strategy options based on the system impact levels, security controls, and technical considerations, and documenting the contingency strategy into a contingency plan, testing the plan, and maintaining it. The resulting contingency plan serves as a \u201cuser's manual\u201d for executing the strategy in the event of a disruption. Where possible, examples or hypothetical situations are included to provide greater understanding. The remaining chapters of this document address the following areas of contingency planning: \u0083 Chapter 2, Background, provides background information about contingency planning, including the purpose of various security and emergency management-related plans, their relationships to ISCPs, and how the plans are integrated into an organization's overall resilience strategy by implementing the six steps of the Risk Management Framework (RMF).5 In addition, the way in which the FIPS 199 impact levels and NIST SP 800-53 contingency planning controls must be considered during the contingency planning process is also explained.",
+    "chunk_id": "D09-c0032",
+    "trust": "trusted",
+    "score": 0.0275,
+    "retriever": "hybrid",
+    "dense_cos": 0.645600438117981
+   },
+   {
+    "doc_id": "D09",
+    "section": "1.4 Document Structure",
+    "page_start": 18,
+    "page_end": 18,
+    "text": "by implementing the six steps of the Risk Management Framework (RMF).5 In addition, the way in which the FIPS 199 impact levels and NIST SP 800-53 contingency planning controls must be considered during the contingency planning process is also explained. \u0083 Chapter 3, Information System Contingency Planning Process, details the fundamental planning principles necessary for developing an effective contingency capability. The principles outlined in this section are applicable to all information systems. The section presents contingency planning guidelines for all elements of the planning cycle, including business impact analysis, alternate site selection, and recovery strategies. The section also discusses the development of contingency plan teams and the roles and responsibilities commonly assigned to personnel during plan activation. \u0083 Chapter 4, Information System Contingency Plan Development, breaks down the activities necessary to document the contingency strategy and develop the ISCP. Maintaining, testing, training, and exercising the contingency plan are also discussed in this section. \u0083 Chapter 5, Technical Contingency Planning Considerations, describes contingency planning concerns specific to the three common platform types listed in Section 1.3, Scope. This section helps contingency",
+    "chunk_id": "D09-c0033",
+    "trust": "trusted",
+    "score": 0.0269,
+    "retriever": "hybrid",
+    "dense_cos": 0.6410174369812012
+   }
+  ]
+ },
+ "qid": "A2",
+ "qtype": "ambiguous",
+ "correct": 0,
+ "why": "expected clarify, got abstain"
+}

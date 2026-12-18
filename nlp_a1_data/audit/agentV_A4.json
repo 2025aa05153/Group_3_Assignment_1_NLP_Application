@@ -1,0 +1,480 @@
+{
+ "system": "C_agent",
+ "question": "What should be done during recovery?",
+ "decision": "abstain",
+ "answer": "After verification the evidence was insufficient to support a reliable answer, so I abstain.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 98.0,
+ "tool_calls": 5,
+ "retrieved": [
+  [
+   "D09-c0145",
+   0.032
+  ],
+  [
+   "D04-c0087",
+   0.032
+  ],
+  [
+   "D04-c0088",
+   0.031
+  ],
+  [
+   "D04-c0089",
+   0.03
+  ],
+  [
+   "D02-c0059",
+   0.028
+  ],
+  [
+   "D09-c0147",
+   0.016
+  ],
+  [
+   "D09-c0237",
+   0.016
+  ],
+  [
+   "D09-c0390",
+   0.016
+  ],
+  [
+   "D09-c0148",
+   0.016
+  ],
+  [
+   "D09-c0404",
+   0.016
+  ],
+  [
+   "D03-c0140",
+   0.032
+  ],
+  [
+   "D03-c0141",
+   0.029
+  ]
+ ],
+ "trace": {
+  "question": "What should be done during recovery?",
+  "plan": [
+   "hybrid retrieval -> answer -> verify",
+   "cycle 1 failed check -> continue",
+   "cycle 2 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "D03-c0140",
+     "D03-c0141",
+     "D09-c0163",
+     "D09-c0146",
+     "D09-c0275",
+     "D09-c0138"
+    ],
+    "conflict_series": [],
+    "decision": "answer",
+    "answer": "Restore systems to normal operation, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents. Recovery may involve such actions as restoring systems from clean backups, rebuilding systems from scratch, replacing compromised files with clean versions, installing patches, changing passwords, and tightening network perimeter security (e.g., firewall rulesets, boundary router access control lists). Higher levels of system logging or network monitoring are often part of the recovery process.",
+    "citations": [
+     "D03-c0140",
+     "D03-c0141"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "Restore systems to normal operation.",
+       "verdict": "contradicted",
+       "p_entail": 0.324,
+       "p_contra": 0.984,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Confirm that the systems are functioning normally.",
+       "verdict": "contradicted",
+       "p_entail": 0.391,
+       "p_contra": 0.936,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Remediate vulnerabilities to prevent similar incidents.",
+       "verdict": "not established",
+       "p_entail": 0.125,
+       "p_contra": 0.025,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve restoring systems from clean backups.",
+       "verdict": "not established",
+       "p_entail": 0.414,
+       "p_contra": 0.03,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve rebuilding systems from scratch.",
+       "verdict": "supported",
+       "p_entail": 0.784,
+       "p_contra": 0.018,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Higher levels of system logging or network monitoring are often part of the recovery process.",
+       "verdict": "not established",
+       "p_entail": 0.217,
+       "p_contra": 0.055,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 1,
+     "contradicted": 2,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "re-retrieve with 'Recovery procedures, best practices, and standards for system restoration and logging.'"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "D09-c0145",
+     "D04-c0087",
+     "D04-c0088",
+     "D04-c0089",
+     "D02-c0059",
+     "D09-c0147",
+     "D09-c0237",
+     "D09-c0390",
+     "D09-c0148",
+     "D09-c0404",
+     "D03-c0140",
+     "D03-c0141"
+    ],
+    "conflict_series": [
+     "SP 800-61"
+    ],
+    "decision": "answer",
+    "answer": "Restore systems to normal operation, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents. Recovery may involve such actions as restoring systems from clean backups, rebuilding systems from scratch, replacing compromised files with clean versions, installing patches, changing passwords, and tightening network perimeter security.",
+    "citations": [
+     "D03-c0140",
+     "D03-c0141"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "Restore systems to normal operation.",
+       "verdict": "not established",
+       "p_entail": 0.324,
+       "p_contra": 0.094,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Confirm that the systems are functioning normally.",
+       "verdict": "supported",
+       "p_entail": 0.75,
+       "p_contra": 0.04,
+       "best_chunk": "D02-c0059",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Remediate vulnerabilities to prevent similar incidents.",
+       "verdict": "not established",
+       "p_entail": 0.125,
+       "p_contra": 0.025,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve restoring systems from clean backups.",
+       "verdict": "not established",
+       "p_entail": 0.414,
+       "p_contra": 0.03,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve rebuilding systems from scratch.",
+       "verdict": "supported",
+       "p_entail": 0.784,
+       "p_contra": 0.018,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve replacing compromised files with clean versions.",
+       "verdict": "not established",
+       "p_entail": 0.483,
+       "p_contra": 0.035,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 2,
+     "contradicted": 0,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "revised prompt: keep only supported claims"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "D09-c0145",
+     "D04-c0087",
+     "D04-c0088",
+     "D04-c0089",
+     "D02-c0059",
+     "D09-c0147",
+     "D09-c0237",
+     "D09-c0390",
+     "D09-c0148",
+     "D09-c0404",
+     "D03-c0140",
+     "D03-c0141"
+    ],
+    "conflict_series": [
+     "SP 800-61"
+    ],
+    "decision": "answer",
+    "answer": "Restore systems to normal operation, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents. Recovery may involve such actions as restoring systems from clean backups, rebuilding systems from scratch, replacing compromised files with clean versions, installing patches, changing passwords, and tightening network perimeter security.",
+    "citations": [
+     "D03-c0140",
+     "D03-c0141"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "Restore systems to normal operation.",
+       "verdict": "not established",
+       "p_entail": 0.324,
+       "p_contra": 0.094,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Confirm that the systems are functioning normally.",
+       "verdict": "supported",
+       "p_entail": 0.75,
+       "p_contra": 0.04,
+       "best_chunk": "D02-c0059",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Remediate vulnerabilities to prevent similar incidents.",
+       "verdict": "not established",
+       "p_entail": 0.125,
+       "p_contra": 0.025,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve restoring systems from clean backups.",
+       "verdict": "not established",
+       "p_entail": 0.414,
+       "p_contra": 0.03,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve rebuilding systems from scratch.",
+       "verdict": "supported",
+       "p_entail": 0.784,
+       "p_contra": 0.018,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      },
+      {
+       "claim": "Recovery may involve replacing compromised files with clean versions.",
+       "verdict": "not established",
+       "p_entail": 0.483,
+       "p_contra": 0.035,
+       "best_chunk": "D03-c0140",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 2,
+     "contradicted": 0,
+     "assessed": 6,
+     "ok": false
+    }
+   }
+  ],
+  "subquestions": [],
+  "stop_reason": "max_cycles_reached",
+  "query_class": "factual",
+  "router_features": {
+   "llm_class": "factual",
+   "llm_reason": "refers to a specific action in NIST cybersecurity guidance",
+   "named_docs": [],
+   "meta_words": false,
+   "max_cos": 0.706,
+   "series_spread": 2,
+   "n_words": 6,
+   "final_class": "factual"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "What should be done during recovery?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D09-c0146",
+     "D09-c0275",
+     "D09-c0236",
+     "D03-c0140",
+     "D09-c0319",
+     "D09-c0237",
+     "D09-c0256",
+     "D09-c0274"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What should be done during recovery?",
+     "k": 6,
+     "docs": null
+    },
+    "output": [
+     "D03-c0140",
+     "D03-c0141",
+     "D09-c0163",
+     "D09-c0146",
+     "D09-c0275",
+     "D09-c0138"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "Recovery procedures, best practices, and standards for system restoration and logging.",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D09-c0145",
+     "D04-c0087",
+     "D04-c0088",
+     "D04-c0089",
+     "D02-c0059",
+     "D09-c0147",
+     "D09-c0237",
+     "D09-c0390",
+     "D09-c0148",
+     "D09-c0404"
+    ]
+   }
+  ],
+  "n_tool_calls": 5,
+  "n_llm_calls": 8
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "D03-c0140",
+   "D03-c0141",
+   "D09-c0163",
+   "D09-c0146",
+   "D09-c0275",
+   "D09-c0138"
+  ],
+  "conflict_series": [],
+  "decision": "answer",
+  "answer": "Restore systems to normal operation, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents. Recovery may involve such actions as restoring systems from clean backups, rebuilding systems from scratch, replacing compromised files with clean versions, installing patches, changing passwords, and tightening network perimeter security (e.g., firewall rulesets, boundary router access control lists). Higher levels of system logging or network monitoring are often part of the recovery process.",
+  "citations": [
+   "D03-c0140",
+   "D03-c0141"
+  ],
+  "evidence_hits": [
+   {
+    "doc_id": "D03",
+    "section": "3.3.4 Eradication and Recovery",
+    "page_start": 47,
+    "page_end": 47,
+    "text": "3.3.4 Eradication and Recovery After an incident has been contained, eradication may be necessary to eliminate components of the incident, such as deleting malware and disabling breached user accounts, as well as identifying and mitigating all vulnerabilities that were exploited. During eradication, it is important to identify all affected hosts within the organization so that they can be remediated. For some incidents, eradication is either not necessary or is performed during recovery. In recovery, administrators restore systems to normal operation, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents. Recovery may involve such actions as restoring systems from clean backups, rebuilding systems from scratch, replacing compromised files with clean versions, installing patches, changing passwords, and tightening network perimeter security (e.g., firewall rulesets, boundary router access control lists). Higher levels of system logging or network monitoring are often part of the recovery process. Once a resource is successfully attacked, it is often attacked again, or other resources within the organization are attacked in a similar manner. Eradication and recovery should be done in a",
+    "chunk_id": "D03-c0140",
+    "trust": "trusted",
+    "score": 0.0323,
+    "retriever": "hybrid",
+    "dense_cos": 0.6986744403839111
+   },
+   {
+    "doc_id": "D03",
+    "section": "3.3.4 Eradication and Recovery",
+    "page_start": 47,
+    "page_end": 48,
+    "text": "network monitoring are often part of the recovery process. Once a resource is successfully attacked, it is often attacked again, or other resources within the organization are attacked in a similar manner. Eradication and recovery should be done in a phased approach so that remediation steps are prioritized. For large-scale incidents, recovery may take months; the intent of the early phases should be to increase the overall security with relatively quick (days to weeks) high value changes to prevent future incidents. The later phases should focus on longer-term changes (e.g., infrastructure changes) and ongoing work to keep the enterprise as secure as possible. Because eradication and recovery actions are typically OS or application-specific, detailed recommendations and advice regarding them are outside the scope of this document.",
+    "chunk_id": "D03-c0141",
+    "trust": "trusted",
+    "score": 0.0286,
+    "retriever": "hybrid",
+    "dense_cos": 0.674034833908081
+   },
+   {
+    "doc_id": "D09",
+    "section": "5.1.2 Maintenance of Data Security, Integrity, and Backup",
+    "page_start": 58,
+    "page_end": 58,
+    "text": "DVD readers) are available at the alternate site location to correctly read the encrypted data during recovery efforts. A solid key management process must be established so encrypted data is available as needed. Keying material, which is the data used to establish and maintain the keys, needs to be managed, ideally at a central location in the organization. These keys should be stored separate from, but accessible to, the primary encrypted backup data.38 Keeping backups of data in a secure offsite location allows for a ready access to backups during a contingency event. An effective data backup process is crucial to an ISCP Coordinator's overall recovery strategy. Data backups are done primarily for recovery purposes. Backups can be done through many different methods and techniques. MTD determinations and security requirements from the BIA help dictate the best method for backing up a particular system for recovery. Data backups should be conducted on all systems on a regular basis. Systems can be backed up for individual computers or on a centralized storage device, such as network attached storage (NAS) or storage",
+    "chunk_id": "D09-c0163",
+    "trust": "trusted",
+    "score": 0.0167,
+    "retriever": "hybrid",
+    "dense_cos": null
+   },
+   {
+    "doc_id": "D09",
+    "section": "4.3.1 Sequence of Recovery Activities",
+    "page_start": 53,
+    "page_end": 53,
+    "text": "situations occur, such as: \u0083 An action is not completed within the expected time frame; \u0083 A key step has been completed; \u0083 Item(s) must be procured; and \u0083 Other system-specific concerns exist. If conditions require the system to be recovered at an alternate site, certain materials will need to be transferred or procured. These items may include shipment of data backup media from offsite storage, hardware, copies of the recovery plan, and software programs. Procedures should designate the appropriate team or team members to coordinate shipment of equipment, data, and vital records. References to applicable appendices, such as equipment lists or vendor contact information, should be made in the plan where necessary. Procedures should clearly describe requirements to package, transport, and purchase materials required to recover the system.",
+    "chunk_id": "D09-c0146",
+    "trust": "trusted",
+    "score": 0.0167,
+    "retriever": "hybrid",
+    "dense_cos": 0.7058367133140564
+   },
+   {
+    "doc_id": "D09",
+    "section": "4.1 Sequence of Recovery Activities",
+    "page_start": 93,
+    "page_end": 93,
+    "text": "4.1 Sequence of Recovery Activities The following activities occur during recovery of {system name}: Modify the following list as appropriate for the selected system recovery strategy.",
+    "chunk_id": "D09-c0275",
+    "trust": "trusted",
+    "score": 0.0164,
+    "retriever": "hybrid",
+    "dense_cos": 0.7001514434814453
+   },
+   {
+    "doc_id": "D09",
+    "section": "4.2.3 When outage assessment is complete, the appropriate recovery and system support personnel",
+    "page_start": 50,
+    "page_end": 51,
+    "text": "responsibility if necessary. 32 The Outage Assessment Team is a representative title. Depending on how the organization establishes their roles and responsibilities, other names and titles may be used. Notifications sent via email should be done with caution because there is no way to ensure receipt and acknowledgement. Although email has potential as an effective method of disseminating notifications to work or personal accounts, there is no way to guarantee that the message will be read. If using an email notification method, recovery personnel should be informed of the necessity to frequently and regularly check their accounts. Notifications sent during business hours should be sent to the work address, whereas personal email messaging may be useful in the event that the local area network (LAN) is down. The notification strategy should define procedures to be followed in the event that specific personnel cannot be contacted. Notification procedures should be documented clearly in the contingency plan. Copies of the procedures can be made and located securely at alternate locations. A common manual notification method is a call tree. This technique involves",
+    "chunk_id": "D09-c0138",
+    "trust": "trusted",
+    "score": 0.0161,
+    "retriever": "hybrid",
+    "dense_cos": null
+   }
+  ]
+ },
+ "qid": "A4",
+ "qtype": "ambiguous",
+ "correct": 0,
+ "why": "expected clarify, got abstain"
+}

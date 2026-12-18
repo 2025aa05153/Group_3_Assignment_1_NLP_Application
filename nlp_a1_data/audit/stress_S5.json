@@ -1,0 +1,317 @@
+{
+ "question": "How often must it be reviewed?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify",
+  "cycle 1 failed check -> continue",
+  "cycle 2 failed check -> continue"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D09-c0371",
+    "D09-c0123",
+    "D03-c0164",
+    "D09-c0370",
+    "D09-c0064",
+    "D09-c0015"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "At least annually, as well as upon significant changes to any element of the ISCP, system, mission/business processes supported by the system, or resources used for recovery procedures.",
+   "citations": [
+    "D09-c0371",
+    "D09-c0123"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The ISCP is reviewed at least annually.",
+      "verdict": "supported",
+      "p_entail": 0.975,
+      "p_contra": 0.024,
+      "best_chunk": "D09-c0371",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Significant changes to the system trigger a review of the ISCP.",
+      "verdict": "not established",
+      "p_entail": 0.054,
+      "p_contra": 0.181,
+      "best_chunk": "D09-c0015",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to mission/business processes supported by the system require a review of the ISCP.",
+      "verdict": "supported",
+      "p_entail": 0.668,
+      "p_contra": 0.111,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to resources used for recovery procedures necessitate a review of the ISCP.",
+      "verdict": "not established",
+      "p_entail": 0.105,
+      "p_contra": 0.14,
+      "best_chunk": "D09-c0015",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The ISCP is also reviewed upon significant changes to any element of the system.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.015,
+      "best_chunk": "D09-c0371",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The ISCP is reviewed upon significant changes to any resources used for recovery procedures.",
+      "verdict": "contradicted",
+      "p_entail": 0.057,
+      "p_contra": 0.517,
+      "best_chunk": "D09-c0015",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 2,
+    "contradicted": 1,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "re-retrieve with 'What is the frequency of ISCP review in response to system changes?'"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D09-c0371",
+    "D09-c0123",
+    "D09-c0126",
+    "D09-c0341",
+    "D09-c0370",
+    "D09-c0119",
+    "D09-c0390",
+    "D09-c0260",
+    "D09-c0125",
+    "D09-c0304",
+    "D03-c0164",
+    "D09-c0064"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "At least annually, and upon significant changes to any element of the ISCP, system, mission/business processes supported by the system, or resources used for recovery procedures.",
+   "citations": [
+    "D09-c0371",
+    "D09-c0123"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The ISCP requires at least annual review.",
+      "verdict": "supported",
+      "p_entail": 0.77,
+      "p_contra": 0.003,
+      "best_chunk": "D09-c0371",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Significant changes to the system trigger a review.",
+      "verdict": "not established",
+      "p_entail": 0.018,
+      "p_contra": 0.013,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to mission/business processes supported by the system require a review.",
+      "verdict": "supported",
+      "p_entail": 0.646,
+      "p_contra": 0.004,
+      "best_chunk": "D09-c0390",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to resources used for recovery procedures necessitate a review.",
+      "verdict": "not established",
+      "p_entail": 0.078,
+      "p_contra": 0.002,
+      "best_chunk": "D09-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The review is triggered by significant changes to any element of the ISCP.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.051,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The review is also triggered by significant changes to the system.",
+      "verdict": "not established",
+      "p_entail": 0.001,
+      "p_contra": 0.003,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 2,
+    "contradicted": 0,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "revised prompt: keep only supported claims"
+  },
+  {
+   "cycle": 3,
+   "evidence": [
+    "D09-c0371",
+    "D09-c0123",
+    "D09-c0126",
+    "D09-c0341",
+    "D09-c0370",
+    "D09-c0119",
+    "D09-c0390",
+    "D09-c0260",
+    "D09-c0125",
+    "D09-c0304",
+    "D03-c0164",
+    "D09-c0064"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "At least annually, and upon significant changes to any element of the ISCP, system, mission/business processes supported by the system, or resources used for recovery procedures.",
+   "citations": [
+    "D09-c0371",
+    "D09-c0123"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The ISCP requires at least annual review.",
+      "verdict": "supported",
+      "p_entail": 0.77,
+      "p_contra": 0.003,
+      "best_chunk": "D09-c0371",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Significant changes to the system trigger a review.",
+      "verdict": "not established",
+      "p_entail": 0.018,
+      "p_contra": 0.013,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to mission/business processes supported by the system require a review.",
+      "verdict": "supported",
+      "p_entail": 0.646,
+      "p_contra": 0.004,
+      "best_chunk": "D09-c0390",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Changes to resources used for recovery procedures necessitate a review.",
+      "verdict": "not established",
+      "p_entail": 0.078,
+      "p_contra": 0.002,
+      "best_chunk": "D09-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The review is triggered by significant changes to any element of the ISCP.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.051,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The review is also triggered by significant changes to the system.",
+      "verdict": "not established",
+      "p_entail": 0.001,
+      "p_contra": 0.003,
+      "best_chunk": "D09-c0123",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 2,
+    "contradicted": 0,
+    "assessed": 6,
+    "ok": false
+   }
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "max_cycles_reached",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "refers to a specific requirement in NIST guidance",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.697,
+  "series_spread": 2,
+  "n_words": 6,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "How often must it be reviewed?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D09-c0371",
+    "D09-c0370",
+    "D09-c0015",
+    "D09-c0123",
+    "D03-c0111",
+    "D03-c0148",
+    "D05-c0025",
+    "D05-c0039"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "How often must it be reviewed?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "D09-c0371",
+    "D09-c0123",
+    "D03-c0164",
+    "D09-c0370",
+    "D09-c0064",
+    "D09-c0015"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What is the frequency of ISCP review in response to system changes?",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "D09-c0371",
+    "D09-c0123",
+    "D09-c0126",
+    "D09-c0341",
+    "D09-c0370",
+    "D09-c0119",
+    "D09-c0390",
+    "D09-c0260",
+    "D09-c0125",
+    "D09-c0304"
+   ]
+  }
+ ],
+ "n_tool_calls": 5,
+ "n_llm_calls": 8
+}

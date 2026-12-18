@@ -1,0 +1,608 @@
+doc_id,section,page_start,page_end,n_chunks,first_chunk
+D01,front matter,1,10,22,D01-c0000
+D01,1.1 Overview of the Framework,10,11,3,D01-c0022
+D01,1.2 Risk Management and the Cybersecurity Framework,11,12,2,D01-c0025
+D01,1.3 Document Overview,12,13,2,D01-c0027
+D01,2.1 Framework Core,13,15,5,D01-c0029
+D01,2.2 Framework Implementation  Tiers,15,18,9,D01-c0034
+D01,2.3 Framework Profile,18,20,6,D01-c0043
+D01,3.1 Basic Review of Cybersecurity Practices,20,21,2,D01-c0049
+D01,3.2 Establishing or Improving a Cybersecurity Program,21,22,5,D01-c0051
+D01,3.3 Communicating Cybers ecurity Requirements with Stakeholders,22,24,6,D01-c0056
+D01,3.4 Buying Decisions,25,25,1,D01-c0062
+D01,3.5 Identifying Opportunities for New or Revised Informative,25,25,1,D01-c0063
+D01,3.6 Methodology to Protect Privacy and Civil Libert ies,25,31,12,D01-c0064
+D01,"3 NIST SP 800-53 Rev. 4 AC-20, SA-9",31,55,40,D01-c0076
+D02,front matter,1,5,7,D02-c0000
+D02,1 Cybersecurity Framework (CSF) Overview,6,7,5,D02-c0007
+D02,2 Introduction to the CSF Core,8,10,6,D02-c0012
+D02,3.1 CSF Profiles,11,11,1,D02-c0018
+D02,1 A Cur,11,11,1,D02-c0019
+D02,2 A Target Profile specifies the desired outcomes that an organization has selected and,11,11,1,D02-c0020
+D02,1 Scope the Organizational Profile. Document the high-level facts and assumptions on,12,12,1,D02-c0021
+D02,2 Gather the information needed to prepare the Organizational Profile. Examples of,12,12,1,D02-c0022
+D02,3 Create the Organizational Profile. Determine what types of information the Profile,12,12,1,D02-c0023
+D02,"5 Implement the action plan, and update the Organizational Profile. Follow the action",12,12,1,D02-c0024
+D02,3.2 CSF Tiers,12,13,2,D02-c0025
+D02,4 Introduction to Online Resources That Supplement the CSF,14,14,3,D02-c0027
+D02,5 Improving Cybersecurity Risk Communication and Integration,15,15,1,D02-c0030
+D02,5.1 Improving Risk Management Communication,15,16,4,D02-c0031
+D02,5.2 Improving Integration with Other Risk Management Programs,16,19,7,D02-c0035
+D02,Appendix A CSF Core,20,20,1,D02-c0042
+D02,1.1 Subcategories that were relocated in CSF 2.0.,20,28,17,D02-c0043
+D02,Appendix B CSF Tiers,29,30,5,D02-c0060
+D02,Appendix C Glossary,31,32,4,D02-c0065
+D03,front matter,1,13,23,D03-c0000
+D03,1.1 Authority,14,14,2,D03-c0023
+D03,1.2 Purpose and Scope,14,14,1,D03-c0025
+D03,1.3 Audience,14,14,1,D03-c0026
+D03,1.4 Document Structure,14,15,1,D03-c0027
+D03,2 Organizing a Computer Security Incident Response Capability,16,16,1,D03-c0028
+D03,2.1 Events and Incidents,16,16,2,D03-c0029
+D03,2.2 Need for Incident Response,16,17,4,D03-c0031
+D03,"2.3 Incident Response Policy, Plan, and Procedure Creation",17,17,1,D03-c0035
+D03,2.3.1 Policy Elements,17,18,1,D03-c0036
+D03,2.3.2 Plan Elements,18,18,2,D03-c0037
+D03,2.3.3 Procedure Elements,18,19,1,D03-c0039
+D03,2.3.4 Sharing Information With Outside Parties,19,20,2,D03-c0040
+D03,2.3.4.1 The Media,20,21,2,D03-c0042
+D03,2.3.4.2 Law Enforcement,21,21,2,D03-c0044
+D03,2.3.4.3 Incident Reporting Organizations,21,22,2,D03-c0046
+D03,2.3.4.4 Other Outside Parties,22,23,4,D03-c0048
+D03,2.4 Incident Response Team Structure,23,23,1,D03-c0052
+D03,2.4.1 Team Models,23,24,3,D03-c0053
+D03,2.4.2 Team Model Selection,24,26,8,D03-c0056
+D03,2.4.3 Incident Response Personnel,26,27,5,D03-c0064
+D03,2.4.4 Dependencies within Organizations,27,28,3,D03-c0069
+D03,2.5 Incident Response Team Services,28,29,3,D03-c0072
+D03,2.6 Recommendations,29,30,4,D03-c0075
+D03,3 Handling an Incident,31,31,2,D03-c0079
+D03,3.1 Preparation,31,31,1,D03-c0081
+D03,3.1.1 Preparing to Handle Incidents,31,33,6,D03-c0082
+D03,3.1.2 Preventing Incidents,33,33,1,D03-c0088
+D03,"23 Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities,",33,34,4,D03-c0089
+D03,29 NIST hosts a security checklists repository at http://checklists.nist.gov/.,34,34,1,D03-c0093
+D03,3.2.1 Attack Vectors,35,36,3,D03-c0094
+D03,3.2.2 Signs of an Incident,36,37,3,D03-c0097
+D03,3.2.3 Sources of Precursors and Indicators,37,38,6,D03-c0100
+D03,3.2.4 Incident Analysis,38,40,11,D03-c0106
+D03,3.2.5 Incident Documentation,40,40,1,D03-c0117
+D03,35 More information on NTP is available at http://www.ntp.org/.,40,41,4,D03-c0118
+D03,3.2.6 Incident Prioritization,42,43,7,D03-c0122
+D03,3.2.7 Incident Notification,43,44,2,D03-c0129
+D03,3.3.1 Choosing a Containment Strategy,45,46,3,D03-c0131
+D03,3.3.2 Evidence Gathering and Handling,46,46,3,D03-c0134
+D03,3.3.3 Identifying the Attacking Hosts,47,47,3,D03-c0137
+D03,3.3.4 Eradication and Recovery,47,48,2,D03-c0140
+D03,3.4.1 Lessons Learned,48,49,5,D03-c0142
+D03,3.4.2 Using Collected Incident Data,49,51,8,D03-c0147
+D03,3.4.3 Evidence Retention,51,52,2,D03-c0155
+D03,3.5 Incident Handling Checklist,52,52,1,D03-c0157
+D03,"1.4 As soon as the handler believes an incident has occurred, begin documenting",52,52,1,D03-c0158
+D03,"6.3 If more affected hosts are discovered (e.g., new malware infections), repeat",52,52,1,D03-c0159
+D03,3.6 Recommendations,52,54,8,D03-c0160
+D03,4 Coordination and Information Sharing,55,55,3,D03-c0168
+D03,4.1 Coordination,55,56,1,D03-c0171
+D03,4.1.1 Coordination Relationships,56,57,4,D03-c0172
+D03,4.1.2 Sharing Agreements and Reporting Requirements,57,57,1,D03-c0176
+D03,4.2 Information Sharing Techniques,58,58,1,D03-c0177
+D03,4.2.1 Ad Hoc,58,58,2,D03-c0178
+D03,4.2.2 Partially Automated,58,59,3,D03-c0180
+D03,4.2.3 Security Considerations,59,59,1,D03-c0183
+D03,4.3 Granular Information Sharing,59,59,1,D03-c0184
+D03,4.3.1 Business Impact Information,59,60,3,D03-c0185
+D03,4.3.2 Technical Information,60,61,3,D03-c0188
+D03,4.4 Recommendations,61,62,4,D03-c0191
+D03,2 What indicators of the incident might the organization detect? Which indicators would cause,62,62,1,D03-c0195
+D03,3 What additional tools might be needed to detect this particular incident? (Section 3.2.3),62,62,1,D03-c0196
+D03,6 How would the team prioritize the handling of this incident? (Section 3.2.6),62,62,1,D03-c0197
+D03,2 What could happen if the incident were not contained? (Section 3.3.1),62,63,1,D03-c0198
+D03,1 Who would attend the lessons learned meeting regarding this incident? (Section 3.4.1),63,63,1,D03-c0199
+D03,3 What could be done to improve detection of similar incidents? (Section 3.1.2),63,63,1,D03-c0200
+D03,4 What other communications with external parties may occur? (Section 2.3.2),63,63,2,D03-c0201
+D03,1 Whom should the organization contact regarding the external IP address in question?,63,64,1,D03-c0203
+D03,1 How would the incident response team identify all infected hosts?,64,64,2,D03-c0204
+D03,2 What would the team do to keep the investigation confidential?,64,64,1,D03-c0206
+D03,1 What sources might the team use to determine when the compromise had occurred?,64,65,3,D03-c0207
+D03,1 How would the team determine what actions had been performed?,65,66,2,D03-c0210
+D03,2 How would the team identify who had been performing the vulnerability scans?,66,67,4,D03-c0212
+D03,2 What impact could heightened physical security controls have on the team's responses to,67,67,1,D03-c0216
+D03,2 What privacy considerations may impact the handling of this incident?,67,75,13,D03-c0217
+D03,1 What is an incident?,75,75,1,D03-c0230
+D03,2 What is incident handling?,75,75,1,D03-c0231
+D03,4 What is an incident response team?,75,75,1,D03-c0232
+D03,5 What services does the incident response team provide?,75,75,1,D03-c0233
+D03,6 To whom should incidents be reported?,75,76,2,D03-c0234
+D03,7 How are incidents reported?,76,76,1,D03-c0236
+D03,8 What information should be provided when reporting an incident?,76,76,1,D03-c0237
+D03,9 How quickly does the incident response team respond to an incident report?,76,76,1,D03-c0238
+D03,10 When should a person involved with an incident contact law enforcement?,76,76,1,D03-c0239
+D03,11 What should someone do who discovers that a system has been attacked?,76,76,1,D03-c0240
+D03,12 What should someone do who is contacted by the media regarding an incident?,76,80,7,D03-c0241
+D04,front matter,1,9,12,D04-c0000
+D04,1 Introduction,10,11,3,D04-c0012
+D04,1.1 Purpose and Scope,11,11,2,D04-c0015
+D04,1.2 Document Structure,11,11,1,D04-c0017
+D04,2 Incident Response as Part of Cybersecurity Risk Management,12,12,1,D04-c0018
+D04,2.1 Incident Response Life Cycle Model,12,14,6,D04-c0019
+D04,2.2 Incident Response Roles and Responsibilities,14,16,6,D04-c0025
+D04,"2.3 Incident Response Policies, Processes, and Procedures",16,17,2,D04-c0031
+D04,3 CSF 2.0 Community Profile for Cyber Incident Risk Management,18,19,4,D04-c0033
+D04,3.1 Preparation and Lessons Learned,19,31,26,D04-c0037
+D04,3.2 Incident Response,31,45,31,D04-c0063
+D04,"Appendix A List of Symbols, Abbreviations, and Acronyms",46,46,1,D04-c0094
+D04,Appendix B Glossary,47,47,2,D04-c0095
+D04,Appendix C Change Log,48,48,1,D04-c0097
+D05,front matter,1,11,15,D05-c0000
+D05,1 Purpose,12,12,1,D05-c0015
+D05,2 Introduction,13,14,5,D05-c0016
+D05,4 Authenticator Assurance Levels,16,16,2,D05-c0021
+D05,4.1.1 Permitted Authenticator Types,16,16,1,D05-c0023
+D05,4.1.2 Authenticator and Verifier Requirements,17,17,1,D05-c0024
+D05,4.1.3 Reauthentication,17,17,1,D05-c0025
+D05,4.1.4 Security Controls,17,17,1,D05-c0026
+D05,4.1.5 Records Retention Policy,17,17,1,D05-c0027
+D05,4.2.1 Permitted Authenticator Types,18,18,2,D05-c0028
+D05,4.2.2 Authenticator and Verifier Requirements,18,19,2,D05-c0030
+D05,4.2.3 Reauthentication,19,19,1,D05-c0032
+D05,4.2.4 Security Controls,19,19,1,D05-c0033
+D05,4.2.5 Records Retention Policy,19,19,1,D05-c0034
+D05,4.3.1 Permitted Authenticator Types,20,20,1,D05-c0035
+D05,4.3.2 Authenticator and Verifier Requirements,20,20,1,D05-c0036
+D05,5.2.8 All authentication and reauthentication processes at AAL3 SHALL demonstrate,20,21,2,D05-c0037
+D05,4.3.3 Reauthentication,21,21,1,D05-c0039
+D05,4.3.4 Security Controls,21,21,1,D05-c0040
+D05,4.3.5 Records Retention Policy,21,23,4,D05-c0041
+D05,5 Authenticator and Verifier Requirements,24,24,1,D05-c0045
+D05,5.1.1 Memorized Secrets,24,24,1,D05-c0046
+D05,5.1.1.1 Memorized Secret Authenticators,24,24,1,D05-c0047
+D05,5.1.1.2 Memorized Secret Verifiers,24,26,8,D05-c0048
+D05,5.1.2 Look-Up Secrets,26,26,1,D05-c0056
+D05,5.1.2.1 Look-Up Secret Authenticators,27,27,1,D05-c0057
+D05,5.1.2.2 Look-Up Secret Verifiers,27,27,2,D05-c0058
+D05,5.1.3 Out-of-Band Devices,27,28,2,D05-c0060
+D05,5.1.3.1 Out-of-Band Authenticators,28,29,3,D05-c0062
+D05,5.1.3.2 Out-of-Band Verifiers,29,29,3,D05-c0065
+D05,5.1.3.3 Authentication using the Public Switched Telephone Network,30,30,1,D05-c0068
+D05,5.1.4 Single-Factor OTP Device,30,30,1,D05-c0069
+D05,5.1.4.1 Single-Factor OTP Authenticators,30,31,2,D05-c0070
+D05,5.1.4.2 Single-Factor OTP Verifiers,31,31,2,D05-c0072
+D05,5.1.5 Multi-Factor OTP Devices,31,31,1,D05-c0074
+D05,5.1.5.1 Multi-Factor OTP Authenticators,31,32,3,D05-c0075
+D05,5.1.5.2 Multi-Factor OTP Verifiers,32,33,2,D05-c0078
+D05,5.1.6 Single-Factor Cryptographic Software,33,33,1,D05-c0080
+D05,5.1.6.1 Single-Factor Cryptographic Software Authenticators,33,33,1,D05-c0081
+D05,5.1.6.2 Single-Factor Cryptographic Software Verifiers,33,33,1,D05-c0082
+D05,5.1.7 Single-Factor Cryptographic Devices,33,34,1,D05-c0083
+D05,5.1.7.1 Single-Factor Cryptographic Device Authenticators,34,34,2,D05-c0084
+D05,5.1.7.2 Single-Factor Cryptographic Device Verifiers,34,34,1,D05-c0086
+D05,5.1.8 Multi-Factor Cryptographic Software,34,34,1,D05-c0087
+D05,5.1.8.1 Multi-Factor Cryptographic Software Authenticators,35,35,2,D05-c0088
+D05,5.1.8.2 Multi-Factor Cryptographic Software Verifiers,35,35,1,D05-c0090
+D05,5.1.9 Multi-Factor Cryptographic Devices,35,35,1,D05-c0091
+D05,5.1.9.1 Multi-Factor Cryptographic Device Authenticators,35,36,2,D05-c0092
+D05,5.1.9.2 Multi-Factor Cryptographic Device Verifiers,36,36,1,D05-c0094
+D05,5.2.1 Physical Authenticators,36,36,1,D05-c0095
+D05,5.2.2 Rate Limiting (Throttling),36,37,2,D05-c0096
+D05,5.2.3 Use of Biometrics,37,39,6,D05-c0098
+D05,5.2.4 Attestation,39,39,1,D05-c0104
+D05,5.2.5 Verifier Impersonation Resistance,39,40,2,D05-c0105
+D05,5.2.6 Verifier-CSP Communications,40,40,1,D05-c0107
+D05,5.2.7 Verifier-Compromise Resistance,40,41,2,D05-c0108
+D05,5.2.8 Replay Resistance,41,41,1,D05-c0110
+D05,5.2.9 Authentication Intent,41,41,2,D05-c0111
+D05,5.2.10 Restricted Authenticators,41,42,2,D05-c0113
+D05,4 Develop a migration plan for the possibility that the RESTRICTED authenticator is,42,42,1,D05-c0115
+D05,6 Authenticator Lifecycle Management,43,43,1,D05-c0116
+D05,"5.2.2 The CSP SHALL also verify the type of user-provided authenticator (e.g., single-factor",43,43,2,D05-c0117
+D05,6.1.1 Binding at Enrollment,44,44,3,D05-c0119
+D05,1 The applicant SHALL identify themselves in each new binding transaction by,44,44,1,D05-c0122
+D05,1 The applicant SHALL identify themselves in person by either using a secret as,44,44,1,D05-c0123
+D05,"3 If the CSP issues long-term authenticator secrets during a physical transaction, then",45,45,1,D05-c0124
+D05,6.1.2.1 Binding of an Additional Authenticator at Existing AAL,45,45,2,D05-c0125
+D05,6.1.2.2 Adding an Additional Factor to a Single-Factor Account,45,45,1,D05-c0127
+D05,6.1.2.3 Replacement of a Lost Authentication Factor,45,46,3,D05-c0128
+D05,6.1.3 Binding to a Subscriber-provided Authenticator,46,46,1,D05-c0131
+D05,6.1.4 Renewal,46,47,4,D05-c0132
+D05,7 Session Management,48,48,3,D05-c0136
+D05,2 SHALL be generated by an approved random bit generator [SP 800-90Ar1] and,48,49,1,D05-c0139
+D05,6 SHALL be sent to and received from the device using an authenticated protected,49,49,1,D05-c0140
+D05,8 SHALL NOT be available to insecure communications between the host and,49,49,1,D05-c0141
+D05,7.1.1 Browser Cookies,49,49,1,D05-c0142
+D05,3 SHOULD be tagged to be inaccessible via JavaScript (HttpOnly).,49,49,1,D05-c0143
+D05,7.1.2 Access Tokens,49,49,1,D05-c0144
+D05,7.1.3 Device Identification,49,50,1,D05-c0145
+D05,2 An instance of a mobile application that retains a session secret.,50,50,1,D05-c0146
+D05,3 Presentation of all factors,50,50,1,D05-c0147
+D05,7.2.1 Reauthentication from a Federation or Assertion,50,51,2,D05-c0148
+D05,8 Threats and Security Considerations,52,58,12,D05-c0150
+D05,9 Privacy Considerations,59,59,1,D05-c0162
+D05,2 The impact if such a problem did occur.,59,60,5,D05-c0163
+D05,10 Usability Considerations,61,64,11,D05-c0168
+D05,10.2.1 Memorized Secrets,64,65,2,D05-c0179
+D05,10.2.2 Look-Up Secrets,65,65,1,D05-c0181
+D05,10.2.3 Out-of-Band,65,65,1,D05-c0182
+D05,10.2.4 Single-Factor OTP Device,65,66,2,D05-c0183
+D05,10.2.5 Multi-Factor OTP Device,66,67,2,D05-c0185
+D05,10.2.6 Single-Factor Cryptographic Software,67,67,1,D05-c0187
+D05,10.2.7 Single-Factor Cryptographic Device,67,67,1,D05-c0188
+D05,10.2.8 Multi-Factor Cryptographic Software,67,68,1,D05-c0189
+D05,10.2.9 Multi-Factor Cryptographic Device,68,72,10,D05-c0190
+D05,11 References,73,80,16,D05-c0200
+D06,front matter,1,11,30,D06-c0000
+D06,1 Introduction,12,13,5,D06-c0030
+D06,1.1 Notations,13,14,1,D06-c0035
+D06,1.2 Document Structure,14,14,2,D06-c0036
+D06,2 Authentication Assurance Levels,15,15,3,D06-c0038
+D06,2.1.1 Permitted Authenticator Types,16,16,1,D06-c0041
+D06,2.1.2 Authenticator and Verifier Requirements,16,16,1,D06-c0042
+D06,2 An inactivity timeout terminates a session that has not had activity from the,16,17,1,D06-c0043
+D06,2.2.1 Permitted Authenticator Types,17,18,2,D06-c0044
+D06,2.2.2 Authenticator and Verifier Requirements,18,18,1,D06-c0046
+D06,2.2.3 Reauthentication,18,19,1,D06-c0047
+D06,2.3.1 Permitted Authenticator Types,19,19,1,D06-c0048
+D06,2.3.2 Authenticator and Verifier Requirements,19,20,2,D06-c0049
+D06,2.3.3 Reauthentication,20,20,1,D06-c0051
+D06,2.4.1 Security Controls,20,20,1,D06-c0052
+D06,2.4.2 Records Retention Policy,20,20,1,D06-c0053
+D06,2.4.3 Privacy Requirements,20,21,1,D06-c0054
+D06,1 The agency SHALL  consult with their Senior Agency Official for Privacy (SAOP) and,21,21,1,D06-c0055
+D06,3 The agency SHALL  consult with its SAOP and conduct an analysis to determine,21,21,1,D06-c0056
+D06,2.4.4 Redress Requirements,21,21,1,D06-c0057
+D06,2.5 Summary of Requirements,22,22,1,D06-c0058
+D06,3 Authenticator and Verifier Requirements,23,24,3,D06-c0059
+D06,3.1.1 Passwords,24,25,1,D06-c0062
+D06,3.1.1.1 Password Authenticators,25,25,1,D06-c0063
+D06,1 Verifiers and CSPs SHALL  require passwords that are used as a single-factor,25,25,1,D06-c0064
+D06,4 Verifiers and CSPs SHOULD  accept Unicode [ISO/ISC 10646] characters in,25,25,1,D06-c0065
+D06,6 Verifiers and CSPs SHALL NOT  require subscribers to change passwords periodically.,25,25,1,D06-c0066
+D06,8 Verifiers and CSPs SHALL NOT  prompt subscribers to use knowledge-based,25,28,7,D06-c0067
+D06,3.1.2 Look-Up Secrets,28,28,1,D06-c0074
+D06,3.1.2.1 Look-Up Secret Authenticators,28,28,1,D06-c0075
+D06,3.1.2.2 Look-Up Secret Verifiers,28,29,2,D06-c0076
+D06,3.1.3 Out-of-Band Devices,29,31,3,D06-c0078
+D06,3.1.3.1 Out-of-Band Authenticators,31,32,4,D06-c0081
+D06,3.1.3.2 Out-of-Band Verifiers,32,33,3,D06-c0085
+D06,3.1.3.3 Authentication Using the Public Switched Telephone Network,33,34,1,D06-c0088
+D06,3.1.3.4 Multi-Factor Out-of-Band Authenticators,34,34,1,D06-c0089
+D06,3.1.4 Single-Factor OTP,34,34,1,D06-c0090
+D06,3.1.4.1 Single-Factor OTP Authenticators,34,35,2,D06-c0091
+D06,3.1.4.2 Single-Factor OTP Verifiers,35,35,2,D06-c0093
+D06,3.1.5 Multi-Factor OTPs,36,36,1,D06-c0095
+D06,3.1.5.1 Multi-Factor OTP Authenticators,36,37,3,D06-c0096
+D06,3.1.5.2 Multi-Factor OTP Verifiers,37,37,2,D06-c0099
+D06,3.1.6 Single-Factor Cryptographic Authentication,37,37,1,D06-c0101
+D06,3.1.6.1 Single-Factor Cryptographic Authenticators,38,38,2,D06-c0102
+D06,3.1.6.2 Single-Factor Cryptographic Verifiers,38,38,1,D06-c0104
+D06,3.1.7 Multi-Factor Cryptographic Authentication,38,39,1,D06-c0105
+D06,3.1.7.1 Multi-Factor Cryptographic Authenticators,39,39,2,D06-c0106
+D06,3.1.7.2 Multi-Factor Cryptographic Verifiers,39,40,1,D06-c0108
+D06,3.1.7.3 Usage With Subscriber-Controlled Wallets,40,40,2,D06-c0109
+D06,3.1.7.4 Syncable Authenticators,40,40,1,D06-c0111
+D06,3.2.1 Physical Authenticators,41,41,1,D06-c0112
+D06,3.2.2 Rate Limiting (Throttling),41,42,3,D06-c0113
+D06,3.2.3 Use of Biometrics,42,43,4,D06-c0116
+D06,3.2.3.1 Biometric Accuracy,43,43,1,D06-c0120
+D06,3.2.3.2 Presentation Attack Detection,43,43,1,D06-c0121
+D06,3.2.3.3 Injection Attack Detection,44,45,3,D06-c0122
+D06,3.2.3.4 Use of Biometric Samples,45,45,1,D06-c0125
+D06,3.2.4 Attestation,45,45,2,D06-c0126
+D06,3.2.5 Phishing Resistance,46,46,2,D06-c0128
+D06,3.2.5.1 Channel Binding,46,47,1,D06-c0130
+D06,3.2.5.2 Verifier Name Binding,47,47,1,D06-c0131
+D06,3.2.6 Verifier-CSP or IdP Communications,47,47,1,D06-c0132
+D06,3.2.7 Replay Resistance,47,47,1,D06-c0133
+D06,3.2.8 Authentication Intent,48,48,2,D06-c0134
+D06,3.2.9 Restricted Authenticators,48,49,2,D06-c0136
+D06,4 Develop a migration plan for the possibility that the restricted authenticator,49,49,1,D06-c0138
+D06,3.2.10 Activation Secrets,49,50,3,D06-c0139
+D06,3.2.11 Connected Authenticators,50,50,1,D06-c0142
+D06,3.2.11.1 Wired Connections,50,50,1,D06-c0143
+D06,3.2.11.2 Wireless Connections,50,50,1,D06-c0144
+D06,1 Through a temporary wired connection between the devices.,51,51,2,D06-c0145
+D06,3.2.11.3 Hybrid Connections,51,52,1,D06-c0147
+D06,1 By communicating initial keying information and the identity of the tunnel service,52,52,1,D06-c0148
+D06,2 Through cached keying and tunnel information retained by the authenticator and,52,52,1,D06-c0149
+D06,3.2.12 Random Values,52,52,1,D06-c0150
+D06,3.2.13 Exportability,52,53,2,D06-c0151
+D06,4 Authenticator Event Management,54,54,1,D06-c0153
+D06,4.1 Authenticator Binding,54,54,2,D06-c0154
+D06,4.1.2.1 Binding an Additional Authenticator,55,55,2,D06-c0156
+D06,4.1.2.2 Binding Across Endpoints,55,56,4,D06-c0158
+D06,4.1.3 Binding to a Subscriber-Provided Authenticator,57,57,3,D06-c0162
+D06,4.1.4 Renewal,57,57,1,D06-c0165
+D06,4.2 Account Recovery,58,58,2,D06-c0166
+D06,4.2.1 Account Recovery Methods,58,58,1,D06-c0168
+D06,4.2.1.1 Saved Recovery Codes,58,59,2,D06-c0169
+D06,4.2.1.2 Issued Recovery Codes,59,59,2,D06-c0171
+D06,4.2.1.3 Recovery Contacts,59,60,1,D06-c0173
+D06,4.2.1.4 Repeated Identity Proofing,60,60,1,D06-c0174
+D06,4.2.2.1 Recovery Without Identity Proofing,60,60,1,D06-c0175
+D06,4.2.2.2 Recovery at AAL2,60,61,1,D06-c0176
+D06,4.2.2.3 Recovery at AAL3,61,61,1,D06-c0177
+D06,4.2.3 Account Recovery Notification,61,61,1,D06-c0178
+D06,"4.3 Loss, Theft, Damage, and Compromise",61,62,2,D06-c0179
+D06,4.4 Expiration,62,62,1,D06-c0181
+D06,4.5 Invalidation,62,62,1,D06-c0182
+D06,4.6 Account Notifications,62,63,2,D06-c0183
+D06,5 Session Management,64,64,1,D06-c0185
+D06,5.1 Session Bindings,64,65,3,D06-c0186
+D06,"2 Secrets are established using input from an approved random bit generator, as",65,65,1,D06-c0189
+D06,3 Secrets are erased or invalidated by the session subject when the subscriber logs,65,65,1,D06-c0190
+D06,6 Secrets are unavailable to intermediaries between the host and the subscriber's,65,66,2,D06-c0191
+D06,5.1.1 Browser Cookies,66,66,1,D06-c0193
+D06,"3 SHOULD  be tagged as inaccessible via JavaScript (i.e., HttpOnly).",66,66,1,D06-c0194
+D06,5.1.2 Access Tokens,66,66,1,D06-c0195
+D06,5.2 Reauthentication,67,68,4,D06-c0196
+D06,5.3 Session Monitoring,68,68,1,D06-c0200
+D06,6.1 Authenticator Threats,69,73,8,D06-c0201
+D06,6.2 Threat Mitigation Strategies,73,76,4,D06-c0209
+D06,6.3 Authenticator Recovery,76,76,1,D06-c0213
+D06,6.4 Session Attacks,76,76,1,D06-c0214
+D06,7.1 Privacy Risk Assessment,77,77,1,D06-c0215
+D06,7.2 Privacy Controls,77,77,1,D06-c0216
+D06,7.3 Use Limitation,77,78,2,D06-c0217
+D06,7.4 Agency-Specific Privacy Compliance,78,78,2,D06-c0219
+D06,8 Customer Experience Considerations,79,79,1,D06-c0221
+D06,8.1 Usability,79,80,4,D06-c0222
+D06,8.1.1 Common Usability Considerations for Authenticators,80,82,7,D06-c0226
+D06,8.1.2.1 Passwords,83,84,3,D06-c0233
+D06,8.1.2.2 Look-Up Secrets,84,84,1,D06-c0236
+D06,8.1.2.3 Out-of-Band,84,85,2,D06-c0237
+D06,8.1.2.4 Single-Factor OTP,85,85,1,D06-c0239
+D06,8.1.2.5 Multi-Factor OTP,85,85,2,D06-c0240
+D06,8.1.2.6 Single-Factor Cryptographic Authenticator,86,86,2,D06-c0242
+D06,8.1.2.7 Multi-Factor Cryptographic Authenticator,86,87,2,D06-c0244
+D06,8.1.3 Summary of Usability Considerations,87,87,1,D06-c0246
+D06,8.1.4 Usability Considerations for Biometrics,87,90,6,D06-c0247
+D06,8.2 Customer Success Considerations,90,97,14,D06-c0253
+D06,Appendix A Strength of Passwords,98,101,10,D06-c0267
+D06,Appendix B Syncable Authenticators,102,109,17,D06-c0277
+D06,"Appendix C List of Symbols, Abbreviations, and Acronyms",110,112,1,D06-c0294
+D06,Appendix D Glossary,113,119,13,D06-c0295
+D06,2 Collision-resistant - It is computationally infeasible to find any two distinct inputs,119,123,8,D06-c0308
+D06,4 Compute a shared secret during a key-agreement transaction.,123,123,2,D06-c0316
+D06,3 Compute a shared secret during a key-agreement transaction.,123,127,8,D06-c0318
+D06,Appendix E Change Log,128,129,4,D06-c0326
+D07,front matter,1,7,13,D07-c0000
+D07,1.1 Purpose and Scope,8,8,2,D07-c0013
+D07,1.2 Changes from Previous Versions,8,9,2,D07-c0015
+D07,1.3 Publication Structure,9,9,1,D07-c0017
+D07,2 Risk Response Approaches for Software Vulnerabilities,10,10,1,D07-c0018
+D07,2.1 Risk Responses,10,10,1,D07-c0019
+D07,"2 Mitigate: Reduce the risk by eliminating the vulnerabilities (e.g., patching the vulnerable",10,11,4,D07-c0020
+D07,2.2 Software Vulnerability Management Life Cycle,11,11,1,D07-c0024
+D07,"1 Know when new software vulnerabilities affect your organization's assets, including",11,12,3,D07-c0025
+D07,2.3 Risk Response Execution,12,12,1,D07-c0028
+D07,2.3.1 Prepare to Deploy the Patch,12,12,2,D07-c0029
+D07,2.3.2 Deploy the Patch,13,13,3,D07-c0031
+D07,2.3.3 Verify Deployment,14,14,1,D07-c0034
+D07,2.3.4 Monitor the Deployed Patches,14,14,1,D07-c0035
+D07,3 Recommendations for Enterprise Patch Management Planning,15,16,6,D07-c0036
+D07,3.1 Reduce Patching-Related Disruptions,16,17,2,D07-c0042
+D07,3.2 Inventory Your Software and Assets,17,18,5,D07-c0044
+D07,3.3 Define Risk Response Scenarios,18,19,3,D07-c0049
+D07,3.4 Assign Each Asset to a Maintenance Group,19,21,4,D07-c0052
+D07,3.5 Define Maintenance Plans for Each Maintenance Group,21,21,2,D07-c0056
+D07,"3.5.1 Maintenance Plans for Scenario 1, Routine Patching",21,22,2,D07-c0058
+D07,"3.5.2 Maintenance Plans for Scenario 2, Emergency Patching",22,22,1,D07-c0060
+D07,"3.5.3 Maintenance Plans for Scenario 3, Emergency Mitigation",22,22,1,D07-c0061
+D07,"3.5.4 Maintenance Plans for Scenario 4, Unpatchable Assets",22,23,2,D07-c0062
+D07,3.5.5 Exceptions to Maintenance Plans,23,23,1,D07-c0064
+D07,3.6 Choose Actionable Enterprise-Level Patching Metrics,23,25,7,D07-c0065
+D07,3.7 Consider Software Maintenance in Procurement,25,25,1,D07-c0072
+D07,"2 Approximately how many patches, updates, and upgrades do you expect to release each",25,25,1,D07-c0073
+D07,3 For how many years are you committed to correcting vulnerabilities in the software?,25,25,1,D07-c0074
+D07,5 Do you have a vulnerability disclosure and incident response program for your software?,25,25,1,D07-c0075
+D07,8 How do you test your patches before release? How often do customers experience,25,28,5,D07-c0076
+D08,front matter,1,10,21,D08-c0000
+D08,1.1 PURPOSE AND APPLICABILITY,11,11,2,D08-c0021
+D08,1.2 TARGET AUDIENCE,11,12,2,D08-c0023
+D08,1.3 RELATED PUBLICATIONS,12,12,2,D08-c0025
+D08,1.4 ORGANIZATION OF THIS SPECIAL PUBLICATION,12,13,2,D08-c0027
+D08,2.1 RISK MANAGEMENT PROCESS,13,14,4,D08-c0029
+D08,2.2 RISK ASSESSMENT,14,15,4,D08-c0033
+D08,2.3 KEY RISK CONCEPTS,15,16,4,D08-c0037
+D08,2.3.1 Risk Models,17,22,25,D08-c0041
+D08,2.3.2 Assessment Approaches,23,23,5,D08-c0066
+D08,2.3.3 Analysis Approaches,24,24,5,D08-c0071
+D08,2.3.4 Effects of Organizational Culture on Risk Assessments,25,25,4,D08-c0076
+D08,2.4 APPLICATION OF RISK ASSESSMENTS,26,27,6,D08-c0080
+D08,2.4.1 Risk Assessments at the Organizational Tier,27,28,3,D08-c0086
+D08,2.4.2 Risk Assessments at the Mission/Business Process Tier,28,28,2,D08-c0089
+D08,2.4.3 Risk Assessments at the Information System Tier,28,30,9,D08-c0091
+D08,2.4.4 Risk Communications and Information Sharing,31,32,6,D08-c0100
+D08,3.1 PREPARING FOR THE RISK ASSESSMENT,33,37,28,D08-c0106
+D08,3.2 CONDUCTING THE RISK ASSESSMENT,38,45,31,D08-c0134
+D08,3.3 COMMUNICATING AND SHARING RISK ASSESSMENT INFORMATION,46,46,3,D08-c0165
+D08,3.4 MAINTAINING THE RISK ASSESSMENT,47,49,7,D08-c0168
+D08,"4 Department of Homeland Security Federal Continuity Directive 2 (FCD 2), Federal",49,49,1,D08-c0175
+D08,1 National Institute of Standards and Technology Federal Information Processing,49,49,1,D08-c0176
+D08,"3 National Institute of Standards and Technology Special Publication 800-37, Revision 1,",49,50,1,D08-c0177
+D08,"6 National Institute of Standards and Technology Special Publication 800-53A, Revision 1,",50,50,1,D08-c0178
+D08,"8 National Institute of Standards and Technology Special Publication 800-60, Revision 1,",50,50,1,D08-c0179
+D08,"11 National Institute of Standards and Technology Special Publication 800-70, Revision 2,",50,50,1,D08-c0180
+D08,"12 National Institute of Standards and Technology Special Publication 800-117, Version 1.0,",50,50,1,D08-c0181
+D08,"13 National Institute of Standards and Technology Special Publication 800-126, The",50,50,1,D08-c0182
+D08,"14 National Institute of Standards and Technology Special Publication 800-137, Information",50,88,99,D08-c0183
+D08,5 Targeting Assess threat source targeting. (Task 2-1; Table D-5; Table D-7; Table I-5.),88,88,1,D08-c0282
+D08,8 Vulnerabilities and,88,88,1,D08-c0283
+D08,10 Likelihood Initiated Attack,88,89,2,D08-c0284
+D08,6 Vulnerabilities and,89,89,1,D08-c0286
+D08,8 Likelihood Threat Event,89,95,18,D08-c0287
+D09,front matter,1,13,18,D09-c0000
+D09,1 Develop the contingency planning policy statement.  A formal policy provides the authority,13,13,1,D09-c0018
+D09,5 Develop an information system contingency plan.  The contingency plan should contain,13,15,4,D09-c0019
+D09,1.1 Purpose,15,119,3,D09-c0023
+D09,1.2 Scope,16,106,7,D09-c0025
+D09,1.3 Audience,17,17,1,D09-c0029
+D09,"2 Managers include Authorizing Officials, info rmation system owners, and information owners.",17,17,1,D09-c0030
+D09,4 SAISOs are also called Chief Info rmation Security Officers (CISOs).,17,18,1,D09-c0031
+D09,1.4 Document Structure,18,19,5,D09-c0032
+D09,2.1 Contingency Planning and Resilience,19,19,3,D09-c0037
+D09,"8 As defined in 44 U.S. Code 35 Section 3542 (January 8, 2008).",19,21,5,D09-c0040
+D09,2.2 Types of Plans,21,22,3,D09-c0045
+D09,2.2.1 Business Continuity Plan (BCP),22,22,1,D09-c0048
+D09,2.2.2 Continuity of Operations (COOP) Plan,22,23,2,D09-c0049
+D09,2.2.3 Crisis Communications Plan,23,23,1,D09-c0051
+D09,2.2.4 Critical Infrastructure Protection (CIP) Plan,23,23,1,D09-c0052
+D09,2.2.5 Cyber Incident Response Plan,24,24,1,D09-c0053
+D09,2.2.6 Disaster Recovery Plan (DRP),24,24,1,D09-c0054
+D09,2.2.7 Information System Contingency Plan (ISCP),24,24,1,D09-c0055
+D09,2.2.8 Occupant Emergency Plan (OEP),24,27,5,D09-c0056
+D09,7 Ensure plan maintenance.,27,27,2,D09-c0061
+D09,3.1 Develop the Contingency Planning Policy Statement,28,29,4,D09-c0063
+D09,3.2 Conduct the Business Impact Analysis (BIA),29,29,2,D09-c0067
+D09,1 Determine mission/business processes and recovery criticality.  Mission/Business processes,29,30,2,D09-c0069
+D09,3.2.1 Determine Business Processes and Recovery Criticality,30,32,9,D09-c0071
+D09,3.2.2 Identify Resource Requirements,33,33,1,D09-c0080
+D09,3.2.3 Identify System Resource Recovery Priorities,33,33,1,D09-c0081
+D09,3.3 Identify Preventive Controls,33,34,2,D09-c0082
+D09,3.4 Create Contingency Strategies,34,34,1,D09-c0084
+D09,3.4.1 Backup and Recovery,34,35,3,D09-c0085
+D09,3.4.2 Backup Methods and Offsite Storage,35,35,2,D09-c0088
+D09,3.4.3 Alternate Sites,35,35,1,D09-c0090
+D09,24 Additional technical considerations are discussed in Chapter 5.,35,36,4,D09-c0091
+D09,"26 For more complete technical details and descriptions, refer to Chapter 5.",36,38,5,D09-c0095
+D09,3.4.4 Equipment Replacement,38,39,3,D09-c0100
+D09,3.4.5 Cost Considerations,39,39,1,D09-c0103
+D09,3.4.6 Roles and Responsibilities,40,41,4,D09-c0104
+D09,"3.5 Plan Testing, Training, and Exercises (TT&E)",41,41,3,D09-c0108
+D09,3.5.1 Testing,41,42,3,D09-c0111
+D09,3.5.2 Training,42,43,2,D09-c0114
+D09,3.5.3 Exercises,43,43,2,D09-c0116
+D09,3.5.4 TT&E Program Summary,43,45,5,D09-c0118
+D09,3.6 Plan Maintenance,45,49,8,D09-c0123
+D09,4.1 Supporting Information,49,49,3,D09-c0131
+D09,4.2 Activation and Notification Phase,50,50,1,D09-c0134
+D09,4.2.1 Activation Criteria and Procedure,50,50,1,D09-c0135
+D09,4.2.2 Notification Procedures,50,50,1,D09-c0136
+D09,"4.2.3 When outage assessment is complete, the appropriate recovery and system support personnel",50,52,5,D09-c0137
+D09,4.2.3 Outage Assessment,52,53,2,D09-c0142
+D09,4.3 Recovery Phase,53,53,1,D09-c0144
+D09,4.3.1 Sequence of Recovery Activities,53,53,2,D09-c0145
+D09,4.3.2 Recovery Procedures,53,54,2,D09-c0147
+D09,2 Identify tape number using tape log book.,54,54,1,D09-c0149
+D09,"6 When file is recovered, notify LAN Recovery Team Leader.",54,54,1,D09-c0150
+D09,4.3.3 Recovery Escalation and Notification,54,55,1,D09-c0151
+D09,4.4 Reconstitution Phase,55,56,4,D09-c0152
+D09,4.5 Plan Appendices,56,57,3,D09-c0156
+D09,5.1 Common Considerations,57,57,2,D09-c0159
+D09,5.1.1 Use of the BIA,58,58,1,D09-c0161
+D09,"5.1.2 Maintenance of Data Security, Integrity, and Backup",58,59,7,D09-c0162
+D09,5.1.3 Protection of Resources,60,60,3,D09-c0169
+D09,5.1.4 Adherence to Security Controls,60,60,1,D09-c0172
+D09,5.1.5 Identification of Alternate Storage and Processing Facilities,60,62,6,D09-c0173
+D09,5.1.6 Use of High Availability (HA) Processes,62,62,2,D09-c0179
+D09,5.2 Client/Server Systems,62,63,1,D09-c0181
+D09,5.2.1 Client/Server Systems Contingency Considerations,63,64,7,D09-c0182
+D09,5.2.2 Client/Server Systems Contingency Solutions,65,66,7,D09-c0189
+D09,5.3 Telecommunications Systems,66,67,3,D09-c0196
+D09,5.3.1 Telecommunications Contingency Considerations,67,68,3,D09-c0199
+D09,5.3.2 Telecommunications Contingency Solutions,68,70,8,D09-c0202
+D09,5.4 Mainframe Systems,70,70,1,D09-c0210
+D09,5.4.1 Mainframe Contingency Considerations,70,70,2,D09-c0211
+D09,5.4.2 Mainframe Contingency Solutions,70,71,2,D09-c0213
+D09,5.5 System Contingency Planning Considerations Summary,71,75,5,D09-c0215
+D09,1 Introduction,76,106,3,D09-c0220
+D09,1.1 Background,76,106,3,D09-c0221
+D09,1.3 Assumptions,76,107,5,D09-c0223
+D09,2 Concept of Operations,77,107,3,D09-c0224
+D09,2.1 System Description,77,107,3,D09-c0225
+D09,2.2 Overview of Three Phases,77,108,9,D09-c0226
+D09,2.3 Roles and Responsibilities,78,108,3,D09-c0229
+D09,3 Activation and Notification,78,108,3,D09-c0230
+D09,3.1 Activation Criteria and Procedure,78,108,3,D09-c0231
+D09,"3 Other criteria, as appropriate.",78,109,3,D09-c0232
+D09,3.2 Notification,79,109,3,D09-c0233
+D09,3.3 Outage Assessment,79,109,3,D09-c0234
+D09,4 Recovery,79,109,3,D09-c0235
+D09,4.1 Sequence of Recovery Activities,79,109,3,D09-c0236
+D09,4.2 Recovery Procedures,80,110,3,D09-c0237
+D09,4.3 Recovery Escalation Notices/Awareness,80,110,3,D09-c0238
+D09,5 Reconstitution,80,110,3,D09-c0239
+D09,5.1 Validation Data Testing,80,94,2,D09-c0240
+D09,5.2 Validation Functionality Testing,80,95,2,D09-c0241
+D09,5.3 Recovery Declaration,81,95,2,D09-c0242
+D09,5.4 Notifications (users),81,95,2,D09-c0243
+D09,5.5 Cleanup,81,95,2,D09-c0244
+D09,5.6 Data Backup,81,81,1,D09-c0245
+D09,5.7 Event Documentation,81,81,1,D09-c0246
+D09,5.8 Deactivation,82,89,11,D09-c0247
+D09,5.6 Offsite Data Storage,95,95,1,D09-c0284
+D09,5.7 Data Backup,95,95,1,D09-c0285
+D09,5.8 Event Documentation,95,96,1,D09-c0286
+D09,5.9 Deactivation,96,105,15,D09-c0287
+D09,5.1 Concurrent Processing,110,110,1,D09-c0323
+D09,5.2 Validation Data Testing,110,111,1,D09-c0324
+D09,5.3 Validation Functionality Testing,111,111,1,D09-c0325
+D09,5.4 Recovery Declaration,111,111,1,D09-c0326
+D09,5.5 Notifications (users),111,111,1,D09-c0327
+D09,5.6 Cleanup,111,111,1,D09-c0328
+D09,5.7 Offsite Data Storage,111,111,1,D09-c0329
+D09,5.8 Data Backup,112,112,1,D09-c0330
+D09,5.9 Event Documentation,112,112,1,D09-c0331
+D09,5.10 Deactivation,112,119,13,D09-c0332
+D09,1 Overview,119,119,1,D09-c0345
+D09,1 Determine mission/business processes and recovery criticality.  Mission/business processes,119,119,2,D09-c0347
+D09,2 System Description,119,119,1,D09-c0349
+D09,3.1 Determine Process and System Criticality,120,120,1,D09-c0350
+D09,3.1.1 Identify Outage Impacts and Estimated Downtime,120,122,4,D09-c0351
+D09,3.2 Identify Resource Requirements,122,122,1,D09-c0355
+D09,3.3 Identify Recovery Priorities for System Resources,122,123,1,D09-c0356
+D09,1 What is Information System Contingency Planning?,123,123,1,D09-c0357
+D09,"2 What are the differences among a Continuity of Operations Plan (COOP), a Business",123,124,4,D09-c0358
+D09,4 What is the connection between the risk management framework and information system,124,124,2,D09-c0362
+D09,7 What is the first step I need to take before writing an ISCP?,124,125,4,D09-c0364
+D09,10 What type of alternate site should I choose as a recovery strategy?,125,125,1,D09-c0368
+D09,"11 When an event occurs, who should be notified?",125,126,1,D09-c0369
+D09,12 How often should my ISCP be tested?,126,126,1,D09-c0370
+D09,13 How often should my ISCP be updated?,126,126,1,D09-c0371
+D09,14 With what other activities should the ISCP and the recovery solutions be coordinated?,126,149,54,D09-c0372
+D10,front matter,1,11,22,D10-c0000
+D10,1.1 Purpose and Scope,12,12,1,D10-c0022
+D10,1.2 Audience,12,12,1,D10-c0023
+D10,1.3 Document Structure,12,12,1,D10-c0024
+D10,2 Understanding Malware Threats,13,13,1,D10-c0025
+D10,2.1 Forms of Malware,13,14,6,D10-c0026
+D10,2.2 Attacker Tools,14,15,3,D10-c0032
+D10,2.3 The Nature of Today's Malware,15,15,1,D10-c0035
+D10,"2 Users visit the website, which has malicious content provided by the toolkit.",15,16,3,D10-c0036
+D10,3 Malware Incident Prevention,17,17,2,D10-c0039
+D10,3.1 Policy,17,18,4,D10-c0041
+D10,3.2 Awareness,18,19,6,D10-c0045
+D10,3.3 Vulnerability Mitigation,19,21,5,D10-c0051
+D10,3.4 Threat Mitigation,21,21,2,D10-c0056
+D10,3.4.1 Antivirus Software,21,22,6,D10-c0058
+D10,3.4.2 Intrusion Prevention Systems,23,24,5,D10-c0064
+D10,3.4.3 Firewalls,24,24,2,D10-c0069
+D10,3.4.4 Content Filtering/Inspection,24,25,4,D10-c0071
+D10,3.4.5 Application Whitelisting,25,25,2,D10-c0075
+D10,3.5 Defensive Architecture,25,25,1,D10-c0077
+D10,3.5.1 BIOS Protection,25,26,1,D10-c0078
+D10,3.5.2 Sandboxing,26,26,2,D10-c0079
+D10,3.5.3 Browser Separation,26,26,1,D10-c0081
+D10,3.5.4 Segregation Through Virtualization,26,27,2,D10-c0082
+D10,4 Malware Incident Response,28,28,3,D10-c0084
+D10,4.1 Preparation,29,29,1,D10-c0087
+D10,4.1.1 Building and Maintaining Malware-Related Skills,29,29,1,D10-c0088
+D10,4.1.2 Facilitating Communication and Coordination,29,29,2,D10-c0089
+D10,4.1.3 Acquiring Tools and Resources,30,30,1,D10-c0091
+D10,4.2 Detection and Analysis,30,30,1,D10-c0092
+D10,4.2.1 Identifying Malware Incident Characteristics,30,31,5,D10-c0093
+D10,4.2.2 Identifying Infected Hosts,31,32,6,D10-c0098
+D10,4.2.2.1 Forensic Identification,32,33,4,D10-c0104
+D10,4.2.2.2 Active Identification,33,34,2,D10-c0108
+D10,4.2.2.3 Manual Identification,34,34,2,D10-c0110
+D10,4.2.2.4 Identification Recommendations,34,35,2,D10-c0112
+D10,4.2.3 Prioritizing Incident Response,35,35,2,D10-c0114
+D10,4.2.4 Malware Analysis,35,36,3,D10-c0116
+D10,4.3 Containment,36,36,3,D10-c0119
+D10,4.3.1 Containment Through User Participation,37,37,3,D10-c0122
+D10,4.3.2 Containment Through Automated Detection,37,38,5,D10-c0125
+D10,4.3.3 Containment Through Disabling Services,38,39,3,D10-c0130
+D10,4.3.4 Containment Through Disabling Connectivity,39,40,4,D10-c0133
+D10,4.3.5 Containment Recommendations,40,40,1,D10-c0137
+D10,4.4 Eradication,40,42,7,D10-c0138
+D10,4.5 Recovery,42,42,3,D10-c0145
+D10,4.6 Lessons Learned,42,47,8,D10-c0148

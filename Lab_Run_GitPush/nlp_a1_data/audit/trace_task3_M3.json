@@ -1,0 +1,157 @@
+{
+ "question": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+ "plan": [
+  "decompose into dependent sub-questions -> per-hop tool selection -> synthesise"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "META-c9468",
+    "D05-c0000",
+    "D06-c0003",
+    "D05-c0001",
+    "D05-c0206",
+    "D06-c0064",
+    "D06-c0072",
+    "D06-c0005",
+    "D05-c0093"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "answer",
+   "answer": "15 characters [D06-c0064]",
+   "citations": [
+    "D06-c0064"
+   ],
+   "check": "citations valid"
+  }
+ ],
+ "subquestions": [
+  {
+   "subq": "S1",
+   "q_filled": "What is the publication that superseded NIST SP 800-63B (2017)?",
+   "evidence": [
+    "META-c9468",
+    "D05-c0000",
+    "D06-c0003",
+    "D05-c0001",
+    "D05-c0206"
+   ],
+   "answer": "NIST SP 800-63B-4"
+  },
+  {
+   "subq": "S2",
+   "q_filled": "What is the minimum length required for passwords used as the only authentication factor in the publication identified in NIST SP 800-63B-4?",
+   "evidence": [
+    "D06-c0064",
+    "D06-c0003",
+    "D06-c0072",
+    "D06-c0005"
+   ],
+   "answer": "15 characters"
+  }
+ ],
+ "stop_reason": "answered_with_citations",
+ "query_class": "multihop",
+ "router_features": {
+  "llm_class": "multihop",
+  "llm_reason": "needs two or more dependent facts",
+  "named_docs": [
+   "D05"
+  ],
+  "meta_words": true,
+  "max_cos": 0.792,
+  "series_spread": 1,
+  "n_words": 21,
+  "final_class": "multihop"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D05-c0007",
+    "D05-c0000",
+    "D05-c0001",
+    "D05-c0206",
+    "D05-c0207",
+    "D06-c0004",
+    "D05-c0205",
+    "D05-c0093"
+   ]
+  },
+  {
+   "tool": "metadata_lookup",
+   "input": {
+    "q": "What is the publication that superseded NIST SP 800-63B (2017)?"
+   },
+   "output": {
+    "doc_ids": [
+     "D05",
+     "D06"
+    ],
+    "supersession": [
+     "SP 800-63B Rev. 3 (2017, upd. 2020-03-02) (D05) was published on 2017-06-22; its status is withdrawn (superseded 2025-08-01). It was superseded by SP 800-63B Rev. 4 (800-63B-4) (D06), published on 2025-07-31.",
+     "SP 800-63B Rev. 4 (800-63B-4) (D06) was published on 2025-07-31; its status is current."
+    ]
+   }
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What is the publication that superseded NIST SP 800-63B (2017)?",
+    "k": 4,
+    "docs": [
+     "D05",
+     "D06"
+    ]
+   },
+   "output": [
+    "D05-c0000",
+    "D06-c0003",
+    "D05-c0001",
+    "D05-c0206"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What is the minimum length required for passwords used as the only authentication factor in the publication identified in NIST SP 800-63B-4?",
+    "k": 4,
+    "docs": [
+     "D06"
+    ]
+   },
+   "output": [
+    "D06-c0064",
+    "D06-c0003",
+    "D06-c0072",
+    "D06-c0005"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+    "k": 4,
+    "docs": [
+     "D05"
+    ]
+   },
+   "output": [
+    "D05-c0000",
+    "D05-c0093",
+    "D05-c0001",
+    "D05-c0206"
+   ]
+  }
+ ],
+ "n_tool_calls": 8,
+ "n_llm_calls": 5
+}

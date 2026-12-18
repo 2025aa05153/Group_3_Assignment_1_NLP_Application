@@ -1,0 +1,82 @@
+{
+ "question": "In NIST SP 800-34 Rev. 1, what does the abbreviation RTO stand for?",
+ "plan": [
+  "pinned to ['D09'] (series-widened by metadata if needed) + hybrid retrieval -> answer -> verify"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D09-c0076",
+    "D09-c0000",
+    "D09-c0422",
+    "D09-c0004",
+    "D09-c0356",
+    "D09-c0314"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "Recovery Time Objective",
+   "citations": [
+    "D09-c0076",
+    "D09-c0356"
+   ],
+   "check": "citations valid"
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "answered_with_citations",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "single fact from one document",
+  "named_docs": [
+   "D09"
+  ],
+  "meta_words": false,
+  "max_cos": 0.705,
+  "series_spread": 3,
+  "n_words": 13,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "In NIST SP 800-34 Rev. 1, what does the abbreviation RTO stand for?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D07-c0015",
+    "D01-c0077",
+    "D09-c0076",
+    "D01-c0076",
+    "D01-c0079",
+    "D01-c0080",
+    "D01-c0115",
+    "D01-c0082"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "In NIST SP 800-34 Rev. 1, what does the abbreviation RTO stand for?",
+    "k": 6,
+    "docs": [
+     "D09"
+    ]
+   },
+   "output": [
+    "D09-c0076",
+    "D09-c0000",
+    "D09-c0422",
+    "D09-c0004",
+    "D09-c0356",
+    "D09-c0314"
+   ]
+  }
+ ],
+ "n_tool_calls": 3,
+ "n_llm_calls": 2
+}

@@ -1,0 +1,345 @@
+{
+ "system": "C_agent",
+ "question": "According to NIST SP 800-63B, what is the minimum length of a user-chosen password?",
+ "decision": "abstain",
+ "answer": "After verification the evidence was insufficient to support a reliable answer, so I abstain.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 51.12,
+ "tool_calls": 5,
+ "retrieved": [
+  [
+   "D05-c0215",
+   0.032
+  ],
+  [
+   "D05-c0214",
+   0.032
+  ],
+  [
+   "D06-c0268",
+   0.032
+  ],
+  [
+   "D05-c0209",
+   0.032
+  ],
+  [
+   "D06-c0064",
+   0.031
+  ],
+  [
+   "D06-c0072",
+   0.029
+  ],
+  [
+   "D05-c0000",
+   0.028
+  ],
+  [
+   "D05-c0211",
+   0.028
+  ],
+  [
+   "D05-c0210",
+   0.028
+  ],
+  [
+   "D06-c0269",
+   0.027
+  ]
+ ],
+ "trace": {
+  "question": "According to NIST SP 800-63B, what is the minimum length of a user-chosen password?",
+  "plan": [
+   "hybrid retrieval -> answer -> verify",
+   "cycle 2 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "D05-c0215",
+     "D05-c0214",
+     "D06-c0268",
+     "D05-c0209",
+     "D06-c0064",
+     "D06-c0072"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "abstain",
+    "answer": "The minimum length of a user-chosen password is not explicitly stated in the provided evidence.",
+    "citations": [],
+    "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "D05-c0215",
+     "D05-c0214",
+     "D06-c0268",
+     "D05-c0209",
+     "D06-c0064",
+     "D06-c0072",
+     "D05-c0000",
+     "D05-c0211",
+     "D05-c0210",
+     "D06-c0269"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "answer",
+    "answer": "At least 8 characters long, as stated in [D05-c0214] and [D06-c0064].",
+    "citations": [
+     "D05-c0214",
+     "D06-c0064"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The password must be at least 8 characters long.",
+       "verdict": "contradicted",
+       "p_entail": 0.038,
+       "p_contra": 0.981,
+       "best_chunk": "D05-c0214",
+       "numbers_ok": true
+      },
+      {
+       "claim": "This requirement is stated in D05-c0214 and D06-c0064.",
+       "verdict": "contradicted",
+       "p_entail": 0.004,
+       "p_contra": 0.995,
+       "best_chunk": "D05-c0000",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 2,
+     "assessed": 2,
+     "ok": false
+    },
+    "correction": "revised prompt: keep only supported claims"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "D05-c0215",
+     "D05-c0214",
+     "D06-c0268",
+     "D05-c0209",
+     "D06-c0064",
+     "D06-c0072",
+     "D05-c0000",
+     "D05-c0211",
+     "D05-c0210",
+     "D06-c0269"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "answer",
+    "answer": "At least 8 characters long, as stated in [D05-c0214] and [D06-c0064].",
+    "citations": [
+     "D05-c0214",
+     "D06-c0064"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The password must be at least 8 characters long.",
+       "verdict": "contradicted",
+       "p_entail": 0.038,
+       "p_contra": 0.981,
+       "best_chunk": "D05-c0214",
+       "numbers_ok": true
+      },
+      {
+       "claim": "This requirement is stated in D05-c0214 and D06-c0064.",
+       "verdict": "contradicted",
+       "p_entail": 0.004,
+       "p_contra": 0.995,
+       "best_chunk": "D05-c0000",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 2,
+     "assessed": 2,
+     "ok": false
+    }
+   }
+  ],
+  "subquestions": [],
+  "stop_reason": "max_cycles_reached",
+  "query_class": "factual",
+  "router_features": {
+   "llm_class": "factual",
+   "llm_reason": "single fact from one document",
+   "named_docs": [],
+   "meta_words": false,
+   "max_cos": 0.744,
+   "series_spread": 1,
+   "n_words": 14,
+   "final_class": "factual"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "According to NIST SP 800-63B, what is the minimum length of a user-chosen password?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D05-c0007",
+     "D05-c0215",
+     "D05-c0093",
+     "D05-c0214",
+     "D06-c0265",
+     "D05-c0209",
+     "D06-c0268",
+     "D06-c0064"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "According to NIST SP 800-63B, what is the minimum length of a user-chosen password?",
+     "k": 6,
+     "docs": null
+    },
+    "output": [
+     "D05-c0215",
+     "D05-c0214",
+     "D06-c0268",
+     "D05-c0209",
+     "D06-c0064",
+     "D06-c0072"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "According to NIST SP 800-63B, what is the minimum length of a user-chosen password?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D05-c0215",
+     "D05-c0214",
+     "D06-c0268",
+     "D05-c0209",
+     "D06-c0064",
+     "D06-c0072",
+     "D05-c0000",
+     "D05-c0211",
+     "D05-c0210",
+     "D06-c0269"
+    ]
+   }
+  ],
+  "n_tool_calls": 5,
+  "n_llm_calls": 6
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "D05-c0215",
+   "D05-c0214",
+   "D06-c0268",
+   "D05-c0209",
+   "D06-c0064",
+   "D06-c0072"
+  ],
+  "conflict_series": [
+   "SP 800-63B"
+  ],
+  "decision": "abstain",
+  "answer": "The minimum length of a user-chosen password is not explicitly stated in the provided evidence.",
+  "citations": [],
+  "evidence_hits": [
+   {
+    "doc_id": "D05",
+    "section": "11 References",
+    "page_start": 80,
+    "page_end": 80,
+    "text": "length and complexity requirements. Accordingly, at LOA2, SP 800-63-2 permitted the use of randomly generated PINs with 6 or more digits while requiring user-chosen memorized secrets to be a minimum of 8 characters long. As discussed above, the threat model being addressed with memorized secret length requirements includes rate-limited online attacks, but not offline attacks. With this limitation, 6 digit randomly-generated PINs are still considered adequate for memorized secrets. A.5 Summary Length and complexity requirements beyond those recommended here significantly increase the difficulty of memorized secrets and increase user frustration. As a result, users often work around these restrictions in a way that is counterproductive. Furthermore, other mitigations such as blacklists, secure hashed storage, and rate limiting are more effective at preventing modern brute-force attacks. Therefore, no additional complexity requirements are imposed.",
+    "chunk_id": "D05-c0215",
+    "trust": "trusted",
+    "score": 0.0323,
+    "retriever": "hybrid",
+    "dense_cos": 0.7387458086013794
+   },
+   {
+    "doc_id": "D05",
+    "section": "11 References",
+    "page_start": 79,
+    "page_end": 80,
+    "text": "choose. Since user choice of passwords will also be governed by a minimum length requirement, this dictionary need only include entries meeting that requirement. Highly complex memorized secrets introduce a new potential vulnerability: they are less likely to be memorable, and it is more likely that they will be written down or stored electronically in an unsafe manner. While these practices are not necessarily vulnerable, statistically some methods of recording such secrets will be. This is an additional motivation not to require excessively long or complex memorized secrets. A.4 Randomly-Chosen Secrets Another factor that determines the strength of memorized secrets is the process by which they are generated. Secrets that are randomly chosen (in most cases by the verifier or CSP) and are uniformly distributed will be more difficult to guess or brute-force attack than user-chosen secrets meeting the same length and complexity requirements. Accordingly, at LOA2, SP 800-63-2 permitted the use of randomly generated PINs with 6 or more digits while requiring user-chosen memorized secrets to be a minimum of 8 characters long. As discussed above, the threat model",
+    "chunk_id": "D05-c0214",
+    "trust": "trusted",
+    "score": 0.032,
+    "retriever": "hybrid",
+    "dense_cos": 0.7225644588470459
+   },
+   {
+    "doc_id": "D06",
+    "section": "Appendix A Strength of Passwords",
+    "page_start": 98,
+    "page_end": 98,
+    "text": "initially thought [Policies], and the impacts on usability and memorability are severe. The effective strength of user-chosen passwords has often been characterized using the information theory concept of entropy [Shannon]. While entropy can be readily calculated for data with deterministic distribution functions, estimating entropy for user-chosen passwords is challenging. For this reason, a different and somewhat more straightforward approach based primarily on password length is presented herein. The use of passphrases (i.e., passwords with multiple words) is often an effective way to create a longer password. Many attacks associated with passwords are not affected by password complexity and length. Keystroke logging, phishing, and social engineering attacks are equally effective on lengthy and complex passwords as they are on simple ones. These attacks are outside of the scope of this Appendix. A.2. Length Password length is a primary factor in characterizing password strength [Strength] [Composition]. Passwords that are too short yield to brute-force attacks and dictionary attacks. The minimum password length required depends on the threat model being addressed. Online attacks in which the attacker attempts to log in by guessing",
+    "chunk_id": "D06-c0268",
+    "trust": "trusted",
+    "score": 0.0318,
+    "retriever": "hybrid",
+    "dense_cos": 0.7191765308380127
+   },
+   {
+    "doc_id": "D05",
+    "section": "11 References",
+    "page_start": 78,
+    "page_end": 78,
+    "text": "been characterized using the information theory concept of entropy [Shannon]. While entropy can be readily calculated for data having deterministic distribution functions, estimating the entropy for user-chosen passwords is difficult and past efforts to do so have not been particularly accurate. For this reason, a different and somewhat simpler approach, based primarily on password length, is presented herein. Many attacks associated with the use of passwords are not affected by password complexity and length. Keystroke logging, phishing, and social engineering attacks are equally effective on lengthy, complex passwords as simple ones. These attacks are outside the scope of this Appendix. A.2 Length Password length has been found to be a primary factor in characterizing password strength [Strength] [Composition]. Passwords that are too short yield to brute force attacks as well as to dictionary attacks using words and commonly chosen passwords. The minimum password length that should be required depends to a large extent on the threat model being addressed. Online attacks where the attacker attempts to log in by guessing the password can be mitigated by limiting the rate of",
+    "chunk_id": "D05-c0209",
+    "trust": "trusted",
+    "score": 0.0318,
+    "retriever": "hybrid",
+    "dense_cos": 0.7199697494506836
+   },
+   {
+    "doc_id": "D06",
+    "section": "1 Verifiers and CSPs SHALL  require passwords that are used as a single-factor",
+    "page_start": 25,
+    "page_end": 25,
+    "text": "1. Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length. Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication processes to be shorter but SHALL require them to be a minimum of eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64 characters.",
+    "chunk_id": "D06-c0064",
+    "trust": "trusted",
+    "score": 0.0306,
+    "retriever": "hybrid",
+    "dense_cos": 0.718716561794281
+   },
+   {
+    "doc_id": "D06",
+    "section": "8 Verifiers and CSPs SHALL NOT  prompt subscribers to use knowledge-based",
+    "page_start": 27,
+    "page_end": 27,
+    "text": "revision of [SP800-132] or updated NIST guidelines on password hashing schemes SHOULD be used. The chosen output length of the password verifier, excluding the salt and versioning information, SHOULD be the same as the length of the underlying password hashing scheme output. The salt SHALL be at least 32 bits in length and chosen to minimize salt value collisions among stored hashes (i.e., to prevent multiple subscriber accounts from having the same hashed password). Both the salt value and the resulting hash SHALL be stored for each password. A reference to the password hashing scheme used, including the cost factor, SHOULD be stored for each password to allow migration to new algorithms and work factors. In addition, verifiers SHOULD perform an additional iteration of a keyed hashing or encryption operation using a secret key known only to the verifier. If used, this key value SHALL be generated by an approved random bit generator, as described in Sec. 3.2.12. The secret key value SHALL be stored separately from the hashed passwords. It SHOULD be stored and used within a hardware-protected area,",
+    "chunk_id": "D06-c0072",
+    "trust": "trusted",
+    "score": 0.0294,
+    "retriever": "hybrid",
+    "dense_cos": 0.7103363871574402
+   }
+  ]
+ },
+ "qid": "C3",
+ "qtype": "conflicting",
+ "correct": 0,
+ "why": "false abstain"
+}

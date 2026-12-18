@@ -1,0 +1,133 @@
+{
+ "question": "NIST SP 800-83 Rev. 1 bases malware incident handling on the incident response life cycle of another NIST publication. Which publication is it, and what are that life cycle's phases?",
+ "plan": [
+  "decompose into dependent sub-questions -> per-hop tool selection -> synthesise"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D10-c0000",
+    "D10-c0022",
+    "D10-c0005",
+    "D10-c0084",
+    "D04-c0022",
+    "D04-c0019"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "NIST SP 800-61, with phases: preparation, detection and analysis, containment/eradication/recovery, and post-incident activity",
+   "citations": [
+    "D10-c0022",
+    "D10-c0084"
+   ],
+   "check": "citations valid"
+  }
+ ],
+ "subquestions": [
+  {
+   "subq": "S1",
+   "q_filled": "What NIST publication is referenced by NIST SP 800-83 Rev. 1 for its incident response life cycle?",
+   "evidence": [
+    "D10-c0000",
+    "D10-c0022",
+    "D10-c0005",
+    "D10-c0084"
+   ],
+   "answer": "NIST SP 800-61"
+  },
+  {
+   "subq": "S2",
+   "q_filled": "What are the phases of the incident response life cycle from the publication identified in NIST SP 800-61?",
+   "evidence": [
+    "D10-c0084",
+    "D10-c0022",
+    "D04-c0022",
+    "D04-c0019"
+   ],
+   "answer": "preparation, detection and analysis, containment/eradication/recovery, and post-incident activity"
+  }
+ ],
+ "stop_reason": "answered_with_citations",
+ "query_class": "multihop",
+ "router_features": {
+  "llm_class": "multihop",
+  "llm_reason": "needs two or more dependent facts, possibly from different documents",
+  "named_docs": [
+   "D10"
+  ],
+  "meta_words": false,
+  "max_cos": 0.822,
+  "series_spread": 3,
+  "n_words": 30,
+  "final_class": "multihop"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "NIST SP 800-83 Rev. 1 bases malware incident handling on the incident response life cycle of another NIST publication. Which publication is it, and what are that life cycle's phases?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D10-c0022",
+    "D10-c0084",
+    "D10-c0000",
+    "D03-c0000",
+    "D07-c0017",
+    "D04-c0093",
+    "D10-c0005",
+    "D03-c0005"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What NIST publication is referenced by NIST SP 800-83 Rev. 1 for its incident response life cycle?",
+    "k": 4,
+    "docs": [
+     "D10"
+    ]
+   },
+   "output": [
+    "D10-c0000",
+    "D10-c0022",
+    "D10-c0005",
+    "D10-c0084"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What are the phases of the incident response life cycle from the publication identified in NIST SP 800-61?",
+    "k": 4,
+    "docs": null
+   },
+   "output": [
+    "D10-c0084",
+    "D10-c0022",
+    "D04-c0022",
+    "D04-c0019"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "NIST SP 800-83 Rev. 1 bases malware incident handling on the incident response life cycle of another NIST publication. Which publication is it, and what are that life cycle's phases?",
+    "k": 4,
+    "docs": [
+     "D10"
+    ]
+   },
+   "output": [
+    "D10-c0084",
+    "D10-c0022",
+    "D10-c0000",
+    "D10-c0005"
+   ]
+  }
+ ],
+ "n_tool_calls": 7,
+ "n_llm_calls": 5
+}

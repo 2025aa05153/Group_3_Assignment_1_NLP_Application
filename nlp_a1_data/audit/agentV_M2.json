@@ -1,0 +1,635 @@
+{
+ "system": "C_agent",
+ "question": "Which NIST publication superseded SP 800-61 Revision 2, and what are the Functions of the framework that its incident response model is built on?",
+ "decision": "abstain",
+ "answer": "After verification the evidence was insufficient to support a reliable answer, so I abstain.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 156.7,
+ "tool_calls": 11,
+ "retrieved": [
+  [
+   "META-c0522",
+   1.0
+  ],
+  [
+   "D03-c0000",
+   0.033
+  ],
+  [
+   "D03-c0001",
+   0.033
+  ],
+  [
+   "D03-c0004",
+   0.032
+  ],
+  [
+   "D03-c0092",
+   0.031
+  ],
+  [
+   "D03-c0005",
+   0.03
+  ],
+  [
+   "D03-c0093",
+   0.029
+  ],
+  [
+   "D03-c0006",
+   0.028
+  ],
+  [
+   "D03-c0003",
+   0.028
+  ],
+  [
+   "D03-c0002",
+   0.028
+  ],
+  [
+   "D03-c0008",
+   0.027
+  ],
+  [
+   "D04-c0097",
+   0.033
+  ]
+ ],
+ "trace": {
+  "question": "Which NIST publication superseded SP 800-61 Revision 2, and what are the Functions of the framework that its incident response model is built on?",
+  "plan": [
+   "decompose into dependent sub-questions -> per-hop tool selection -> synthesise",
+   "cycle 1 failed check -> continue",
+   "cycle 2 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "META-c0522",
+     "D03-c0000",
+     "D04-c0097",
+     "D03-c0001",
+     "D03-c0004",
+     "D04-c0023",
+     "D04-c0022",
+     "D04-c0010",
+     "D04-c0011",
+     "D03-c0034"
+    ],
+    "conflict_series": [
+     "SP 800-61"
+    ],
+    "decision": "answer",
+    "answer": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2, and its incident response model is built on the CSF 2.0 Functions.",
+    "citations": [
+     "D03-c0000",
+     "D04-c0023"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2.",
+       "verdict": "supported",
+       "p_entail": 0.915,
+       "p_contra": 0.956,
+       "best_chunk": "META-c0522",
+       "numbers_ok": true
+      },
+      {
+       "claim": "NIST SP 800-61 Revision 3 is based on the NIST Cybersecurity Framework (CSF) 2.0.",
+       "verdict": "contradicted",
+       "p_entail": 0.032,
+       "p_contra": 0.968,
+       "best_chunk": "D04-c0010",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The incident response model in NIST SP 800-61 Revision 3 is built on the CSF 2.0 Functions.",
+       "verdict": "contradicted",
+       "p_entail": 0.097,
+       "p_contra": 0.943,
+       "best_chunk": "D04-c0010",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The CSF 2.0 Functions provide a structured approach to managing cybersecurity risk.",
+       "verdict": "supported",
+       "p_entail": 0.858,
+       "p_contra": 0.575,
+       "best_chunk": "D04-c0097",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The incident response model in NIST SP 800-61 Revision 3 is designed to be flexible and adaptable to different organizational needs.",
+       "verdict": "not established",
+       "p_entail": 0.015,
+       "p_contra": 0.008,
+       "best_chunk": "D04-c0010",
+       "numbers_ok": false
+      },
+      {
+       "claim": "NIST SP 800-61 Revision 3 provides guidance on incident response planning, preparation, and recovery.",
+       "verdict": "contradicted",
+       "p_entail": 0.056,
+       "p_contra": 0.893,
+       "best_chunk": "D04-c0010",
+       "numbers_ok": false
+      }
+     ],
+     "supported": 2,
+     "contradicted": 3,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "re-retrieve with 'What NIST publication superseded SP 800-61 Revision 2, and what are the CSF Functions?'"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "META-c0522",
+     "D03-c0000",
+     "D03-c0001",
+     "D03-c0004",
+     "D03-c0092",
+     "D03-c0005",
+     "D03-c0093",
+     "D03-c0006",
+     "D03-c0003",
+     "D03-c0002",
+     "D03-c0008",
+     "D04-c0097"
+    ],
+    "conflict_series": [
+     "SP 800-61"
+    ],
+    "decision": "answer",
+    "answer": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2. The incident response model in NIST SP 800-61 Revision 3 is built on the Cybersecurity Framework (CSF) 2.0, which is a framework that provides a set of industry-led, standards-based best practices to manage and reduce cybersecurity risk. The CSF 2.0 is designed to be flexible and adaptable to an organization's specific needs and risk profile.",
+    "citations": [
+     "D03-c0000",
+     "D04-c0097"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2.",
+       "verdict": "supported",
+       "p_entail": 0.915,
+       "p_contra": 0.99,
+       "best_chunk": "META-c0522",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The incident response model in NIST SP 800-61 Revision 3 is built on the Cybersecurity Framework (CSF) 2.0.",
+       "verdict": "contradicted",
+       "p_entail": 0.025,
+       "p_contra": 0.995,
+       "best_chunk": "META-c0522",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The CSF 2.0 is a framework that provides a set of industry-led, standards-based best practices to manage and reduce cybersecurity risk.",
+       "verdict": "contradicted",
+       "p_entail": 0.046,
+       "p_contra": 0.978,
+       "best_chunk": "D04-c0097",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The CSF 2.0 is designed to be flexible.",
+       "verdict": "not established",
+       "p_entail": 0.003,
+       "p_contra": 0.03,
+       "best_chunk": "META-c0522",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The CSF 2.0 is designed to be adaptable to an organization's specific needs.",
+       "verdict": "not established",
+       "p_entail": 0.016,
+       "p_contra": 0.049,
+       "best_chunk": "D04-c0097",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The CSF 2.0 is designed to be adaptable to an organization's risk profile.",
+       "verdict": "supported",
+       "p_entail": 0.81,
+       "p_contra": 0.052,
+       "best_chunk": "D04-c0097",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 2,
+     "contradicted": 2,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "revised prompt: keep only supported claims"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "META-c0522",
+     "D03-c0000",
+     "D03-c0001",
+     "D03-c0004",
+     "D03-c0092",
+     "D03-c0005",
+     "D03-c0093",
+     "D03-c0006",
+     "D03-c0003",
+     "D03-c0002",
+     "D03-c0008",
+     "D04-c0097"
+    ],
+    "conflict_series": [
+     "SP 800-61"
+    ],
+    "decision": "answer",
+    "answer": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2. The incident response model in NIST SP 800-61 Revision 3 is built on the Cybersecurity Framework (CSF) 2.0.",
+    "citations": [
+     "D03-c0000",
+     "D04-c0097"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2.",
+       "verdict": "supported",
+       "p_entail": 0.915,
+       "p_contra": 0.99,
+       "best_chunk": "META-c0522",
+       "numbers_ok": true
+      },
+      {
+       "claim": "NIST SP 800-61 Revision 3 is based on the Cybersecurity Framework (CSF) 2.0.",
+       "verdict": "contradicted",
+       "p_entail": 0.009,
+       "p_contra": 0.995,
+       "best_chunk": "D03-c0001",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The incident response model in NIST SP 800-61 Revision 3 is built on the Cybersecurity Framework (CSF) 2.0.",
+       "verdict": "contradicted",
+       "p_entail": 0.025,
+       "p_contra": 0.995,
+       "best_chunk": "META-c0522",
+       "numbers_ok": false
+      },
+      {
+       "claim": "NIST SP 800-61 Revision 3 is a revision of the previous version, SP 800-61 Revision 2.",
+       "verdict": "supported",
+       "p_entail": 0.901,
+       "p_contra": 0.57,
+       "best_chunk": "META-c0522",
+       "numbers_ok": true
+      },
+      {
+       "claim": "NIST SP 800-61 Revision 3 is a document that provides guidelines for incident response.",
+       "verdict": "contradicted",
+       "p_entail": 0.488,
+       "p_contra": 0.998,
+       "best_chunk": "D03-c0000",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The Cybersecurity Framework (CSF) 2.0 is a framework used in NIST SP 800-61 Revision 3.",
+       "verdict": "contradicted",
+       "p_entail": 0.03,
+       "p_contra": 0.997,
+       "best_chunk": "D03-c0000",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 2,
+     "contradicted": 4,
+     "assessed": 6,
+     "ok": false
+    }
+   }
+  ],
+  "subquestions": [
+   {
+    "subq": "S1",
+    "q_filled": "What is the NIST publication that superseded SP 800-61 Revision 2?",
+    "evidence": [
+     "META-c0522",
+     "D03-c0000",
+     "D04-c0097",
+     "D03-c0001",
+     "D03-c0004"
+    ],
+    "answer": "SP 800-61 Revision 3"
+   },
+   "dependency enforced for S2",
+   {
+    "subq": "S2",
+    "q_filled": "What framework is the incident response model in the superseding publication built on, and what are its Functions? (Given the previous step: S1 = SP 800-61 Revision 3)",
+    "evidence": [
+     "META-c0522",
+     "D04-c0023",
+     "D04-c0022",
+     "D04-c0010",
+     "D04-c0011"
+    ],
+    "answer": "CSF 2.0"
+   }
+  ],
+  "stop_reason": "max_cycles_reached",
+  "query_class": "multihop",
+  "router_features": {
+   "llm_class": "multihop",
+   "llm_reason": "needs two dependent facts from different documents",
+   "named_docs": [
+    "D03"
+   ],
+   "meta_words": true,
+   "max_cos": 0.792,
+   "series_spread": 2,
+   "n_words": 24,
+   "final_class": "multihop"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "Which NIST publication superseded SP 800-61 Revision 2, and what are the Functions of the framework that its incident response model is built on?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D04-c0000",
+     "D04-c0097",
+     "D03-c0000",
+     "D10-c0022",
+     "D04-c0015",
+     "D04-c0004",
+     "D04-c0016",
+     "D03-c0006"
+    ]
+   },
+   {
+    "tool": "metadata_lookup",
+    "input": {
+     "q": "What is the NIST publication that superseded SP 800-61 Revision 2?"
+    },
+    "output": {
+     "doc_ids": [
+      "D03",
+      "D04"
+     ],
+     "supersession": [
+      "SP 800-61 Rev. 2 (D03) was published on 2012-08-06; its status is withdrawn (superseded 2025-04-03). It was superseded by SP 800-61 Rev. 3 (D04), published on 2025-04-03.",
+      "SP 800-61 Rev. 3 (D04) was published on 2025-04-03; its status is current."
+     ]
+    }
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What is the NIST publication that superseded SP 800-61 Revision 2?",
+     "k": 4,
+     "docs": [
+      "D03",
+      "D04"
+     ]
+    },
+    "output": [
+     "D03-c0000",
+     "D04-c0097",
+     "D03-c0001",
+     "D03-c0004"
+    ]
+   },
+   {
+    "tool": "metadata_lookup",
+    "input": {
+     "q": "What framework is the incident response model in the superseding publication built on, and what are its Functions? (Given the previous step: S1 = SP 800-61 Revision 3)"
+    },
+    "output": {
+     "doc_ids": [
+      "D03",
+      "D04"
+     ],
+     "supersession": [
+      "SP 800-61 Rev. 2 (D03) was published on 2012-08-06; its status is withdrawn (superseded 2025-04-03). It was superseded by SP 800-61 Rev. 3 (D04), published on 2025-04-03.",
+      "SP 800-61 Rev. 3 (D04) was published on 2025-04-03; its status is current."
+     ]
+    }
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What framework is the incident response model in the superseding publication built on, and what are its Functions? (Given the previous step: S1 = SP 800-61 Revision 3)",
+     "k": 4,
+     "docs": [
+      "D03",
+      "D04"
+     ]
+    },
+    "output": [
+     "D04-c0023",
+     "D04-c0022",
+     "D04-c0010",
+     "D04-c0011"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "Which NIST publication superseded SP 800-61 Revision 2, and what are the Functions of the framework that its incident response model is built on?",
+     "k": 4,
+     "docs": [
+      "D03"
+     ]
+    },
+    "output": [
+     "D03-c0000",
+     "D03-c0001",
+     "D03-c0004",
+     "D03-c0034"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What NIST publication superseded SP 800-61 Revision 2, and what are the CSF Functions?",
+     "k": 10,
+     "docs": [
+      "D03"
+     ]
+    },
+    "output": [
+     "D03-c0000",
+     "D03-c0001",
+     "D03-c0004",
+     "D03-c0092",
+     "D03-c0005",
+     "D03-c0093",
+     "D03-c0006",
+     "D03-c0003",
+     "D03-c0002",
+     "D03-c0008"
+    ]
+   }
+  ],
+  "n_tool_calls": 11,
+  "n_llm_calls": 11
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "META-c0522",
+   "D03-c0000",
+   "D04-c0097",
+   "D03-c0001",
+   "D03-c0004",
+   "D04-c0023",
+   "D04-c0022",
+   "D04-c0010",
+   "D04-c0011",
+   "D03-c0034"
+  ],
+  "conflict_series": [
+   "SP 800-61"
+  ],
+  "decision": "answer",
+  "answer": "NIST SP 800-61 Revision 3 superseded SP 800-61 Revision 2, and its incident response model is built on the CSF 2.0 Functions.",
+  "citations": [
+   "D03-c0000",
+   "D04-c0023"
+  ],
+  "evidence_hits": [
+   {
+    "chunk_id": "META-c0522",
+    "doc_id": "META",
+    "section": "doc_inventory.csv",
+    "page_start": 0,
+    "page_end": 0,
+    "text": "Document inventory records: SP 800-61 Rev. 2 (D03) was published on 2012-08-06; its status is withdrawn (superseded 2025-04-03). It was superseded by SP 800-61 Rev. 3 (D04), published on 2025-04-03. SP 800-61 Rev. 3 (D04) was published on 2025-04-03; its status is current.",
+    "trust": "trusted",
+    "score": 1.0,
+    "retriever": "metadata"
+   },
+   {
+    "doc_id": "D03",
+    "section": "front matter",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Date updated: April 3, 2025 Withdrawn NIST Technical Series Publication Warning Notice The attached publication has been withdrawn (archived), and is provided solely for historical purposes. It may have been superseded by another publication (indicated below). Withdrawn Publication Series/Number NIST Special Publication (SP) 800-61 Revision 2 Title Computer Security Incident Handling Guide Publication Date(s) August 2012 Withdrawal Date April 3, 2025 Withdrawal Note NIST SP 800-61 Rev. 2 is withdrawn and superseded in its entirety by NIST SP 800-61r3 (Revision 3) Superseding Publication(s) (if applicable) The attached publication has been superseded by the following publication(s): Series/Number NIST SP 800-61r3 Title Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile Author(s) A. Nelson; S. Rekhi; M. Souppaya; K. Scarfone Publication Date(s) April 3, 2025 URL/DOI https://doi.org/10.6028/NIST.SP.800-61r3 Additional Information (if applicable) Contact Computer Security Division (Information Technology Laboratory) Latest revision of the attached publication Related Information https://csrc.nist.gov/pubs/sp/800/61/r3/final https://csrc.nist.gov/projects/incident-response Withdrawal Announcement Link Computer Security Incident Handling Guide Recommendations of the National Institute of Standards and T echnology Paul Cichonski T om Millar Tim Grance Karen Scarfone Special Publication",
+    "chunk_id": "D03-c0000",
+    "trust": "trusted",
+    "score": 0.0331,
+    "retriever": "hybrid",
+    "dense_cos": 0.7616240382194519
+   },
+   {
+    "doc_id": "D04",
+    "section": "Appendix C Change Log",
+    "page_start": 48,
+    "page_end": 48,
+    "text": "Appendix C. Change Log This publication revises the previous version, NIST SP 800-61 Revision 2 (2012), as follows: \u2022 Performed a full rewrite of the previous content to improve clarity and usability and to remove outdated material and material addressed in more depth in other NIST publications and other federal agency content \u2022 Shifted the focus of the document from guidelines on detecting, analyzing, prioritizing, and handling incidents to recommendations and considerations for incorporating cybersecurity incident response considerations throughout an organization's cybersecurity risk management activities \u2022 Reorganized the contents to comprise a CSF 2.0 Community Profile \u2022 Moved most hyperlinks to a new SP 800-61 project website to facilitate their maintenance \u2022 Reformatted all content to follow the latest NIST technical report template",
+    "chunk_id": "D04-c0097",
+    "trust": "trusted",
+    "score": 0.0331,
+    "retriever": "hybrid",
+    "dense_cos": 0.7816718816757202
+   },
+   {
+    "doc_id": "D03",
+    "section": "front matter",
+    "page_start": 1,
+    "page_end": 4,
+    "text": "Laboratory) Latest revision of the attached publication Related Information https://csrc.nist.gov/pubs/sp/800/61/r3/final https://csrc.nist.gov/projects/incident-response Withdrawal Announcement Link Computer Security Incident Handling Guide Recommendations of the National Institute of Standards and T echnology Paul Cichonski T om Millar Tim Grance Karen Scarfone Special Publication 800-61 Revision 2 http://dx.doi.org/10.6028/NIST.SP.800-61r2 NIST Special Publication 800-61 Revision 2 Computer Security Incident Handling Guide Recommendations of the National Institute of Standards and Technology Paul Cichonski Computer Security Division Information Technology Laboratory National Institute of Standards and Technology Gaithersburg, MD Tom Millar United States Computer Emergency Readiness Team National Cyber Security Division Department of Homeland Security Tim Grance Computer Security Division Information Technology Laboratory National Institute of Standards and Technology Gaithersburg, MD Karen Scarfone Scarfone Cybersecurity C O M P U T E R S E C U R I T Y August 2012 U.S. Department of Commerce Rebecca Blank, Acting Secretary National Institute of Standards and Technology Patrick D. Gallagher, Under Secretary of Commerce for Standards and Technology and Director Reports on Computer Systems Technology The Information Technology Laboratory (ITL) at the National Institute of Standards and Technology (NIST)",
+    "chunk_id": "D03-c0001",
+    "trust": "trusted",
+    "score": 0.032,
+    "retriever": "hybrid",
+    "dense_cos": 0.735144853591919
+   },
+   {
+    "doc_id": "D03",
+    "section": "front matter",
+    "page_start": 5,
+    "page_end": 5,
+    "text": "under statutory authority. Nor should these guidelines be interpreted as altering or superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or any other Federal official. This publication may be used by nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, however, be appreciated by NIST. National Institute of Standards and Technology Special Publication 800-61 Revision 2 Natl. Inst. Stand. Technol. Spec. Publ. 800-61 Revision 2, 79 pages (Aug. 2012) CODEN: NSPUE2 Comments on this publication may be submitted to: National Institute of Standards and Technology Attn: Computer Security Division, Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930), Gaithersburg, MD 20899-8930 Certain commercial entities, equipment, or materials may be identified in this document in order to describe an experimental procedure or concept adequately. Such identification is not intended to imply recommendation or endorsement by NIST, nor is it intended to imply that the entities, materials, or equipment are necessarily the best available for the purpose. There may be references in this publication to other publications currently",
+    "chunk_id": "D03-c0004",
+    "trust": "trusted",
+    "score": 0.0313,
+    "retriever": "hybrid",
+    "dense_cos": 0.7061835527420044
+   },
+   {
+    "doc_id": "D04",
+    "section": "2.1 Incident Response Life Cycle Model",
+    "page_start": 14,
+    "page_end": 14,
+    "text": "needed. Table 1 maps the previous SP 800-61 incident response life cycle model's phases to the corresponding CSF 2.0 Functions used in this document. Table 1. Previous incident response life cycle model's phases and corresponding CSF 2.0 Functions Previous Incident Response Life Cycle Model Phase CSF 2.0 Functions Preparation Govern Identify (all Categories) Protect Detection & Analysis Detect Identify (Improvement Category) Containment, Eradication & Recovery Respond Recover Identify (Improvement Category) Post-Incident Activity Identify (Improvement Category) Organizations should use the incident response life cycle framework or model that suits them best. The model in this document is based on CSF 2.0 to take advantage of the wealth of resources available for CSF 2.0 and aid organizations that are already using the CSF. The appropriate incident response life cycle framework or model for an organization depends on many factors; for example, larger and more technology-dependent organizations are likely to benefit more from using a framework or model emphasizing continuous improvement than other organizations would. Regardless of the incident response life cycle framework or model used, every organization should take incident response into",
+    "chunk_id": "D04-c0023",
+    "trust": "trusted",
+    "score": 0.0333,
+    "retriever": "hybrid",
+    "dense_cos": 0.7967078685760498
+   },
+   {
+    "doc_id": "D04",
+    "section": "2.1 Incident Response Life Cycle Model",
+    "page_start": 13,
+    "page_end": 14,
+    "text": "are not part of the incident response itself. Rather, they are much broader cybersecurity risk management activities that also support incident response. Incident response is shown in the top level of the figure: Detect, Respond, and Recover. Additionally, the need for continuous improvement is indicated as the middle level with the Improvement Category (ID.IM) within the Identify Function and the dashed green lines. Lessons learned from performing all activities in all Functions are fed into Improvement, and those lessons are analyzed, prioritized, and used to inform all of the Functions. This reflects that organizations can learn new lessons at all times (e.g., detecting the presence of a new threat and characterizing its behavior) and communicate those lessons to the appropriate personnel so that the organization's incident response and other cybersecurity risk management policies, processes, and practices can be adjusted as needed. Table 1 maps the previous SP 800-61 incident response life cycle model's phases to the corresponding CSF 2.0 Functions used in this document. Table 1. Previous incident response life cycle model's phases and corresponding CSF 2.0 Functions Previous Incident",
+    "chunk_id": "D04-c0022",
+    "trust": "trusted",
+    "score": 0.0323,
+    "retriever": "hybrid",
+    "dense_cos": 0.7774986624717712
+   },
+   {
+    "doc_id": "D04",
+    "section": "front matter",
+    "page_start": 9,
+    "page_end": 9,
+    "text": "framework or model that best suits them to develop strong cybersecurity risk management practices that reduce their risks to acceptable levels. This publication uses the CSF 2.0 Functions, Categories, and Subcategories to organize its recommendations, considerations, and other information regarding incident response as a CSF 2.0 Community Profile. Doing so provides a common taxonomy that is already widely used for communicating about incident response and cybersecurity risk management and governance. This also enables organizations to access a range of online resources mapped to each Function, Category, and Subcategory through the NIST Cybersecurity and Privacy Reference Tool (CPRT). These resources include mappings to other incident response and cybersecurity risk management standards and guidance, as well as sources of implementation guidance that organizations can choose to utilize as needed. Organizations should use the incident response life cycle framework or model that suits them best. The model in this document is based on CSF 2.0 to take advantage of the wealth of resources available for CSF 2.0 and aid organizations that are already using the CSF. Regardless of the incident response life cycle",
+    "chunk_id": "D04-c0010",
+    "trust": "trusted",
+    "score": 0.031,
+    "retriever": "hybrid",
+    "dense_cos": 0.769114077091217
+   },
+   {
+    "doc_id": "D04",
+    "section": "front matter",
+    "page_start": 9,
+    "page_end": 9,
+    "text": "them best. The model in this document is based on CSF 2.0 to take advantage of the wealth of resources available for CSF 2.0 and aid organizations that are already using the CSF. Regardless of the incident response life cycle framework or model used, every organization should take incident response into consideration throughout their cybersecurity risk management activities.",
+    "chunk_id": "D04-c0011",
+    "trust": "trusted",
+    "score": 0.0299,
+    "retriever": "hybrid",
+    "dense_cos": 0.7834194302558899
+   },
+   {
+    "doc_id": "D03",
+    "section": "2.2 Need for Incident Response",
+    "page_start": 17,
+    "page_end": 17,
+    "text": "systems, including incident response. The specific requirements are defined in NIST Special Publication (SP) 800-53, Recommended Security Controls for Federal Information Systems and Organizations. \uf03c OMB Memorandum M-07-16, Safeguarding Against and Responding to the Breach of Personally Identifiable Information6, May 2007, which provides guidance on reporting security incidents that involve PII.",
+    "chunk_id": "D03-c0034",
+    "trust": "trusted",
+    "score": 0.0305,
+    "retriever": "hybrid",
+    "dense_cos": 0.6918050646781921
+   }
+  ]
+ },
+ "qid": "M2",
+ "qtype": "multihop",
+ "correct": 0,
+ "why": "false abstain"
+}

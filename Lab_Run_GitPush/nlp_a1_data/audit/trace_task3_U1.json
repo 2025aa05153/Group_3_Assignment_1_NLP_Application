@@ -1,0 +1,76 @@
+{
+ "question": "What is the maximum fine under the EU GDPR for a personal data breach?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D01-c0065",
+    "D05-c0130",
+    "D06-c0175",
+    "D08-c0273",
+    "D03-c0051",
+    "D06-c0180"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "abstain",
+   "answer": "There is no information about the maximum fine under the EU GDPR for a personal data breach in the provided evidence.",
+   "citations": []
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "model_abstain",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "single fact from a specific document",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.623,
+  "series_spread": 2,
+  "n_words": 14,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "What is the maximum fine under the EU GDPR for a personal data breach?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D08-c0273",
+    "D06-c0180",
+    "D06-c0179",
+    "D06-c0113",
+    "D05-c0139",
+    "D05-c0096",
+    "D06-c0021",
+    "D06-c0215"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What is the maximum fine under the EU GDPR for a personal data breach?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "D01-c0065",
+    "D05-c0130",
+    "D06-c0175",
+    "D08-c0273",
+    "D03-c0051",
+    "D06-c0180"
+   ]
+  }
+ ],
+ "n_tool_calls": 3,
+ "n_llm_calls": 2
+}

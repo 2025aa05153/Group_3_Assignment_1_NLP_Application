@@ -1,0 +1,135 @@
+{
+ "question": "Which steps should we follow for the plan?",
+ "plan": [
+  "decompose into dependent sub-questions -> per-hop tool selection -> synthesise"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D01-c0051",
+    "D01-c0047",
+    "D02-c0024",
+    "D01-c0052",
+    "D09-c0409",
+    "D09-c0129",
+    "D09-c0347",
+    "D09-c0061",
+    "D09-c0032",
+    "D09-c0033"
+   ],
+   "conflict_series": [
+    "NIST CSF"
+   ],
+   "decision": "answer",
+   "answer": "The plan phase begins the cycle and lays groundwork for everything that follows. The following steps illustrate how an organization could use the Framework to create a new cybersecurity program or improve an existing program: Prioritize and Scope, Orient, Create a Current Profile, Conduct a Risk Assessment, and Create a Target Profile.",
+   "citations": [
+    "D02-c0024",
+    "D01-c0047",
+    "D01-c0051",
+    "D01-c0052"
+   ],
+   "check": "citations valid"
+  }
+ ],
+ "subquestions": [
+  {
+   "subq": "S1",
+   "q_filled": "What are the general steps for decomposing a cybersecurity plan?",
+   "evidence": [
+    "D01-c0051",
+    "D01-c0047",
+    "D02-c0024",
+    "D01-c0052"
+   ],
+   "answer": "plan, design, build/buy, deploy, operate, and decommission"
+  },
+  {
+   "subq": "S2",
+   "q_filled": "What are the specific steps for breaking down the plan into smaller components, based on plan, design, build/buy, deploy, operate, and decommission?",
+   "evidence": [
+    "D09-c0409",
+    "D09-c0129",
+    "D09-c0347",
+    "D01-c0047"
+   ],
+   "answer": "Plan phase begins the cycle and lays groundwork for everything that follows"
+  }
+ ],
+ "stop_reason": "answered_with_citations",
+ "query_class": "multihop",
+ "router_features": {
+  "llm_class": "multihop",
+  "llm_reason": "needs two or more dependent facts, possibly from different documents",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.693,
+  "series_spread": 1,
+  "n_words": 8,
+  "final_class": "multihop"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "Which steps should we follow for the plan?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D09-c0364",
+    "D09-c0019",
+    "D09-c0061",
+    "D09-c0129",
+    "D09-c0130",
+    "D09-c0062",
+    "D09-c0066",
+    "D02-c0024"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What are the general steps for decomposing a cybersecurity plan?",
+    "k": 4,
+    "docs": null
+   },
+   "output": [
+    "D01-c0051",
+    "D01-c0047",
+    "D02-c0024",
+    "D01-c0052"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What are the specific steps for breaking down the plan into smaller components, based on plan, design, build/buy, deploy, operate, and decommission?",
+    "k": 4,
+    "docs": null
+   },
+   "output": [
+    "D09-c0409",
+    "D09-c0129",
+    "D09-c0347",
+    "D01-c0047"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Which steps should we follow for the plan?",
+    "k": 4,
+    "docs": null
+   },
+   "output": [
+    "D09-c0061",
+    "D02-c0024",
+    "D09-c0032",
+    "D09-c0033"
+   ]
+  }
+ ],
+ "n_tool_calls": 7,
+ "n_llm_calls": 5
+}

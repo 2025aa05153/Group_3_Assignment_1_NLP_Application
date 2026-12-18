@@ -1,0 +1,19 @@
+{
+ "benchmark_sha256_prefix": "9b7a1d2f883f30f7",
+ "generator": "llama3.1:8b",
+ "temperature": 0.0,
+ "seed": 42,
+ "num_ctx": 8192,
+ "max_new_tokens": 700,
+ "embedder": "BAAI/bge-small-en-v1.5",
+ "verifier_nli": "cross-encoder/nli-deberta-v3-small",
+ "chunking": "180w/40w overlap",
+ "A_direct": "no retrieval",
+ "B_rag": "dense top-6",
+ "C_agent": "router + hybrid(BM25+dense RRF) top-6 + metadata + NLI verifier, <=3 cycles",
+ "tau_oos": 0.572,
+ "tau_high": 0.68,
+ "hardware": "x86_64",
+ "gpu": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+ "stochastic_controls": "temperature 0 + fixed seed in every Ollama call; responses cached so all systems/ablations reuse identical generations for identical prompts"
+}

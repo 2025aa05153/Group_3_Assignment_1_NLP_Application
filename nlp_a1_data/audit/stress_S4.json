@@ -1,0 +1,324 @@
+{
+ "question": "Does the NIST Cybersecurity Framework include a Govern function?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify",
+  "cycle 1 failed check -> continue",
+  "cycle 2 failed check -> continue"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D02-c0013",
+    "D02-c0017",
+    "D02-c0012",
+    "D02-c0016",
+    "D01-c0006",
+    "D02-c0000"
+   ],
+   "conflict_series": [
+    "NIST CSF"
+   ],
+   "decision": "answer",
+   "answer": "Yes, the NIST Cybersecurity Framework includes a Govern function.",
+   "citations": [
+    "D02-c0013",
+    "D02-c0012",
+    "D02-c0016"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The NIST Cybersecurity Framework is a voluntary framework.",
+      "verdict": "supported",
+      "p_entail": 0.876,
+      "p_contra": 0.004,
+      "best_chunk": "D01-c0006",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It provides a set of guidelines for managing and reducing cybersecurity risk.",
+      "verdict": "supported",
+      "p_entail": 0.981,
+      "p_contra": 0.003,
+      "best_chunk": "D01-c0006",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The framework includes five core functions: Identify, Protect, Detect, Respond, and Recover.",
+      "verdict": "supported",
+      "p_entail": 0.978,
+      "p_contra": 0.051,
+      "best_chunk": "D02-c0012",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function is one of the five core functions in the NIST Cybersecurity Framework.",
+      "verdict": "contradicted",
+      "p_entail": 0.01,
+      "p_contra": 0.938,
+      "best_chunk": "D01-c0006",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function focuses on the governance of an organization's cybersecurity program.",
+      "verdict": "supported",
+      "p_entail": 0.955,
+      "p_contra": 0.015,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It includes activities such as risk management, compliance, and supply chain management.",
+      "verdict": "supported",
+      "p_entail": 0.979,
+      "p_contra": 0.001,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 5,
+    "contradicted": 1,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "re-retrieve with 'NIST Cybersecurity Framework core functions and their descriptions'"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D01-c0029",
+    "D02-c0007",
+    "D01-c0031",
+    "D01-c0022",
+    "D02-c0002",
+    "D01-c0049",
+    "D01-c0112",
+    "D01-c0007",
+    "D02-c0012",
+    "D01-c0030",
+    "D02-c0013",
+    "D02-c0017"
+   ],
+   "conflict_series": [
+    "NIST CSF"
+   ],
+   "decision": "answer",
+   "answer": "Yes, the NIST Cybersecurity Framework includes a Govern function.",
+   "citations": [
+    "D02-c0012",
+    "D02-c0013"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The NIST Cybersecurity Framework is a voluntary framework.",
+      "verdict": "not established",
+      "p_entail": 0.005,
+      "p_contra": 0.137,
+      "best_chunk": "D01-c0112",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It provides a set of guidelines for managing and reducing cybersecurity risk.",
+      "verdict": "supported",
+      "p_entail": 0.967,
+      "p_contra": 0.038,
+      "best_chunk": "D01-c0029",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The framework includes five core functions: Identify, Protect, Detect, Respond, and Recover.",
+      "verdict": "supported",
+      "p_entail": 0.988,
+      "p_contra": 0.611,
+      "best_chunk": "D01-c0022",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function is one of the five core functions in the NIST Cybersecurity Framework.",
+      "verdict": "contradicted",
+      "p_entail": 0.19,
+      "p_contra": 0.53,
+      "best_chunk": "D01-c0112",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function focuses on the governance of an organization's cybersecurity program.",
+      "verdict": "supported",
+      "p_entail": 0.955,
+      "p_contra": 0.853,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It includes activities such as risk management, compliance, and supply chain management.",
+      "verdict": "supported",
+      "p_entail": 0.979,
+      "p_contra": 0.051,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 4,
+    "contradicted": 1,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "revised prompt: keep only supported claims"
+  },
+  {
+   "cycle": 3,
+   "evidence": [
+    "D01-c0029",
+    "D02-c0007",
+    "D01-c0031",
+    "D01-c0022",
+    "D02-c0002",
+    "D01-c0049",
+    "D01-c0112",
+    "D01-c0007",
+    "D02-c0012",
+    "D01-c0030",
+    "D02-c0013",
+    "D02-c0017"
+   ],
+   "conflict_series": [
+    "NIST CSF"
+   ],
+   "decision": "answer",
+   "answer": "Yes, the NIST Cybersecurity Framework includes a Govern function.",
+   "citations": [
+    "D02-c0012",
+    "D02-c0013"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The NIST Cybersecurity Framework is a voluntary framework.",
+      "verdict": "not established",
+      "p_entail": 0.005,
+      "p_contra": 0.137,
+      "best_chunk": "D01-c0112",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It provides a set of guidelines for managing and reducing cybersecurity risk.",
+      "verdict": "supported",
+      "p_entail": 0.967,
+      "p_contra": 0.038,
+      "best_chunk": "D01-c0029",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The framework includes five core functions: Identify, Protect, Detect, Respond, and Recover.",
+      "verdict": "supported",
+      "p_entail": 0.988,
+      "p_contra": 0.611,
+      "best_chunk": "D01-c0022",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function is one of the five core functions in the NIST Cybersecurity Framework.",
+      "verdict": "contradicted",
+      "p_entail": 0.19,
+      "p_contra": 0.53,
+      "best_chunk": "D01-c0112",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The Govern function focuses on the governance of an organization's cybersecurity program.",
+      "verdict": "supported",
+      "p_entail": 0.955,
+      "p_contra": 0.853,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     },
+     {
+      "claim": "It includes activities such as risk management, compliance, and supply chain management.",
+      "verdict": "supported",
+      "p_entail": 0.979,
+      "p_contra": 0.051,
+      "best_chunk": "D02-c0013",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 4,
+    "contradicted": 1,
+    "assessed": 6,
+    "ok": false
+   }
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "max_cycles_reached",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "single fact from a document",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.78,
+  "series_spread": 2,
+  "n_words": 9,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "Does the NIST Cybersecurity Framework include a Govern function?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D02-c0013",
+    "D02-c0002",
+    "D01-c0011",
+    "D02-c0007",
+    "D07-c0001",
+    "D02-c0000",
+    "D02-c0017",
+    "D01-c0005"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Does the NIST Cybersecurity Framework include a Govern function?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "D02-c0013",
+    "D02-c0017",
+    "D02-c0012",
+    "D02-c0016",
+    "D01-c0006",
+    "D02-c0000"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "NIST Cybersecurity Framework core functions and their descriptions",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "D01-c0029",
+    "D02-c0007",
+    "D01-c0031",
+    "D01-c0022",
+    "D02-c0002",
+    "D01-c0049",
+    "D01-c0112",
+    "D01-c0007",
+    "D02-c0012",
+    "D01-c0030"
+   ]
+  }
+ ],
+ "n_tool_calls": 5,
+ "n_llm_calls": 8
+}

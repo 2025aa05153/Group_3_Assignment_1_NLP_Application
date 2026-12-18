@@ -1,0 +1,157 @@
+{
+ "question": "Is an 8-character password acceptable as the only authenticator under NIST SP 800-63B?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "abstain",
+   "answer": "There is no clear answer in the provided evidence.",
+   "citations": [],
+   "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007",
+    "D06-c0313",
+    "D06-c0067",
+    "D06-c0003",
+    "D06-c0029"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "abstain",
+   "answer": "There is no clear statement in the provided evidence that an 8-character password is acceptable as the only authenticator under NIST SP 800-63B.",
+   "citations": [],
+   "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+  },
+  {
+   "cycle": 3,
+   "evidence": [
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007",
+    "D06-c0313",
+    "D06-c0067",
+    "D06-c0003",
+    "D06-c0029"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "abstain",
+   "answer": "There is no clear statement in the provided evidence that an 8-character password is acceptable as the only authenticator under NIST SP 800-63B.",
+   "citations": []
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "model_abstain",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "single fact from NIST SP 800-63B",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.826,
+  "series_spread": 2,
+  "n_words": 13,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "Is an 8-character password acceptable as the only authenticator under NIST SP 800-63B?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D05-c0007",
+    "D06-c0067",
+    "D06-c0004",
+    "D06-c0029",
+    "D06-c0265",
+    "D06-c0064",
+    "D05-c0205"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Is an 8-character password acceptable as the only authenticator under NIST SP 800-63B?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Is an 8-character password acceptable as the only authenticator under NIST SP 800-63B?",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007",
+    "D06-c0313",
+    "D06-c0067",
+    "D06-c0003",
+    "D06-c0029"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Is an 8-character password acceptable as the only authenticator under NIST SP 800-63B?",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D06-c0004",
+    "D05-c0000",
+    "D06-c0265",
+    "D06-c0312",
+    "D05-c0007",
+    "D06-c0313",
+    "D06-c0067",
+    "D06-c0003",
+    "D06-c0029"
+   ]
+  }
+ ],
+ "n_tool_calls": 7,
+ "n_llm_calls": 4
+}

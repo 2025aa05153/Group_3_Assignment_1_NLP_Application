@@ -1,0 +1,322 @@
+{
+ "system": "C_agent",
+ "question": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+ "decision": "abstain",
+ "answer": "There is no mention of AES key length for encrypting backup tapes in the provided evidence.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 82.84,
+ "tool_calls": 7,
+ "retrieved": [
+  [
+   "D01-c0089",
+   0.029
+  ],
+  [
+   "D01-c0090",
+   0.029
+  ],
+  [
+   "D09-c0165",
+   0.027
+  ],
+  [
+   "D05-c0206",
+   0.027
+  ],
+  [
+   "D09-c0091",
+   0.017
+  ],
+  [
+   "D06-c0072",
+   0.017
+  ],
+  [
+   "D06-c0145",
+   0.016
+  ],
+  [
+   "D01-c0099",
+   0.016
+  ],
+  [
+   "D05-c0215",
+   0.016
+  ],
+  [
+   "D09-c0423",
+   0.016
+  ],
+  [
+   "D08-c0002",
+   0.033
+  ],
+  [
+   "D08-c0183",
+   0.031
+  ]
+ ],
+ "trace": {
+  "question": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+  "plan": [
+   "pinned to ['D08'] (series-widened by metadata if needed) + hybrid retrieval -> answer -> verify"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "D08-c0002",
+     "D08-c0183",
+     "D08-c0001",
+     "D08-c0000",
+     "D08-c0010",
+     "D08-c0004"
+    ],
+    "conflict_series": [],
+    "decision": "abstain",
+    "answer": "No information is provided in the evidence about the AES key length mandated by NIST SP 800-30 Rev. 1 for encrypting backup tapes.",
+    "citations": [],
+    "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "D01-c0089",
+     "D01-c0090",
+     "D09-c0165",
+     "D05-c0206",
+     "D09-c0091",
+     "D06-c0072",
+     "D06-c0145",
+     "D01-c0099",
+     "D05-c0215",
+     "D09-c0423",
+     "D08-c0002",
+     "D08-c0183"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "abstain",
+    "answer": "There is no mention of AES key length for encrypting backup tapes in the provided evidence.",
+    "citations": [],
+    "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "D01-c0089",
+     "D01-c0090",
+     "D09-c0165",
+     "D05-c0206",
+     "D09-c0091",
+     "D06-c0072",
+     "D06-c0145",
+     "D01-c0099",
+     "D05-c0215",
+     "D09-c0423",
+     "D08-c0002",
+     "D08-c0183"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "abstain",
+    "answer": "There is no mention of AES key length for encrypting backup tapes in the provided evidence.",
+    "citations": []
+   }
+  ],
+  "subquestions": [],
+  "stop_reason": "model_abstain",
+  "query_class": "factual",
+  "router_features": {
+   "llm_class": "factual",
+   "llm_reason": "single fact from a specific document",
+   "named_docs": [
+    "D08"
+   ],
+   "meta_words": false,
+   "max_cos": 0.701,
+   "series_spread": 4,
+   "n_words": 15,
+   "final_class": "factual"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D06-c0072",
+     "D01-c0090",
+     "D05-c0215",
+     "D07-c0001",
+     "D10-c0000",
+     "D09-c0422",
+     "D09-c0003",
+     "D05-c0007"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+     "k": 6,
+     "docs": [
+      "D08"
+     ]
+    },
+    "output": [
+     "D08-c0002",
+     "D08-c0183",
+     "D08-c0001",
+     "D08-c0000",
+     "D08-c0010",
+     "D08-c0004"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D01-c0089",
+     "D01-c0090",
+     "D09-c0165",
+     "D05-c0206",
+     "D09-c0091",
+     "D06-c0072",
+     "D06-c0145",
+     "D01-c0099",
+     "D05-c0215",
+     "D09-c0423"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What AES key length does NIST SP 800-30 Rev. 1 mandate for encrypting backup tapes?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D01-c0089",
+     "D01-c0090",
+     "D09-c0165",
+     "D05-c0206",
+     "D09-c0091",
+     "D06-c0072",
+     "D06-c0145",
+     "D01-c0099",
+     "D05-c0215",
+     "D09-c0423"
+    ]
+   }
+  ],
+  "n_tool_calls": 7,
+  "n_llm_calls": 4
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "D08-c0002",
+   "D08-c0183",
+   "D08-c0001",
+   "D08-c0000",
+   "D08-c0010",
+   "D08-c0004"
+  ],
+  "conflict_series": [],
+  "decision": "abstain",
+  "answer": "No information is provided in the evidence about the AES key length mandated by NIST SP 800-30 Rev. 1 for encrypting backup tapes.",
+  "citations": [],
+  "evidence_hits": [
+   {
+    "doc_id": "D08",
+    "section": "front matter",
+    "page_start": 3,
+    "page_end": 3,
+    "text": "over such systems. This guideline is consistent with the requirements of the Office of Management and Budget (OMB) Circular A-130, Section 8b(3), Securing Agency Information Systems, as analyzed in Circular A-130, Appendix IV: Analysis of Key Sections. Supplemental information is provided in Circular A-130, Appendix III, Security of Federal Automated Information Resources. Nothing in this publication should be taken to contradict the standards and guidelines made mandatory and binding on federal agencies by the Secretary of Commerce under statutory authority. Nor should these guidelines be interpreted as altering or superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or any other federal official. This publication may be used by nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, however, be appreciated by NIST. NIST Special Publication 800-30, 95 pages (September 2012) CODEN: NSPUE2 Comments on this publication may be submitted to: National Institute of Standards and Technology Attn: Computer Security Division, Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg, MD 20899-8930 Electronic mail: sec-cert@nist.gov Certain",
+    "chunk_id": "D08-c0002",
+    "trust": "trusted",
+    "score": 0.0325,
+    "retriever": "hybrid",
+    "dense_cos": 0.6577845215797424
+   },
+   {
+    "doc_id": "D08",
+    "section": "14 National Institute of Standards and Technology Special Publication 800-137, Information",
+    "page_start": 50,
+    "page_end": 51,
+    "text": "14. National Institute of Standards and Technology Special Publication 800-137, Information Security Continuous Monitoring for Federal Information Systems and Organizations, September 2011. APPENDIX B PAGE B-1 APPENDIX B GLOSSARY COMMON TERMS AND DEFINITIONS his appendix provides definitions for security terminology used within Special Publication 800-30. The terms in the glossary are consistent with the terms used in the suite of FISMA-related security standards and guidelines developed by NIST. Unless otherwise stated, all terms used in this publication are also consistent with the definitions contained in the CNSSI No. 4009, National Information Assurance (IA) Glossary. Adequate Security [OMB Circular A-130, Appendix III] Security commensurate with the risk and magnitude of harm resulting from the loss, misuse, or unauthorized access to or modification of information. Advanced Persistent Threat [NIST SP 800-39] An adversary with sophisticated levels of expertise and significant resources, allowing it through the use of multiple different attack vectors (e.g., cyber, physical, and deception), to generate opportunities to achieve its objectives which are typically to establish and extend its presence within the information technology infrastructure of organizations for purposes of",
+    "chunk_id": "D08-c0183",
+    "trust": "trusted",
+    "score": 0.0311,
+    "retriever": "hybrid",
+    "dense_cos": 0.6369459629058838
+   },
+   {
+    "doc_id": "D08",
+    "section": "front matter",
+    "page_start": 2,
+    "page_end": 3,
+    "text": "advance the development and productive use of information technology. ITL's responsibilities include the development of management, administrative, technical, and physical standards and guidelines for the cost-effective security and privacy of other than national security-related information in federal information systems. The Special Publication 800-series reports on ITL's research, guidelines, and outreach efforts in information system security, and its collaborative activities with industry, government, and academic organizations. Special Publication 800-30 Guide for Conducting Risk Assessments PAGE iii Authority This publication has been developed by NIST to further its statutory responsibilities under the Federal Information Security Management Act (FISMA), Public Law (P.L.) 107-347. NIST is responsible for developing information security standards and guidelines, including minimum requirements for federal information systems, but such standards and guidelines shall not apply to national security systems without the express approval of appropriate federal officials exercising policy authority over such systems. This guideline is consistent with the requirements of the Office of Management and Budget (OMB) Circular A-130, Section 8b(3), Securing Agency Information Systems, as analyzed in Circular A-130, Appendix IV: Analysis of Key Sections. Supplemental information is",
+    "chunk_id": "D08-c0001",
+    "trust": "trusted",
+    "score": 0.0305,
+    "retriever": "hybrid",
+    "dense_cos": 0.6245301961898804
+   },
+   {
+    "doc_id": "D08",
+    "section": "front matter",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "I N F O R M A T I O N S E C U R I T Y Computer Security Division Information Technology Laboratory National Institute of Standards and Technology Gaithersburg, MD 20899-8930 September 2012 U.S. Department of Commerce Rebecca M. Blank, Acting Secretary National Institute of Standards and Technology Patrick D. Gallagher, Under Secretary for Standards and Technology and Director Guide for Conducting Risk Assessments JOINT TASK FORCE TRANSFORMATION INITIATIVE NIST Special Publication 800-30 Revision 1 Special Publication 800-30 Guide for Conducting Risk Assessments PAGE ii Reports on Computer Systems Technology The Information Technology Laboratory (ITL) at the National Institute of Standards and Technology (NIST) promotes the U.S. economy and public welfare by providing technical leadership for the nation's measurement and standards infrastructure. ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology. ITL's responsibilities include the development of management, administrative, technical, and physical standards and guidelines for the cost-effective security and privacy of other than national security-related information in federal information systems. The",
+    "chunk_id": "D08-c0000",
+    "trust": "trusted",
+    "score": 0.0301,
+    "retriever": "hybrid",
+    "dense_cos": 0.6119152307510376
+   },
+   {
+    "doc_id": "D08",
+    "section": "front matter",
+    "page_start": 5,
+    "page_end": 6,
+    "text": "Takai Director, Information Technology Laboratory Chair, CNSS Donna Dodson Richard Spires Cybersecurity Advisor, Information Technology Laboratory Co-Chair, CNSS Donna Dodson Dominic Cussatt Chief, Computer Security Division CNSS Subcommittee Co-Chair Ron Ross Jeffrey Wilk FISMA Implementation Project Leader CNSS Subcommittee Co-Chair Joint Task Force Transformation Initiative Interagency Working Group Ron Ross Gary Stoneburner Jennifer Fabius Kelley Dempsey NIST, JTF Leader Johns Hopkins APL The MITRE Corporation NIST Deborah Bodeau Steve Rodrigo Peter Gouldmann Arnold Johnson The MITRE Corporation Tenacity Solutions, Inc. Department of State NIST Peter Williams Karen Quigg Christina Sames Christian Enloe Booz Allen Hamilton The MITRE Corporation TASC NIST In addition to the above acknowledgments, a special note of thanks goes to Peggy Himes and Elizabeth Lennon of NIST for their superb technical editing and administrative support. The authors also gratefully acknowledge and appreciate the significant contributions from individuals and organizations in the public and private sectors, both nationally and internationally, whose thoughtful and constructive comments improved the overall quality, thoroughness, and usefulness of this publication. Special Publication 800-30 Guide for Conducting Risk Assessments PAGE vi DEVELOPING COMMON INFORMATION",
+    "chunk_id": "D08-c0010",
+    "trust": "trusted",
+    "score": 0.0292,
+    "retriever": "hybrid",
+    "dense_cos": 0.6233983039855957
+   },
+   {
+    "doc_id": "D08",
+    "section": "front matter",
+    "page_start": 3,
+    "page_end": 4,
+    "text": "each publication is completed, current requirements, guideline s, and procedures, where they exist, remain operative. For planning and transition purposes, federal agencies may wish to closely follow the development of these new publications by NIST. Organizations are encouraged to review all draft publications during public comment periods and provide feedback to NIST. All NIST publications are available at http://csrc.nist.gov/publications. Special Publication 800-30 Guide for Conducting Risk Assessments PAGE iv Compliance with NIST Standards and Guidelines In accordance with the provisions of FISMA,1 the Secretary of Commerce shall, on the basis of standards and guidelines developed by NIST, prescribe standards and guidelines pertaining to federal information systems. The Secretary shall make standards compulsory and binding to the extent determined necessary by the Secretary to improve the efficiency of operation or security of federal information systems. Standards prescribed shall include information security standards that provide minimum information security requirements and are otherwise necessary to improve the security of federal information and information systems. \u2022 Federal Information Processing Standards (FIPS) are approved by the Secretary of Commerce and issued by NIST in accordance",
+    "chunk_id": "D08-c0004",
+    "trust": "trusted",
+    "score": 0.0291,
+    "retriever": "hybrid",
+    "dense_cos": 0.5931985378265381
+   }
+  ]
+ },
+ "qid": "U2",
+ "qtype": "unanswerable",
+ "correct": 1,
+ "why": "expected abstain, got abstain"
+}

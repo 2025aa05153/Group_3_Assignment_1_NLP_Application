@@ -1,0 +1,239 @@
+{
+ "question": "What happens in the post-incident activity phase of the incident response life cycle?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify",
+  "cycle 1 failed check -> continue"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D03-c0080",
+    "D04-c0019",
+    "D04-c0023",
+    "D10-c0084",
+    "D04-c0018"
+   ],
+   "conflict_series": [
+    "SP 800-61"
+   ],
+   "decision": "answer",
+   "answer": "The post-incident activity phase involves identifying needed improvements and feeding them into the preparation stage, thus starting the cycle again. Formal post-incident activities would identify needed improvements and feed them into the preparation stage, thus starting the cycle again.",
+   "citations": [
+    "D03-c0080",
+    "D04-c0019",
+    "D04-c0023"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The post-incident activity phase involves identifying needed improvements.",
+      "verdict": "not established",
+      "p_entail": 0.042,
+      "p_contra": 0.011,
+      "best_chunk": "D04-c0023",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Needed improvements are fed into the preparation stage.",
+      "verdict": "not established",
+      "p_entail": 0.459,
+      "p_contra": 0.013,
+      "best_chunk": "D04-c0023",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The cycle of incident response starts again after post-incident activities.",
+      "verdict": "not established",
+      "p_entail": 0.003,
+      "p_contra": 0.015,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Formal post-incident activities are necessary for identifying needed improvements.",
+      "verdict": "not established",
+      "p_entail": 0.005,
+      "p_contra": 0.007,
+      "best_chunk": "D04-c0023",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Post-incident activities include feeding needed improvements into the preparation stage.",
+      "verdict": "not established",
+      "p_entail": 0.037,
+      "p_contra": 0.007,
+      "best_chunk": "D04-c0023",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The post-incident activity phase is a continuation of the incident response cycle.",
+      "verdict": "supported",
+      "p_entail": 0.973,
+      "p_contra": 0.058,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 1,
+    "contradicted": 0,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "re-retrieve with 'What activities occur in the post-incident phase of incident response lifecycle?'"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D04-c0019",
+    "D03-c0080",
+    "D03-c0079",
+    "D10-c0084",
+    "D03-c0171",
+    "D04-c0021",
+    "D04-c0023",
+    "D10-c0085",
+    "D05-c0116",
+    "D04-c0022",
+    "D04-c0018"
+   ],
+   "conflict_series": [
+    "SP 800-61"
+   ],
+   "decision": "answer",
+   "answer": "During the post-incident activity phase, the organization issues a report that details the cause and cost of the incident and the steps the organization should take to prevent future incidents and to prepare more effectively to handle incidents that do occur.",
+   "citations": [
+    "D04-c0019",
+    "D10-c0084",
+    "D04-c0023"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "The organization issues a report during the post-incident activity phase.",
+      "verdict": "supported",
+      "p_entail": 0.992,
+      "p_contra": 0.131,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The report details the cause of the incident.",
+      "verdict": "supported",
+      "p_entail": 0.995,
+      "p_contra": 0.298,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The report details the cost of the incident.",
+      "verdict": "supported",
+      "p_entail": 0.996,
+      "p_contra": 0.357,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The report outlines steps to prevent future incidents.",
+      "verdict": "supported",
+      "p_entail": 0.997,
+      "p_contra": 0.892,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The report outlines steps to prepare for future incidents.",
+      "verdict": "supported",
+      "p_entail": 0.978,
+      "p_contra": 0.939,
+      "best_chunk": "D10-c0085",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The report details steps to handle incidents that occur.",
+      "verdict": "supported",
+      "p_entail": 0.99,
+      "p_contra": 0.754,
+      "best_chunk": "D03-c0080",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 6,
+    "contradicted": 0,
+    "assessed": 6,
+    "ok": true
+   }
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "verified",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "refers to a specific phase in the incident response life cycle, as described in NIST documents",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.829,
+  "series_spread": 1,
+  "n_words": 13,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "What happens in the post-incident activity phase of the incident response life cycle?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D04-c0019",
+    "D03-c0080",
+    "D04-c0022",
+    "D04-c0020",
+    "D03-c0079",
+    "D04-c0018",
+    "D04-c0021",
+    "D04-c0023"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What happens in the post-incident activity phase of the incident response life cycle?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "D03-c0080",
+    "D04-c0019",
+    "D04-c0023",
+    "D10-c0084",
+    "U02-c0000",
+    "D04-c0018"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What activities occur in the post-incident phase of incident response lifecycle?",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "D04-c0019",
+    "D03-c0080",
+    "D03-c0079",
+    "D10-c0084",
+    "D03-c0171",
+    "D04-c0021",
+    "D04-c0023",
+    "D10-c0085",
+    "D05-c0116",
+    "D04-c0022"
+   ]
+  }
+ ],
+ "n_tool_calls": 5,
+ "n_llm_calls": 6
+}

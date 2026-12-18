@@ -1,0 +1,499 @@
+{
+ "system": "C_agent",
+ "question": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+ "decision": "abstain",
+ "answer": "The publication that superseded NIST SP 800-63B (2017) does not specify the minimum length for passwords used as the only authentication factor.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 167.54,
+ "tool_calls": 12,
+ "retrieved": [
+  [
+   "META-c9468",
+   1.0
+  ],
+  [
+   "D05-c0000",
+   0.033
+  ],
+  [
+   "D05-c0093",
+   0.031
+  ],
+  [
+   "D06-c0064",
+   0.031
+  ],
+  [
+   "D06-c0003",
+   0.03
+  ],
+  [
+   "D05-c0206",
+   0.029
+  ],
+  [
+   "D05-c0001",
+   0.029
+  ],
+  [
+   "D06-c0005",
+   0.026
+  ],
+  [
+   "D06-c0072",
+   0.026
+  ],
+  [
+   "D05-c0007",
+   0.017
+  ],
+  [
+   "D06-c0326",
+   0.016
+  ],
+  [
+   "D05-c0084",
+   0.031
+  ]
+ ],
+ "trace": {
+  "question": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+  "plan": [
+   "decompose into dependent sub-questions -> per-hop tool selection -> synthesise",
+   "cycle 1 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "META-c9468",
+     "D05-c0000",
+     "D06-c0003",
+     "D05-c0001",
+     "D05-c0206",
+     "D06-c0064",
+     "D06-c0072",
+     "D06-c0005",
+     "D05-c0093"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "answer",
+    "answer": "15 characters [D06-c0064]",
+    "citations": [
+     "D06-c0064"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The NIST Cybersecurity Framework is a voluntary framework.",
+       "verdict": "contradicted",
+       "p_entail": 0.015,
+       "p_contra": 0.988,
+       "best_chunk": "D05-c0206",
+       "numbers_ok": true
+      },
+      {
+       "claim": "It provides a set of standards and best practices for managing and reducing cybersecurity risk.",
+       "verdict": "not established",
+       "p_entail": 0.018,
+       "p_contra": 0.01,
+       "best_chunk": "D05-c0206",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The framework is organized around five core functions: Identify, Protect, Detect, Respond, and Recover.",
+       "verdict": "supported",
+       "p_entail": 0.531,
+       "p_contra": 0.783,
+       "best_chunk": "D05-c0206",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The Identify function involves understanding the organization's business environment and identifying the types of information it collects, uses, and stores.",
+       "verdict": "contradicted",
+       "p_entail": 0.084,
+       "p_contra": 0.567,
+       "best_chunk": "META-c9468",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The Protect function involves implementing controls to prevent or limit cybersecurity threats.",
+       "verdict": "contradicted",
+       "p_entail": 0.04,
+       "p_contra": 0.76,
+       "best_chunk": "META-c9468",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The Detect function involves developing and implementing processes to detect cybersecurity events and anomalies.",
+       "verdict": "not established",
+       "p_entail": 0.017,
+       "p_contra": 0.16,
+       "best_chunk": "D05-c0206",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 1,
+     "contradicted": 3,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "re-retrieve with 'NIST SP 800-63-3 password length requirements for single-factor authentication'"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "META-c9468",
+     "D05-c0206",
+     "D05-c0084",
+     "D05-c0205",
+     "D05-c0093",
+     "D05-c0085",
+     "D05-c0007",
+     "D05-c0215",
+     "D05-c0209",
+     "D05-c0086",
+     "D05-c0070",
+     "D05-c0000"
+    ],
+    "conflict_series": [],
+    "decision": "abstain",
+    "answer": "The publication that superseded NIST SP 800-63B (2017) does not specify the minimum length for passwords used as the only authentication factor.",
+    "citations": [],
+    "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "META-c9468",
+     "D05-c0000",
+     "D05-c0093",
+     "D06-c0064",
+     "D06-c0003",
+     "D05-c0206",
+     "D05-c0001",
+     "D06-c0005",
+     "D06-c0072",
+     "D05-c0007",
+     "D06-c0326",
+     "D05-c0084"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "abstain",
+    "answer": "The publication that superseded NIST SP 800-63B (2017) does not specify the minimum length for passwords used as the only authentication factor.",
+    "citations": []
+   }
+  ],
+  "subquestions": [
+   {
+    "subq": "S1",
+    "q_filled": "What is the publication that superseded NIST SP 800-63B (2017)?",
+    "evidence": [
+     "META-c9468",
+     "D05-c0000",
+     "D06-c0003",
+     "D05-c0001",
+     "D05-c0206"
+    ],
+    "answer": "NIST SP 800-63B-4"
+   },
+   {
+    "subq": "S2",
+    "q_filled": "What is the minimum length required for passwords used as the only authentication factor in the publication identified in NIST SP 800-63B-4?",
+    "evidence": [
+     "D06-c0064",
+     "D06-c0003",
+     "D06-c0072",
+     "D06-c0005"
+    ],
+    "answer": "15 characters"
+   }
+  ],
+  "stop_reason": "model_abstain",
+  "query_class": "multihop",
+  "router_features": {
+   "llm_class": "multihop",
+   "llm_reason": "needs two or more dependent facts",
+   "named_docs": [
+    "D05"
+   ],
+   "meta_words": true,
+   "max_cos": 0.792,
+   "series_spread": 1,
+   "n_words": 21,
+   "final_class": "multihop"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D05-c0007",
+     "D05-c0000",
+     "D05-c0001",
+     "D05-c0206",
+     "D05-c0207",
+     "D06-c0004",
+     "D05-c0205",
+     "D05-c0093"
+    ]
+   },
+   {
+    "tool": "metadata_lookup",
+    "input": {
+     "q": "What is the publication that superseded NIST SP 800-63B (2017)?"
+    },
+    "output": {
+     "doc_ids": [
+      "D05",
+      "D06"
+     ],
+     "supersession": [
+      "SP 800-63B Rev. 3 (2017, upd. 2020-03-02) (D05) was published on 2017-06-22; its status is withdrawn (superseded 2025-08-01). It was superseded by SP 800-63B Rev. 4 (800-63B-4) (D06), published on 2025-07-31.",
+      "SP 800-63B Rev. 4 (800-63B-4) (D06) was published on 2025-07-31; its status is current."
+     ]
+    }
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What is the publication that superseded NIST SP 800-63B (2017)?",
+     "k": 4,
+     "docs": [
+      "D05",
+      "D06"
+     ]
+    },
+    "output": [
+     "D05-c0000",
+     "D06-c0003",
+     "D05-c0001",
+     "D05-c0206"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What is the minimum length required for passwords used as the only authentication factor in the publication identified in NIST SP 800-63B-4?",
+     "k": 4,
+     "docs": [
+      "D06"
+     ]
+    },
+    "output": [
+     "D06-c0064",
+     "D06-c0003",
+     "D06-c0072",
+     "D06-c0005"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+     "k": 4,
+     "docs": [
+      "D05"
+     ]
+    },
+    "output": [
+     "D05-c0000",
+     "D05-c0093",
+     "D05-c0001",
+     "D05-c0206"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "NIST SP 800-63-3 password length requirements for single-factor authentication",
+     "k": 10,
+     "docs": [
+      "D05"
+     ]
+    },
+    "output": [
+     "D05-c0206",
+     "D05-c0084",
+     "D05-c0205",
+     "D05-c0093",
+     "D05-c0085",
+     "D05-c0007",
+     "D05-c0215",
+     "D05-c0209",
+     "D05-c0086",
+     "D05-c0070"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What minimum length does the publication that superseded NIST SP 800-63B (2017) require for passwords used as the only authentication factor?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D05-c0000",
+     "D05-c0093",
+     "D06-c0064",
+     "D06-c0003",
+     "D05-c0206",
+     "D05-c0001",
+     "D06-c0005",
+     "D06-c0072",
+     "D05-c0007",
+     "D06-c0326"
+    ]
+   }
+  ],
+  "n_tool_calls": 12,
+  "n_llm_calls": 9
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "META-c9468",
+   "D05-c0000",
+   "D06-c0003",
+   "D05-c0001",
+   "D05-c0206",
+   "D06-c0064",
+   "D06-c0072",
+   "D06-c0005",
+   "D05-c0093"
+  ],
+  "conflict_series": [
+   "SP 800-63B"
+  ],
+  "decision": "answer",
+  "answer": "15 characters [D06-c0064]",
+  "citations": [
+   "D06-c0064"
+  ],
+  "evidence_hits": [
+   {
+    "chunk_id": "META-c9468",
+    "doc_id": "META",
+    "section": "doc_inventory.csv",
+    "page_start": 0,
+    "page_end": 0,
+    "text": "Document inventory records: SP 800-63B Rev. 3 (2017, upd. 2020-03-02) (D05) was published on 2017-06-22; its status is withdrawn (superseded 2025-08-01). It was superseded by SP 800-63B Rev. 4 (800-63B-4) (D06), published on 2025-07-31. SP 800-63B Rev. 4 (800-63B-4) (D06) was published on 2025-07-31; its status is current.",
+    "trust": "trusted",
+    "score": 1.0,
+    "retriever": "metadata"
+   },
+   {
+    "doc_id": "D05",
+    "section": "front matter",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Date updated: July 24, 2025 Withdrawn NIST Technical Series Publication Warning Notice The attached publication has been withdrawn (archived), and is provided solely for historical purposes. It may have been superseded by another publication (indicated below). Withdrawn Publication Series/Number NIST Special Publication 800-63B Title Digital Identity Guidelines: Authentication and Lifecycle Management Publication Date(s) June 2017 (includes updates as of 03-02-2020) Withdrawal Date August 1, 2025 Withdrawal Note NIST SP 800-63B is withdrawn and superseded in its entirety by NIST SP 800-63B-4. Superseding Publication(s) (if applicable) The attached publication has been superseded by the following publication(s): Series/Number NIST SP 800-63B-4 Title Digital Identity Guidelines: Authentication and Authenticator Management Author(s) David Temoshok, et al. Publication Date(s) July 2025 URL/DOI https://doi.org/10.6028/NIST.SP.800-63B-4 Additional Information (if applicable) Contact Applied Cybersecurity Division (Information Technology Laboratory) Latest revision of the attached publication Related Information https://csrc.nist.gov/pubs/sp/800/63/b/4/final https://www.nist.gov/identity-access-management/nist-special-publication-800-63-digital-identity-guidelines Withdrawal Announcement Link NIST Special Publication 800-63B Digital Identity Guidelines Authentication and Lifecycle Management Paul A. Grassi James L. Fenton Elaine M. Newton Ray A. Perlner Andrew R. Regenscheid William E. Burr Justin P. Richer Privacy Authors: Naomi B. Lefkovitz Jamie",
+    "chunk_id": "D05-c0000",
+    "trust": "trusted",
+    "score": 0.0333,
+    "retriever": "hybrid",
+    "dense_cos": 0.7626731991767883
+   },
+   {
+    "doc_id": "D06",
+    "section": "front matter",
+    "page_start": 3,
+    "page_end": 4,
+    "text": "superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or any other federal official. This publication may be used by nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, however, be appreciated by NIST. NIST Technical Series Policies Copyright, Fair Use, and Licensing Statements NIST Technical Series Publication Identifier Syntax Publication History Approved by the NIST Editorial Review Board on 2025-05-30. Supersedes NIST SP 800-63B (June 2017; updated March 2, 2020) https://doi.org/10. 6028/NIST.SP.800-63b How to Cite this NIST Technical Series Publication Temoshok D, Fenton JL, Choong YY , Lefkovitz N, Regenscheid A, Galluzzo R, Richer JP (2025) Digital Identity Guidelines: Authentication and Authenticator Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) NIST SP 800-63B-4. https://doi.org/10.6028/NIST.SP.800-63B-4 Author ORCID iDs David Temoshok: 0000-0001-6195-0331 James L. Fenton: 0000-0002-2344-4291 Yee-Yin Choong: 0000-0002-3889-6047 Naomi Lefkovitz: 0000-0003-3777-3106 Andrew Regenscheid: 0000-0002-3930-527X Ryan Galluzzo: 0000-0003-0304-4239 Justin P . Richer: 0000-0003-2130-5180 Contact Information mailto:dig-comments@nist.gov National Institute of Standards and Technology Attn: Applied Cybersecurity Division, Information Technology Laboratory 100 Bureau Drive (Mail",
+    "chunk_id": "D06-c0003",
+    "trust": "trusted",
+    "score": 0.0325,
+    "retriever": "hybrid",
+    "dense_cos": 0.7216062545776367
+   },
+   {
+    "doc_id": "D05",
+    "section": "front matter",
+    "page_start": 1,
+    "page_end": 3,
+    "text": "Announcement Link NIST Special Publication 800-63B Digital Identity Guidelines Authentication and Lifecycle Management Paul A. Grassi James L. Fenton Elaine M. Newton Ray A. Perlner Andrew R. Regenscheid William E. Burr Justin P. Richer Privacy Authors: Naomi B. Lefkovitz Jamie M. Danker Usability Authors: Yee-Yin Choong Kristen K. Greene Mary F. Theofanos This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-63b NIST Special Publication 800-63B Digital Identity Guidelines Authentication and Lifecycle Management Paul A. Grassi Elaine M. Newton Applied Cybersecurity Division Information Technology Laboratory Ray A. Perlner Andrew R. Regenscheid Computer Security Division Information Technology Laboratory James L. Fenton Altmode Networks Los Altos, Calif. William E. Burr Dakota Consulting, Inc. Silver Spring, Md. Justin P. Richer Bespoke Engineering Billerica, Mass. Privacy Authors: Naomi B. Lefkovitz Applied Cybersecurity Division Information Technology Laboratory Usability Authors: Yee-Yin Choong Kristen K. Greene Information Access Division Information Technology Laboratory Jamie M. Danker National Protection and Programs Directorate Department of Homeland Security Mary F. Theofanos Office of Data and Informatics Material Measurement Laboratory This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-63b June 2017 INCLUDES UPDATES",
+    "chunk_id": "D05-c0001",
+    "trust": "trusted",
+    "score": 0.032,
+    "retriever": "hybrid",
+    "dense_cos": 0.7312633991241455
+   },
+   {
+    "doc_id": "D05",
+    "section": "11 References",
+    "page_start": 76,
+    "page_end": 76,
+    "text": "https://doi.org/10.6028/NIST.SP.800-53r4. [SP 800-57 Part 1] NIST Special Publication 800-57 Part 1, Revision 4, Recommendation for Key Management, Part 1: General, January 2016, https://doi.org/10.6028/NIST.SP.800-57pt1r4. [SP 800-63-3] NIST Special Publication 800-63-3, Digital Identity Guidelines, June 2017, https://doi.org/10.6028/NIST.SP.800-63-3. [SP 800-63A] NIST Special Publication 800-63A, Digital Identity Guidelines: Enrollment and Identity Proofing Requirements, June 2017, https://doi.org/10.6028/NIST.SP.800-63a. [SP 800-63C] NIST Special Publication 800-63C, Digital Identity Guidelines: Federation and Assertions, June 2017, https://doi.org/10.6028/NIST.SP.800-63c. [SP 800-90Ar1] NIST Special Publication 800-90A Revision 1, Recommendation for Random Number Generation Using Deterministic Random Bit Generators, June 2015, https://doi.org/10.6028/NIST.SP.800-90Ar1. [SP 800-107] NIST Special Publication 800-107 Revision 1, Recommendation for Applications Using Approved Hash Algorithms, August 2012, https://doi.org/10.6028/NIST.SP.800-107r1. [SP 800-131A] NIST Special Publication 800-131A Revision 1, Transitions: Recommendation for Transitioning the Use of Cryptographic Algorithms and Key Lengths, November 2015, https://doi.org/10.6028/NIST.SP.800-131Ar1. [SP 800-132] NIST Special Publication 800-132, Recommendation for Password-Based Key Derivation, December 2010, https://doi.org/10.6028/NIST.SP.800-132. [SP 800-185] NIST Special Publication 800-185, SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash, December 2016, https://doi.org/10.6028/NIST.SP.800-185. Federal Information Processing Standards [FIPS 140-2] Federal Information Processing Standard Publication 140-2, Security Requirements for Cryptographic Modules, May 25, 2001",
+    "chunk_id": "D05-c0206",
+    "trust": "trusted",
+    "score": 0.032,
+    "retriever": "hybrid",
+    "dense_cos": 0.7129766941070557
+   },
+   {
+    "doc_id": "D06",
+    "section": "1 Verifiers and CSPs SHALL  require passwords that are used as a single-factor",
+    "page_start": 25,
+    "page_end": 25,
+    "text": "1. Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length. Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication processes to be shorter but SHALL require them to be a minimum of eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64 characters.",
+    "chunk_id": "D06-c0064",
+    "trust": "trusted",
+    "score": 0.0333,
+    "retriever": "hybrid",
+    "dense_cos": 0.7327104806900024
+   },
+   {
+    "doc_id": "D06",
+    "section": "8 Verifiers and CSPs SHALL NOT  prompt subscribers to use knowledge-based",
+    "page_start": 27,
+    "page_end": 27,
+    "text": "revision of [SP800-132] or updated NIST guidelines on password hashing schemes SHOULD be used. The chosen output length of the password verifier, excluding the salt and versioning information, SHOULD be the same as the length of the underlying password hashing scheme output. The salt SHALL be at least 32 bits in length and chosen to minimize salt value collisions among stored hashes (i.e., to prevent multiple subscriber accounts from having the same hashed password). Both the salt value and the resulting hash SHALL be stored for each password. A reference to the password hashing scheme used, including the cost factor, SHOULD be stored for each password to allow migration to new algorithms and work factors. In addition, verifiers SHOULD perform an additional iteration of a keyed hashing or encryption operation using a secret key known only to the verifier. If used, this key value SHALL be generated by an approved random bit generator, as described in Sec. 3.2.12. The secret key value SHALL be stored separately from the hashed passwords. It SHOULD be stored and used within a hardware-protected area,",
+    "chunk_id": "D06-c0072",
+    "trust": "trusted",
+    "score": 0.0313,
+    "retriever": "hybrid",
+    "dense_cos": 0.7115592360496521
+   },
+   {
+    "doc_id": "D06",
+    "section": "front matter",
+    "page_start": 5,
+    "page_end": 6,
+    "text": "of the three authentication assurance levels. The guidelines are not intended to constrain the development or use of standards outside of this purpose. This publication supersedes NIST Special Publication (SP) 800-63B. Keywords authentication; authentication assurance; credential service provider; digital authentication; passwords. Reports on Computer Systems Technology The Information Technology Laboratory (ITL) at the National Institute of Standards and Technology (NIST) promotes the U.S. economy and public welfare by providing technical leadership for the Nation's measurement and standards infrastructure. ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology. ITL's responsibilities include the development of management, administrative, technical, and physical standards and guidelines for the cost-effective security and privacy of other than national security-related information in federal information systems. The Special Publication 800-series reports on ITL's research, guidelines, and outreach efforts in information system security, and its collaborative activities with industry, government, and academic organizations. Patent Disclosure Notice NOTICE: ITL has requested that holders of patent claims whose use may be required for compliance with the guidance",
+    "chunk_id": "D06-c0005",
+    "trust": "trusted",
+    "score": 0.0295,
+    "retriever": "hybrid",
+    "dense_cos": 0.7047792673110962
+   },
+   {
+    "doc_id": "D05",
+    "section": "5.1.9.1 Multi-Factor Cryptographic Device Authenticators",
+    "page_start": 36,
+    "page_end": 36,
+    "text": "the minimum security length specified in the latest revision of SP 800-131A (112 bits as of the date of this publication). The challenge nonce SHALL be at least 64 bits in length. Approved cryptography SHALL be used. Each authentication operation using the authenticator SHOULD require the input of the additional factor. Input of the additional factor MAY be accomplished via either direct input on the device or via a hardware connection (e.g., USB, smartcard). Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen numeric value at least 6 decimal digits in length or other memorized secret meeting the requirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A biometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on the number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample - and any biometric data derived from the biometric sample such as a probe produced through signal processing - SHALL be zeroized immediately after an authentication transaction has taken place.",
+    "chunk_id": "D05-c0093",
+    "trust": "trusted",
+    "score": 0.0315,
+    "retriever": "hybrid",
+    "dense_cos": 0.7299188375473022
+   }
+  ]
+ },
+ "qid": "M3",
+ "qtype": "multihop",
+ "correct": 0,
+ "why": "false abstain"
+}

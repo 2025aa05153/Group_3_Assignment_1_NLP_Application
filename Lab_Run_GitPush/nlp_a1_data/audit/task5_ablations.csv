@@ -1,0 +1,5 @@
+system,correctness,grounding (sup/assessed),claims_assessed,appropriate_abstain_clarify,over_abstention,multihop_success,median_latency_s,avg_tool_calls,avg_llm_calls
+C_full (planner+hybrid+verifier),0.3,1.0,12,0.625,0.833,0.0,84.92,6.9,6.65
+ablate: no verifier,0.5,0.324,71,0.625,0.25,0.5,23.19,4.5,2.9
+ablate: dense-only,0.3,0.75,12,0.625,0.917,0.0,92.115,4.25,6.85
+ablate: no planner,0.2,0.667,12,0.5,0.917,0.0,79.925,4.5,5.2

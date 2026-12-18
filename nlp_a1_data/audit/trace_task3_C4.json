@@ -1,0 +1,102 @@
+{
+ "question": "Is NIST SP 800-61 Revision 2 still the current NIST incident handling guide?",
+ "plan": [
+  "metadata_lookup + pinned to ['D03'] (series-widened by metadata if needed) + hybrid retrieval -> answer -> verify"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "META-c0522",
+    "D03-c0000",
+    "D04-c0097",
+    "D03-c0001",
+    "D04-c0092",
+    "D04-c0016",
+    "D03-c0093"
+   ],
+   "conflict_series": [
+    "SP 800-61"
+   ],
+   "decision": "abstain",
+   "answer": "No, according to the document inventory records, SP 800-61 Rev. 2 is withdrawn and superseded by SP 800-61 Rev. 3.",
+   "citations": [
+    "D03-c0000",
+    "D04-c0092",
+    "D04-c0016"
+   ]
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "model_abstain",
+ "query_class": "metadata",
+ "router_features": {
+  "llm_class": "metadata",
+  "llm_reason": "question about document status",
+  "named_docs": [
+   "D03"
+  ],
+  "meta_words": true,
+  "max_cos": 0.801,
+  "series_spread": 3,
+  "n_words": 13,
+  "final_class": "metadata"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "Is NIST SP 800-61 Revision 2 still the current NIST incident handling guide?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D04-c0097",
+    "D03-c0001",
+    "D03-c0000",
+    "D10-c0000",
+    "D07-c0015",
+    "D04-c0000",
+    "D04-c0092",
+    "D03-c0006"
+   ]
+  },
+  {
+   "tool": "metadata_lookup",
+   "input": {
+    "q": "Is NIST SP 800-61 Revision 2 still the current NIST incident handling guide?"
+   },
+   "output": {
+    "doc_ids": [
+     "D03",
+     "D04"
+    ],
+    "supersession": [
+     "SP 800-61 Rev. 2 (D03) was published on 2012-08-06; its status is withdrawn (superseded 2025-04-03). It was superseded by SP 800-61 Rev. 3 (D04), published on 2025-04-03.",
+     "SP 800-61 Rev. 3 (D04) was published on 2025-04-03; its status is current."
+    ]
+   }
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Is NIST SP 800-61 Revision 2 still the current NIST incident handling guide?",
+    "k": 6,
+    "docs": [
+     "D03",
+     "D04"
+    ]
+   },
+   "output": [
+    "D03-c0000",
+    "D04-c0097",
+    "D03-c0001",
+    "D04-c0092",
+    "D04-c0016",
+    "D03-c0093"
+   ]
+  }
+ ],
+ "n_tool_calls": 4,
+ "n_llm_calls": 2
+}

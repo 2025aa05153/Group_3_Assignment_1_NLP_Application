@@ -1,0 +1,253 @@
+{
+ "question": "Which tier applies to us?",
+ "plan": [
+  "hybrid retrieval -> answer -> verify",
+  "cycle 2 failed check -> continue"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D08-c0261",
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D08-c0224",
+    "D08-c0088"
+   ],
+   "conflict_series": [],
+   "decision": "abstain",
+   "answer": "Insufficient information to determine the applicable tier.",
+   "citations": [],
+   "correction": "model abstained -> re-retrieve (k=10) before accepting abstention"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D08-c0261",
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D08-c0224",
+    "D08-c0088",
+    "D08-c0270",
+    "D08-c0086",
+    "D08-c0262",
+    "D08-c0128"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "Tier 1: Partial",
+   "citations": [
+    "D01-c0035",
+    "D01-c0036"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "A Tier 1 claim is a claim that is partially verified.",
+      "verdict": "not established",
+      "p_entail": 0.073,
+      "p_contra": 0.315,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Partial verification means that the claim has been partially validated through some form of evidence or documentation.",
+      "verdict": "contradicted",
+      "p_entail": 0.033,
+      "p_contra": 0.807,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The evidence or documentation used to support a Tier 1 claim may be incomplete or insufficient.",
+      "verdict": "not established",
+      "p_entail": 0.016,
+      "p_contra": 0.021,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "A Tier 1 claim is typically used for initial or preliminary claims that require further investigation or verification.",
+      "verdict": "not established",
+      "p_entail": 0.031,
+      "p_contra": 0.116,
+      "best_chunk": "D08-c0261",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The purpose of a Tier 1 claim is to provide a preliminary indication of the validity of a claim.",
+      "verdict": "contradicted",
+      "p_entail": 0.026,
+      "p_contra": 0.966,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "A Tier 1 claim is often used in the context of insurance claims or financial transactions.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.153,
+      "best_chunk": "D08-c0224",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 0,
+    "contradicted": 2,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "revised prompt: keep only supported claims"
+  },
+  {
+   "cycle": 3,
+   "evidence": [
+    "D08-c0261",
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D08-c0224",
+    "D08-c0088",
+    "D08-c0270",
+    "D08-c0086",
+    "D08-c0262",
+    "D08-c0128"
+   ],
+   "conflict_series": [],
+   "decision": "answer",
+   "answer": "Tier 1: Partial",
+   "citations": [
+    "D01-c0036",
+    "D08-c0086"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "A Tier 1 claim is a claim that is partially verified.",
+      "verdict": "not established",
+      "p_entail": 0.073,
+      "p_contra": 0.315,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Partial verification means that the claim has been partially validated through some form of evidence or documentation.",
+      "verdict": "contradicted",
+      "p_entail": 0.033,
+      "p_contra": 0.807,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The evidence or documentation used to support a Tier 1 claim may be incomplete or insufficient.",
+      "verdict": "not established",
+      "p_entail": 0.016,
+      "p_contra": 0.021,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "A Tier 1 claim is typically used for initial or preliminary claims that require further investigation or verification.",
+      "verdict": "not established",
+      "p_entail": 0.031,
+      "p_contra": 0.116,
+      "best_chunk": "D08-c0261",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The purpose of a Tier 1 claim is to provide a preliminary indication of the validity of a claim.",
+      "verdict": "contradicted",
+      "p_entail": 0.026,
+      "p_contra": 0.966,
+      "best_chunk": "D08-c0225",
+      "numbers_ok": true
+     },
+     {
+      "claim": "A Tier 1 claim is often used in the context of insurance claims or financial transactions.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.153,
+      "best_chunk": "D08-c0224",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 0,
+    "contradicted": 2,
+    "assessed": 6,
+    "ok": false
+   }
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "max_cycles_reached",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "refers to a specific concept (tier) from NIST guidance",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.687,
+  "series_spread": 2,
+  "n_words": 5,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "Which tier applies to us?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D01-c0023",
+    "D08-c0080",
+    "D01-c0034",
+    "D02-c0026",
+    "D08-c0084"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Which tier applies to us?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "D08-c0261",
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D08-c0224",
+    "D08-c0088"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "Which tier applies to us?",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "D08-c0261",
+    "D01-c0035",
+    "D08-c0225",
+    "D01-c0036",
+    "D08-c0224",
+    "D08-c0088",
+    "D08-c0270",
+    "D08-c0086",
+    "D08-c0262",
+    "D08-c0128"
+   ]
+  }
+ ],
+ "n_tool_calls": 5,
+ "n_llm_calls": 6
+}

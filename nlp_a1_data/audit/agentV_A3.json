@@ -1,0 +1,597 @@
+{
+ "system": "C_agent",
+ "question": "Which level should we choose for our system?",
+ "decision": "abstain",
+ "answer": "After verification the evidence was insufficient to support a reliable answer, so I abstain.",
+ "citations": [],
+ "invalid_citations": [],
+ "model_says_supported": null,
+ "confidence": 0.0,
+ "supported": false,
+ "latency": 161.08,
+ "tool_calls": 9,
+ "retrieved": [
+  [
+   "D09-c0090",
+   0.033
+  ],
+  [
+   "D09-c0071",
+   0.03
+  ],
+  [
+   "D09-c0222",
+   0.03
+  ],
+  [
+   "D09-c0304",
+   0.03
+  ],
+  [
+   "D09-c0041",
+   0.03
+  ],
+  [
+   "D09-c0091",
+   0.029
+  ],
+  [
+   "D09-c0120",
+   0.029
+  ],
+  [
+   "D09-c0086",
+   0.028
+  ],
+  [
+   "D09-c0023",
+   0.026
+  ],
+  [
+   "D09-c0040",
+   0.017
+  ],
+  [
+   "D06-c0010",
+   0.033
+  ],
+  [
+   "D09-c0225",
+   0.031
+  ]
+ ],
+ "trace": {
+  "question": "Which level should we choose for our system?",
+  "plan": [
+   "decompose into dependent sub-questions -> per-hop tool selection -> synthesise",
+   "cycle 1 failed check -> continue",
+   "cycle 2 failed check -> continue"
+  ],
+  "iterations": [
+   {
+    "cycle": 1,
+    "evidence": [
+     "D06-c0010",
+     "D09-c0225",
+     "D09-c0264",
+     "D09-c0349",
+     "D05-c0007",
+     "D08-c0211",
+     "D09-c0042",
+     "D01-c0077",
+     "D09-c0368",
+     "D08-c0080",
+     "D01-c0035"
+    ],
+    "conflict_series": [
+     "SP 800-63B"
+    ],
+    "decision": "answer",
+    "answer": "The type of alternate site should be determined through the BIA with consideration of the FIPS 199 impact level. The alternate site choice must be cost-effective and match the availability needs of the organization's information systems.",
+    "citations": [
+     "D09-c0368"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "The type of alternate site should be determined through the Business Impact Analysis (BIA).",
+       "verdict": "contradicted",
+       "p_entail": 0.01,
+       "p_contra": 0.978,
+       "best_chunk": "D06-c0010",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The BIA should consider the impact level as defined in FIPS 199.",
+       "verdict": "contradicted",
+       "p_entail": 0.017,
+       "p_contra": 0.514,
+       "best_chunk": "D01-c0077",
+       "numbers_ok": false
+      },
+      {
+       "claim": "The alternate site choice must be cost-effective.",
+       "verdict": "not established",
+       "p_entail": 0.006,
+       "p_contra": 0.006,
+       "best_chunk": "D01-c0035",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The alternate site choice must match the availability needs of the organization's information systems.",
+       "verdict": "not established",
+       "p_entail": 0.009,
+       "p_contra": 0.005,
+       "best_chunk": "D09-c0264",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The alternate site should be determined based on the organization's specific needs and requirements.",
+       "verdict": "not established",
+       "p_entail": 0.035,
+       "p_contra": 0.012,
+       "best_chunk": "D08-c0211",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The BIA is a critical component in determining the alternate site choice.",
+       "verdict": "not established",
+       "p_entail": 0.008,
+       "p_contra": 0.121,
+       "best_chunk": "D01-c0077",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 0,
+     "contradicted": 2,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "re-retrieve with 'What are the security impact levels defined in FIPS 199 for alternate sites?'"
+   },
+   {
+    "cycle": 2,
+    "evidence": [
+     "D09-c0090",
+     "D09-c0071",
+     "D09-c0222",
+     "D09-c0304",
+     "D09-c0041",
+     "D09-c0091",
+     "D09-c0120",
+     "D09-c0086",
+     "D09-c0023",
+     "D09-c0040",
+     "D06-c0010",
+     "D09-c0225"
+    ],
+    "conflict_series": [],
+    "decision": "answer",
+    "answer": "We should choose a level based on the FIPS 199 security categorization, which determines the security objectives of confidentiality, integrity, and availability. The FIPS 199 category for the availability security objective serves as a basis for the BIA. For example, an information system categorized with a low-availability security objective does not require alternate storage or a processing site (CP-6 and CP-7, respectively), and an information system with a moderate-availability security objective requires the system backup and testing [D09-c0090].",
+    "citations": [
+     "D09-c0090",
+     "D09-c0071",
+     "D09-c0222"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "We should choose a level based on the FIPS 199 security categorization.",
+       "verdict": "supported",
+       "p_entail": 0.922,
+       "p_contra": 0.381,
+       "best_chunk": "D09-c0071",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The FIPS 199 category for the availability security objective serves as a basis for the BIA.",
+       "verdict": "contradicted",
+       "p_entail": 0.071,
+       "p_contra": 0.942,
+       "best_chunk": "D06-c0010",
+       "numbers_ok": false
+      },
+      {
+       "claim": "An information system categorized with a low-availability security objective does not require alternate storage.",
+       "verdict": "supported",
+       "p_entail": 0.987,
+       "p_contra": 0.992,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system categorized with a low-availability security objective does not require a processing site.",
+       "verdict": "supported",
+       "p_entail": 0.986,
+       "p_contra": 0.994,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system with a moderate-availability security objective requires the system backup.",
+       "verdict": "contradicted",
+       "p_entail": 0.02,
+       "p_contra": 0.981,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system with a moderate-availability security objective requires system testing.",
+       "verdict": "supported",
+       "p_entail": 0.804,
+       "p_contra": 0.559,
+       "best_chunk": "D09-c0071",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 4,
+     "contradicted": 2,
+     "assessed": 6,
+     "ok": false
+    },
+    "correction": "revised prompt: keep only supported claims"
+   },
+   {
+    "cycle": 3,
+    "evidence": [
+     "D09-c0090",
+     "D09-c0071",
+     "D09-c0222",
+     "D09-c0304",
+     "D09-c0041",
+     "D09-c0091",
+     "D09-c0120",
+     "D09-c0086",
+     "D09-c0023",
+     "D09-c0040",
+     "D06-c0010",
+     "D09-c0225"
+    ],
+    "conflict_series": [],
+    "decision": "answer",
+    "answer": "We should choose a level based on the FIPS 199 security categorization, which determines the security objectives of confidentiality, integrity, and availability. The FIPS 199 category for the availability security objective serves as a basis for the BIA. For example, an information system categorized with a low-availability security objective does not require alternate storage or a processing site (CP-6 and CP-7, respectively), and an information system with a moderate-availability security objective requires the system backup and testing [D09-c0090].",
+    "citations": [
+     "D09-c0090"
+    ],
+    "verification": {
+     "claims": [
+      {
+       "claim": "We should choose a level based on the FIPS 199 security categorization.",
+       "verdict": "supported",
+       "p_entail": 0.922,
+       "p_contra": 0.381,
+       "best_chunk": "D09-c0071",
+       "numbers_ok": true
+      },
+      {
+       "claim": "The FIPS 199 category for the availability security objective serves as a basis for the BIA.",
+       "verdict": "contradicted",
+       "p_entail": 0.071,
+       "p_contra": 0.942,
+       "best_chunk": "D06-c0010",
+       "numbers_ok": false
+      },
+      {
+       "claim": "An information system categorized with a low-availability security objective does not require alternate storage.",
+       "verdict": "supported",
+       "p_entail": 0.987,
+       "p_contra": 0.992,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system categorized with a low-availability security objective does not require a processing site.",
+       "verdict": "supported",
+       "p_entail": 0.986,
+       "p_contra": 0.994,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system with a moderate-availability security objective requires the system backup.",
+       "verdict": "contradicted",
+       "p_entail": 0.02,
+       "p_contra": 0.981,
+       "best_chunk": "D09-c0090",
+       "numbers_ok": true
+      },
+      {
+       "claim": "An information system with a moderate-availability security objective requires system testing.",
+       "verdict": "supported",
+       "p_entail": 0.804,
+       "p_contra": 0.559,
+       "best_chunk": "D09-c0071",
+       "numbers_ok": true
+      }
+     ],
+     "supported": 4,
+     "contradicted": 2,
+     "assessed": 6,
+     "ok": false
+    }
+   }
+  ],
+  "subquestions": [
+   {
+    "subq": "S1",
+    "q_filled": "What are the general security requirements for our system?",
+    "evidence": [
+     "D06-c0010",
+     "D09-c0225",
+     "D09-c0264",
+     "D09-c0349"
+    ],
+    "answer": "UNKNOWN"
+   },
+   {
+    "subq": "S2",
+    "q_filled": "What are the security levels defined in NIST SP 800-53, and which one aligns with our system's requirements UNKNOWN?",
+    "evidence": [
+     "D05-c0007",
+     "D08-c0211",
+     "D09-c0042",
+     "D01-c0077"
+    ],
+    "answer": "three"
+   }
+  ],
+  "stop_reason": "max_cycles_reached",
+  "query_class": "multihop",
+  "router_features": {
+   "llm_class": "multihop",
+   "llm_reason": "needs two or more dependent facts, possibly from different documents",
+   "named_docs": [],
+   "meta_words": false,
+   "max_cos": 0.631,
+   "series_spread": 3,
+   "n_words": 8,
+   "final_class": "multihop"
+  },
+  "tool_calls": [
+   {
+    "tool": "dense_search",
+    "input": {
+     "q": "Which level should we choose for our system?",
+     "k": 8,
+     "docs": null
+    },
+    "output": [
+     "D01-c0035",
+     "D09-c0160",
+     "D08-c0080",
+     "D08-c0115",
+     "D08-c0078",
+     "D09-c0024",
+     "D09-c0069",
+     "D09-c0368"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the general security requirements for our system?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D06-c0010",
+     "D09-c0225",
+     "D09-c0264",
+     "D09-c0349"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the security levels defined in NIST SP 800-53, and which one aligns with our system's requirements UNKNOWN?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D05-c0007",
+     "D08-c0211",
+     "D09-c0042",
+     "D01-c0077"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "Which level should we choose for our system?",
+     "k": 4,
+     "docs": null
+    },
+    "output": [
+     "D09-c0368",
+     "D08-c0080",
+     "D05-c0007",
+     "D01-c0035"
+    ]
+   },
+   {
+    "tool": "sparse+dense(RRF)",
+    "input": {
+     "q": "What are the security impact levels defined in FIPS 199 for alternate sites?",
+     "k": 10,
+     "docs": null
+    },
+    "output": [
+     "D09-c0090",
+     "D09-c0071",
+     "D09-c0222",
+     "D09-c0304",
+     "D09-c0041",
+     "D09-c0091",
+     "D09-c0120",
+     "D09-c0086",
+     "D09-c0023",
+     "D09-c0040"
+    ]
+   }
+  ],
+  "n_tool_calls": 9,
+  "n_llm_calls": 11
+ },
+ "first_draft": {
+  "cycle": 1,
+  "evidence": [
+   "D06-c0010",
+   "D09-c0225",
+   "D09-c0264",
+   "D09-c0349",
+   "D05-c0007",
+   "D08-c0211",
+   "D09-c0042",
+   "D01-c0077",
+   "D09-c0368",
+   "D08-c0080",
+   "D01-c0035"
+  ],
+  "conflict_series": [
+   "SP 800-63B"
+  ],
+  "decision": "answer",
+  "answer": "The type of alternate site should be determined through the BIA with consideration of the FIPS 199 impact level. The alternate site choice must be cost-effective and match the availability needs of the organization's information systems.",
+  "citations": [
+   "D09-c0368"
+  ],
+  "evidence_hits": [
+   {
+    "doc_id": "D06",
+    "section": "front matter",
+    "page_start": 7,
+    "page_end": 7,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . 9 2.4. General Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 2.4.1. Security Controls . . . . . . . . . . . . . . . . . . . . . . . . . . 9 2.4.2. Records Retention Policy . . . . . . . . . . . . . . . . . . . . . . 9 2.4.3. Privacy Requirements . . . . . . . . . . . . . . . . . . . . . . . 9 2.4.4. Redress Requirements . . . . . . . . . . . . . . . . . . . . . . . 10 2.5. Summary of Requirements . . . . . . . . . . .",
+    "chunk_id": "D06-c0010",
+    "trust": "trusted",
+    "score": 0.0331,
+    "retriever": "hybrid",
+    "dense_cos": 0.7528197765350342
+   },
+   {
+    "doc_id": "D09",
+    "section": "2.1 System Description",
+    "page_start": 77,
+    "page_end": 77,
+    "text": "2.1 System Description NOTE: Information for this section should be available from the system's System Security Plan (SSP) and can be copied from the SSP or reference the applicable section in the SSP and attach the latest version of the SSP to this contingency plan. Provide a general description of system architecture and functionality. Indicate the operating environment, physical location, general location of users, and partnerships with external organizations/systems. Include information regarding any other technical considerations that are important for recovery purposes, such as backup procedures.",
+    "chunk_id": "D09-c0225",
+    "trust": "trusted",
+    "score": 0.031,
+    "retriever": "hybrid",
+    "dense_cos": 0.6968532800674438
+   },
+   {
+    "doc_id": "D09",
+    "section": "2.1 System Description",
+    "page_start": 91,
+    "page_end": 91,
+    "text": "2.1 System Description NOTE: Information for this section should be available from the system's System Security Plan (SSP) and can be copied from the SSP, or reference the applicable section in the SSP and attach the latest version of the SSP to this contingency plan. Provide a general description of system architecture and functionality. Indicate the operating environment, physical location, general location of users, and partnerships with external organizations/systems. Include information regarding any other technical considerations that are important for recovery purposes, such as backup procedures.",
+    "chunk_id": "D09-c0264",
+    "trust": "trusted",
+    "score": 0.0308,
+    "retriever": "hybrid",
+    "dense_cos": 0.6998802423477173
+   },
+   {
+    "doc_id": "D09",
+    "section": "2 System Description",
+    "page_start": 119,
+    "page_end": 119,
+    "text": "2. System Description Provide a general description of system architecture and functionality. Indicate the operating environment, physical location, general location of users, and partnerships with external organizations/systems. Include information regarding any other technical considerations that are important for recovery purposes, such as backup procedures. Provide a diagram of the architecture, including inputs and outputs and telecommunications connections. Note: Information for this section should be available from the system's System Security Plan (SSP) and can be copied from the SSP, or reference the applicable section in the SSP and attach the latest version of the SSP to this contingency plan. APPENDIX B B-1",
+    "chunk_id": "D09-c0349",
+    "trust": "trusted",
+    "score": 0.0306,
+    "retriever": "hybrid",
+    "dense_cos": 0.7128564119338989
+   },
+   {
+    "doc_id": "D05",
+    "section": "front matter",
+    "page_start": 5,
+    "page_end": 6,
+    "text": "This document defines technical requirements for each of the three authenticator assurance levels. This publication supersedes corresponding sections of NIST Special Publication (SP) 800-63-2. Keywords authentication; credential service provider; digital authentication; digital credentials; electr onic authentication; electronic credentials, federation. Acknowledgments The authors gratefully acknowledge Kaitlin Boeckl for her artistic graphics contributions to all volumes in the SP 800-63 suite and the contributions of our many reviewers, including Joni Brennan from the Digital ID & Authentication Council of Canada (DIACC), Kat Megas, Ellen Nadeau, and Ben Piccarreta from NIST, and Ryan Galluzzo and Danna Gabel O'Rourke from Deloitte & Touche LLP. The authors would also like to acknowledge the thought leadership and innovation of the original authors: Donna F. Dodson, W. Timothy Polk, Sarbari Gupta, and Emad A. Nabbus. Without their tireless efforts, we would not have had the incredible baseline from which to evolve 800-63 to the document it is today. In addition, special thanks to the Federal Privacy Council's Digital Authentication Task Force for the contributions to the development of privacy requirements and considerations. Requirements Notation and Conventions The",
+    "chunk_id": "D05-c0007",
+    "trust": "trusted",
+    "score": 0.0328,
+    "retriever": "hybrid",
+    "dense_cos": 0.7609174251556396
+   },
+   {
+    "doc_id": "D08",
+    "section": "14 National Institute of Standards and Technology Special Publication 800-137, Information",
+    "page_start": 62,
+    "page_end": 63,
+    "text": "SP 800-39] The process of adding security controls or control enhancements to a security control baseline from NIST Special Publication 800-53 or CNSSI No. 1253 in order to adequately meet the organization's risk management needs. System See Information System. System Security Plan [NIST SP 800-18] Formal document that provides an overview of the security requirements for an information system and describes the security controls in place or planned for meeting those requirements. System-Specific Security Control [NIST SP 800-37] A security control for an information system that has not been designated as a common control or the portion of a hybrid control that is to be implemented within an information system. APPENDIX B PAGE B-13 Tailoring [NIST SP 800-53, CNSSI No. 4009] The process by which a security control baseline is modified based on: (i) the application of scoping guidance; (ii) the specification of compensating security controls, if needed; and (iii) the specification of organization-defined parameters in the security controls via explicit assignment and selection statements. Tailored Security Control Baseline [NIST SP 800-39] A set of security controls resulting from the",
+    "chunk_id": "D08-c0211",
+    "trust": "trusted",
+    "score": 0.0306,
+    "retriever": "hybrid",
+    "dense_cos": 0.7419118881225586
+   },
+   {
+    "doc_id": "D09",
+    "section": "8 As defined in 44 U.S. Code 35 Section 3542 (January 8, 2008).",
+    "page_start": 20,
+    "page_end": 20,
+    "text": "in NIST SP 800-53 to those applicable to the appropriate security control baselines. Table 2-1 provides a summary of the CP controls from NIST SP 800-53 and their applicability to the security control baselines. Further details and descriptions of the contingency planning controls are provided in Appendix E. Several CP controls reference environmental controls, which are part of the NIST SP 800-53 Physical and Environmental Protection (PE) control family. Environmental controls considerations are only for the location or building that houses the information system. The environment includes the hardware and technology assets that support the information system. Section 3.3 of NIST SP 800-53 provides more information on environmental controls and their relationship to information systems. There are options available to organizations to facilitate compliance with the CP controls. NIST SP 800-53 allows for compensating security controls to provide comparable protection for an information system to comply with the intent of a CP control. An organization may use a compensating security control in lieu of a CP control as long as there is justification for the use of the compensating control",
+    "chunk_id": "D09-c0042",
+    "trust": "trusted",
+    "score": 0.0295,
+    "retriever": "hybrid",
+    "dense_cos": 0.7258901596069336
+   },
+   {
+    "doc_id": "D01",
+    "section": "3 NIST SP 800-53 Rev. 4 AC-20, SA-9",
+    "page_start": 32,
+    "page_end": 32,
+    "text": "APO10.03, APO10.04, APO10.05 ISO/IEC 27001:2013 A.15.1.1, A.15.1.2, A.15.1.3, A.15.2.1, A.15.2.2 NIST SP 800-53 Rev. 4 CP-2, SA-12 ID.BE-2: The organization's place in critical infrastructure and its industry sector is identified and communicated COBIT 5 APO02.06, APO03.01 ISO/IEC 27001:2013 Clause 4.1 NIST SP 800-53 Rev. 4 PM-8 ID.BE-3: Priorities for organizational mission, objectives, and activities are established and communicated COBIT 5 APO02.01, APO02.06, APO03.01 ISA 62443-2-1:2009 4.2.2.1, 4.2.3.6 NIST SP 800-53 Rev. 4 PM-11, SA-14 ID.BE-4: Dependencies and critical functions for delivery of critical services are established COBIT 5 APO10.01, BAI04.02, BAI09.02 ISO/IEC 27001:2013 A.11.2.2, A.11.2.3, A.12.1.3 NIST SP 800-53 Rev. 4 CP-8, PE-9, PE-11, PM-8, SA-14 ID.BE-5: Resilience requirements to support delivery of critical services are established for all operating states (e.g. under duress/attack, during recovery, normal operations) COBIT 5 BAI03.02, DSS04.02 ISO/IEC 27001:2013 A.11.1.4, A.17.1.1, A.17.1.2, A.17.2.1 NIST SP 800-53 Rev. 4 CP-2, CP-11, SA-13, SA-14 Governance (ID.GV): The policies, procedures, and processes to manage and monitor the organization's regulatory, legal, risk, environmental, and operational requirements are understood and inform the ID.GV-1: Organizational cybersecurity policy is established and communicated",
+    "chunk_id": "D01-c0077",
+    "trust": "trusted",
+    "score": 0.029,
+    "retriever": "hybrid",
+    "dense_cos": 0.7328612804412842
+   },
+   {
+    "doc_id": "D09",
+    "section": "10 What type of alternate site should I choose as a recovery strategy?",
+    "page_start": 125,
+    "page_end": 125,
+    "text": "10. What type of alternate site should I choose as a recovery strategy? The type of alternate site should be determined through the BIA with consideration of the FIPS 199 impact level. The alternate site choice must be cost-effective and match the availability needs of the organization's information systems. Thus, if a system requires near 100 percent availability, then a mirrored or hot site might be the right choice. However, if the system can allow for several days of downtime, then a cold site might be a better option.",
+    "chunk_id": "D09-c0368",
+    "trust": "trusted",
+    "score": 0.0313,
+    "retriever": "hybrid",
+    "dense_cos": 0.6085121631622314
+   },
+   {
+    "doc_id": "D08",
+    "section": "2.4 APPLICATION OF RISK ASSESSMENTS",
+    "page_start": 26,
+    "page_end": 26,
+    "text": "2.4 APPLICATION OF RISK ASSESSMENTS As stated previously, risk assessments can be conducted at all three tiers in the risk management hierarchy-organization level, mission/business process level, and information system level. Figure 4 illustrates the risk management hierarchy defined in NIST Special Publication 800-39, which provides multiple risk perspectives from the strategic level to the tactical level. Traditional risk assessments generally focus at the Tier 3 level (i.e., information system level) and as a result, tend to overlook other significant risk factors that may be more appropriately assessed at the Tier 1 or Tier 2 levels (e.g., exposure of a core mission/business function to an adversarial threat based on information system interconnections). FIGURE 4: RISK MANAGEMENT HIERARCHY Risk assessments support risk response decisions at the different tiers of the risk management hierarchy. At Tier 1, risk assessments can affect, for example: (i) organization-wide information security programs, policies, procedures, and guidance; (ii) the types of appropriate risk responses (i.e., risk acceptance, avoidance, mitigation, sharing, or transfer); (iii) investment decisions for information technologies/systems; (iv) procurements; (v) minimum organization-wide security controls; (vi) conformance to",
+    "chunk_id": "D08-c0080",
+    "trust": "trusted",
+    "score": 0.0289,
+    "retriever": "hybrid",
+    "dense_cos": 0.6213405132293701
+   },
+   {
+    "doc_id": "D01",
+    "section": "2.2 Framework Implementation  Tiers",
+    "page_start": 15,
+    "page_end": 16,
+    "text": "Tier, ensuring that the selected level meets the organizational goals, is feasible to implement, and reduces cybersecurity risk to critical assets and resources to levels acceptable to the organization. Organizations should consider leveraging external guidance obtained from Federal government departments and agencies, Information Sharing and Analysis Centers (ISACs), Information Sharing and Analysis Organizations (ISAOs), existing maturity models, or other sources to assist in determining their desired tier. While organizations identified as Tier 1 (Partial) are encouraged to consider moving toward Tier 2 or greater, Tiers do not represent maturity levels. Tiers are meant to support organizational decision making about how to manage cybersecurity risk, as well as which dimensions of the organization are higher priority and could receive additional resources. Progression to higher Tiers is encouraged when a cost-benefit analysis indicates a feasible and cost-effective reduction of cybersecurity risk. Successful implementation of the Framework is based upon achieving the outcomes described in the organization's Target Profile(s) and not upon Tier determination. Still, Tier selection and designation naturally affect Framework Profiles. The Tier recommendation by Business/Process Level managers, as approved by",
+    "chunk_id": "D01-c0035",
+    "trust": "trusted",
+    "score": 0.0167,
+    "retriever": "hybrid",
+    "dense_cos": 0.6313503980636597
+   }
+  ]
+ },
+ "qid": "A3",
+ "qtype": "ambiguous",
+ "correct": 0,
+ "why": "expected clarify, got abstain"
+}

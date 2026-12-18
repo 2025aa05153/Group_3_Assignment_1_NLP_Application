@@ -1,0 +1,42 @@
+{
+ "question": "What was CrowdStrike's share price the day after the July 2024 outage?",
+ "plan": [
+  "abstain: router out_of_scope and weak evidence"
+ ],
+ "iterations": [],
+ "subquestions": [],
+ "stop_reason": "out_of_scope",
+ "query_class": "out_of_scope",
+ "router_features": {
+  "llm_class": "out_of_scope",
+  "llm_reason": "not about NIST cybersecurity publications",
+  "named_docs": [],
+  "meta_words": false,
+  "max_cos": 0.565,
+  "series_spread": 4,
+  "n_words": 12,
+  "final_class": "out_of_scope"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "What was CrowdStrike's share price the day after the July 2024 outage?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "D03-c0000",
+    "D05-c0000",
+    "D10-c0006",
+    "D07-c0069",
+    "D05-c0011",
+    "D05-c0139",
+    "D01-c0012",
+    "D04-c0004"
+   ]
+  }
+ ],
+ "n_tool_calls": 1,
+ "n_llm_calls": 1
+}

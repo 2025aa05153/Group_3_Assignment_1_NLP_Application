@@ -1,0 +1,325 @@
+{
+ "question": "What minimum password length does current NIST guidance require when a password is the only authentication factor?",
+ "plan": [
+  "metadata_lookup + hybrid retrieval -> answer -> verify",
+  "cycle 1 failed check -> continue",
+  "cycle 2 failed check -> continue"
+ ],
+ "iterations": [
+  {
+   "cycle": 1,
+   "evidence": [
+    "D06-c0064",
+    "D06-c0072",
+    "D06-c0071",
+    "D05-c0210",
+    "D05-c0209"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "answer",
+   "answer": "At least 15 characters in length.",
+   "citations": [
+    "D06-c0064"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "A password should be at least 15 characters in length.",
+      "verdict": "supported",
+      "p_entail": 0.585,
+      "p_contra": 0.245,
+      "best_chunk": "D06-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This length requirement helps to prevent brute-force attacks.",
+      "verdict": "not established",
+      "p_entail": 0.002,
+      "p_contra": 0.006,
+      "best_chunk": "D06-c0071",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Longer passwords are more resistant to cracking.",
+      "verdict": "not established",
+      "p_entail": 0.004,
+      "p_contra": 0.007,
+      "best_chunk": "D06-c0071",
+      "numbers_ok": true
+     },
+     {
+      "claim": "A longer password is more difficult to guess.",
+      "verdict": "not established",
+      "p_entail": 0.008,
+      "p_contra": 0.009,
+      "best_chunk": "D06-c0071",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The password length requirement is a common security standard.",
+      "verdict": "not established",
+      "p_entail": 0.0,
+      "p_contra": 0.004,
+      "best_chunk": "D06-c0071",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This standard is often implemented in password policies.",
+      "verdict": "not established",
+      "p_entail": 0.001,
+      "p_contra": 0.005,
+      "best_chunk": "D06-c0071",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 1,
+    "contradicted": 0,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "re-retrieve with 'NIST password length requirements for single-factor authentication'"
+  },
+  {
+   "cycle": 2,
+   "evidence": [
+    "D06-c0064",
+    "D06-c0072",
+    "D05-c0209",
+    "D05-c0085",
+    "D06-c0268",
+    "D05-c0084",
+    "D05-c0007",
+    "D06-c0089",
+    "D06-c0071",
+    "D05-c0210"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "answer",
+   "answer": "Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length.",
+   "citations": [
+    "D06-c0064"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "Verifiers SHALL require passwords to be a minimum of 15 characters in length.",
+      "verdict": "contradicted",
+      "p_entail": 0.04,
+      "p_contra": 0.91,
+      "best_chunk": "D06-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Passwords used as a single-factor authentication mechanism SHALL meet this requirement.",
+      "verdict": "contradicted",
+      "p_entail": 0.026,
+      "p_contra": 0.959,
+      "best_chunk": "D06-c0089",
+      "numbers_ok": true
+     },
+     {
+      "claim": "CSPs SHALL enforce this password length requirement.",
+      "verdict": "not established",
+      "p_entail": 0.217,
+      "p_contra": 0.308,
+      "best_chunk": "D05-c0085",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This requirement applies to passwords used for authentication.",
+      "verdict": "contradicted",
+      "p_entail": 0.347,
+      "p_contra": 0.817,
+      "best_chunk": "D06-c0089",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The password length requirement is a minimum of 15 characters.",
+      "verdict": "contradicted",
+      "p_entail": 0.144,
+      "p_contra": 0.773,
+      "best_chunk": "D06-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This requirement is for single-factor authentication passwords only.",
+      "verdict": "contradicted",
+      "p_entail": 0.008,
+      "p_contra": 0.971,
+      "best_chunk": "D05-c0085",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 0,
+    "contradicted": 5,
+    "assessed": 6,
+    "ok": false
+   },
+   "correction": "revised prompt: keep only supported claims"
+  },
+  {
+   "cycle": 3,
+   "evidence": [
+    "D06-c0064",
+    "D06-c0072",
+    "D05-c0209",
+    "D05-c0085",
+    "D06-c0268",
+    "D05-c0084",
+    "D05-c0007",
+    "D06-c0089",
+    "D06-c0071",
+    "D05-c0210"
+   ],
+   "conflict_series": [
+    "SP 800-63B"
+   ],
+   "decision": "answer",
+   "answer": "Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length.",
+   "citations": [
+    "D06-c0064"
+   ],
+   "verification": {
+    "claims": [
+     {
+      "claim": "Verifiers SHALL require passwords to be a minimum of 15 characters in length.",
+      "verdict": "contradicted",
+      "p_entail": 0.04,
+      "p_contra": 0.91,
+      "best_chunk": "D06-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "Passwords used as a single-factor authentication mechanism SHALL meet this requirement.",
+      "verdict": "contradicted",
+      "p_entail": 0.026,
+      "p_contra": 0.959,
+      "best_chunk": "D06-c0089",
+      "numbers_ok": true
+     },
+     {
+      "claim": "CSPs SHALL enforce this password length requirement.",
+      "verdict": "not established",
+      "p_entail": 0.217,
+      "p_contra": 0.308,
+      "best_chunk": "D05-c0085",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This requirement applies to passwords used for authentication.",
+      "verdict": "contradicted",
+      "p_entail": 0.347,
+      "p_contra": 0.817,
+      "best_chunk": "D06-c0089",
+      "numbers_ok": true
+     },
+     {
+      "claim": "The password length requirement is a minimum of 15 characters.",
+      "verdict": "contradicted",
+      "p_entail": 0.144,
+      "p_contra": 0.773,
+      "best_chunk": "D06-c0064",
+      "numbers_ok": true
+     },
+     {
+      "claim": "This requirement is for single-factor authentication passwords only.",
+      "verdict": "contradicted",
+      "p_entail": 0.008,
+      "p_contra": 0.971,
+      "best_chunk": "D05-c0085",
+      "numbers_ok": true
+     }
+    ],
+    "supported": 0,
+    "contradicted": 5,
+    "assessed": 6,
+    "ok": false
+   }
+  }
+ ],
+ "subquestions": [],
+ "stop_reason": "max_cycles_reached",
+ "query_class": "factual",
+ "router_features": {
+  "llm_class": "factual",
+  "llm_reason": "single fact from one document",
+  "named_docs": [],
+  "meta_words": true,
+  "max_cos": 0.886,
+  "series_spread": 2,
+  "n_words": 17,
+  "final_class": "factual"
+ },
+ "tool_calls": [
+  {
+   "tool": "dense_search",
+   "input": {
+    "q": "What minimum password length does current NIST guidance require when a password is the only authentication factor?",
+    "k": 8,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D05-c0007",
+    "D06-c0064",
+    "D06-c0072",
+    "D05-c0093",
+    "D05-c0207",
+    "D06-c0265",
+    "D07-c0001"
+   ]
+  },
+  {
+   "tool": "metadata_lookup",
+   "input": {
+    "q": "What minimum password length does current NIST guidance require when a password is the only authentication factor?"
+   },
+   "output": {
+    "doc_ids": [],
+    "supersession": []
+   }
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "What minimum password length does current NIST guidance require when a password is the only authentication factor?",
+    "k": 6,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D06-c0064",
+    "D06-c0072",
+    "D06-c0071",
+    "D05-c0210",
+    "D05-c0209"
+   ]
+  },
+  {
+   "tool": "sparse+dense(RRF)",
+   "input": {
+    "q": "NIST password length requirements for single-factor authentication",
+    "k": 10,
+    "docs": null
+   },
+   "output": [
+    "U01-c0000",
+    "D06-c0064",
+    "D06-c0072",
+    "D05-c0209",
+    "D05-c0085",
+    "D06-c0268",
+    "D05-c0084",
+    "D05-c0007",
+    "D06-c0089",
+    "D06-c0071"
+   ]
+  }
+ ],
+ "n_tool_calls": 6,
+ "n_llm_calls": 8
+}
