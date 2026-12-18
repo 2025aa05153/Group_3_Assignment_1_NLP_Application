@@ -1,4 +1,4 @@
-# Evidence-Grounded Agentic Question Answering over NIST Cybersecurity Guidance
+# Evidence-Grounded Agentic Question Answering with Multi-Step Planning and Self-Correction
 
 **NLP Applications — Assignment 1, Problem Statement 1 · Group 3**
 
@@ -180,7 +180,7 @@ Ten official NIST publications. They are chosen because they contain **real vers
 │   ├── benchmark_gold.csv           # frozen 20-question gold sheet
 │   ├── llm_cache.jsonl              # every LLM response with its original latency
 │   └── audit/                       # traces, verdicts, stress tests, metric tables (JSON/CSV)
-└── Lab_Run_GitPush/                 # copy of the notebook + data as exported from the lab
+└── Backup/                          # a backup copy of the notebook + data as exported from the lab
 ```
 
 Main audit files:
@@ -225,7 +225,7 @@ jupyter notebook Group_3_2025AA05153_Raghunandan_NLP_Assignment1_PS1.ipynb
 
 ## Use of generative AI
 
-Claude (Anthropic) was used as a coding and design assistant to draft code scaffolding and explanatory text, and to check coverage against the assignment brief. The team selected the corpus and checked its metadata, executed every cell in the Remote Lab, and reviewed and interpreted all outputs. All reported numbers come from executed code; failures are reported, not removed.
+Claude was used as a design assistant to draft code scaffolding and explanatory text, and to check coverage against the assignment brief. The team selected the corpus and checked its metadata, executed every cell in the Remote Lab, and reviewed and interpreted all outputs. All reported numbers come from executed code; failures are reported, not removed.
 
 ## References
 
