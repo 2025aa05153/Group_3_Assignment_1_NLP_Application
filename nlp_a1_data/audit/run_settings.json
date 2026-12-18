@@ -11,9 +11,9 @@
  "A_direct": "no retrieval",
  "B_rag": "dense top-6",
  "C_agent": "router + hybrid(BM25+dense RRF) top-6 + metadata + NLI verifier, <=3 cycles",
- "tau_oos": 0.572,
+ "tau_oos": 0.58,
  "tau_high": 0.68,
- "hardware": "x86_64",
- "gpu": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+ "hardware": "arm",
+ "gpu": "none",
  "stochastic_controls": "temperature 0 + fixed seed in every Ollama call; responses cached so all systems/ablations reuse identical generations for identical prompts"
 }

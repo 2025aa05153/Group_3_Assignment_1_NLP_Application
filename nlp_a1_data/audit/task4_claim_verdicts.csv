@@ -1,13 +1,1 @@
-qid,claim,verdict,p_entail,p_contra,best_chunk,numbers_ok
-C1,The NIST Cybersecurity Framework is a set of guidelines for managing and reducing cybersecurity risk.,not established,0.474,0.004,D02-c0007,True
-C1,The NIST Cybersecurity Framework defines 5 core Functions.,not established,0.038,0.137,D02-c0067,False
-C1,"The 5 Functions defined by the NIST Cybersecurity Framework are Identify, Protect, Detect, Respond, and Recover.",not established,0.003,0.008,D02-c0000,False
-C1,The NIST Cybersecurity Framework is voluntary and not mandatory.,not established,0.129,0.006,D01-c0005,True
-C1,The NIST Cybersecurity Framework is widely adopted and used by organizations in various industries.,not established,0.005,0.003,D02-c0000,True
-C1,The NIST Cybersecurity Framework is regularly updated to reflect new threats and technologies.,not established,0.002,0.003,D02-c0002,True
-C2,The incident response process exists.,supported,0.994,0.022,D03-c0080,True
-C2,The incident response process has four major phases.,supported,0.974,0.009,D03-c0080,True
-C2,"The four major phases are preparation, detection and analysis, containment/eradication/recovery, and post-incident activity.",supported,0.976,0.016,D03-c0080,True
-C2,Preparation is one of the four major phases.,supported,0.886,0.028,D04-c0091,True
-C2,Detection and analysis is one of the four major phases.,supported,0.946,0.039,D03-c0080,True
-C2,Containment/eradication/recovery and post-incident activity are two of the four major phases.,supported,0.956,0.045,D03-c0080,True
+
